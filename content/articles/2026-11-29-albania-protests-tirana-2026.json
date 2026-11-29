@@ -1,0 +1,56 @@
+{
+  "slug": "albania-protests-tirana-2026",
+  "section": "israelis",
+  "publishedAt": "2026-11-29T01:59:08+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": null,
+  "sources": [
+    {
+      "name": "ΕΡΤ (ertnews.gr)",
+      "url": "https://www.ertnews.gr/roi-idiseon/alvania-sovara-epeisodia-sta-tirana-molotof-kai-dakrygona-se-antikyvernitiki-diadilosi/"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/11622840/pexels-photo-11622840.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Peaceful protest in an urban setting featuring anti-war signage and Ukrainian flags.",
+    "credit": "Photo: Markus Spiske / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/people-doing-a-protest-11622840/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "הפגנות ואלימות בטירנה: עימותים קשים מול כוחות הביטחון",
+    "dek": "מוקדי מחאה באלבניה: בקבוקי תבערה נזרקו לעבר כוחות המשטרה שהשתמשו באמצעים פיזורים.",
+    "tldr": [
+      "הפגנות נגד הממשלה בטירנה",
+      "עימותים ושימוש באמצעים לפיזור הפגנות",
+      "דרישה להתפטרות ראש הממשלה אדי רמה"
+    ],
+    "means": "הדיווח מיועד לישראלים המעוניינים בחדשות האזור, ומציג את העובדות המאומות מהשטח כפי שדווחו ברשויות התקשורת.",
+    "body": "עימותים קשים התרחשו במרכז טירנה במהלך הפגנה נגד הממשלה, כאשר המפגינים דרשו את התפטרותו של ראש ממשלת אלבניה, אדי רמה. המשתתפים יידו אבנים ובקבוקי תבערה, והציתו רכב משטרתי. כוחות המשטרה הגיבו באמצעים לפיזור הפגנות, כולל שימוש בגז מדמיע וזרנוקי מים. האווירה במקום דווחה כקשה עקב העשן הרב. ההפגנה התקיימה ביום שציין את יום העצמאות של המדינה, וכללה קריאות נגד שחיתות ומחאה על יוקר המחיה."
+  },
+  "en": {
+    "title": "Clashes and Protests in Tirana: Demonstrators Confront Police",
+    "dek": "Anti-government protests in Albania's capital turn violent as demonstrators clash with security forces.",
+    "tldr": [
+      "Anti-government protests in Tirana",
+      "Clashes with police and tear gas used",
+      "Calls for the resignation of Prime Minister Edi Rama"
+    ],
+    "means": "This report provides confirmed factual updates on regional events for interested readers.",
+    "body": "Severe clashes took place in central Tirana during a large anti-government demonstration, with participants demanding the resignation of Albanian Prime Minister Edi Rama. Demonstrators hurled stones and petrol bombs, and a police vehicle was set on fire. Law enforcement forces responded with water canons and tear gas to disperse the crowd. The protests occurred on the anniversary of Albania's independence, with crowds voicing grievances over corruption, living costs, and low wages."
+  },
+  "meta": {
+    "itemId": "b79ee247b939",
+    "imageQuery": "protest street",
+    "sourceHash": "58dda8c72e1b",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-11-28T23:59:08.408Z",
+    "official": false
+  }
+}
