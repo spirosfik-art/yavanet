@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:00:25+02:00",
+  "updated": "2026-11-29T15:25:11+02:00",
   "source": {
     "name": "Aviasales",
     "url": "https://www.aviasales.com"
@@ -9,12 +9,12 @@
       "dest": "ATH",
       "he": "אתונה",
       "en": "Athens",
-      "price": 114,
-      "depart": "2026-12-20",
-      "ret": "2026-12-24",
+      "price": 112,
+      "depart": "2026-12-22",
+      "ret": "2026-12-29",
       "airline": "Wizz Air",
       "transfers": 0,
-      "link": "https://www.aviasales.com/search/TLV2012ATH24121?t=W417977710001797779400000140TLVATH17981058001798113300000125ATHTLV_d9312794d6258796e891e8c937adc5fd_10221&search_date=28112026&expected_price_uuid=01a221de-3e7e-8030-280e-830e91c4ebe2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eaOSZtoDW6EXAM78P9-Xtg&expected_price_source=share&expected_price_currency=eur&expected_price=114&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV2212ATH29121?t=W417979438001797952200000140TLVATH17985378001798545300000125ATHTLV_77c43a56476ed4c9adfdb1d0c988493e_10000&search_date=29112026&expected_price_uuid=01a225e5-2bac-8031-615d-c02257bda565&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BSSAnsvJc_nnEV2ey15bCA&expected_price_source=share&expected_price_currency=eur&expected_price=112&marker=782936"
     },
     {
       "dest": "SKG",
@@ -42,12 +42,12 @@
       "dest": "RHO",
       "he": "רודוס",
       "en": "Rhodes",
-      "price": 285,
+      "price": 289,
       "depart": "2026-11-29",
-      "ret": "2026-12-01",
-      "airline": "Wizz Air",
-      "transfers": 2,
-      "link": "https://www.aviasales.com/search/TLV2911RHO01121?t=W417959566001795992600000600TLVATHRHO17961612001796212500000855RHOATHTLV_7aea619276e1746edd71b6404fb865ee_25681&search_date=24112026&expected_price_uuid=01a20f15-eede-8030-a7ac-15d46d935321&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EgBnfxgJ7qFrUX45kldG4A&expected_price_source=share&expected_price_currency=eur&expected_price=285&marker=782936"
+      "ret": "2026-12-02",
+      "airline": "Blue Bird",
+      "transfers": 3,
+      "link": "https://www.aviasales.com/search/TLV2911RHO02121?t=BZ17959710001796026500000925TLVATHRHO17962017001796281500001330RHOATHLCATLV_591eddd3154eeb176af8dd8a75958678_25986&search_date=24112026&expected_price_uuid=01a20ef8-e5d7-8030-68c8-dda0476e7e79&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=W8G-VRD2fRCLajxhBr2DYQ&expected_price_source=share&expected_price_currency=eur&expected_price=289&marker=782936"
     },
     {
       "dest": "CFU",
@@ -64,12 +64,12 @@
       "dest": "JTR",
       "he": "סנטוריני",
       "en": "Santorini",
-      "price": 366,
-      "depart": "2026-12-09",
-      "ret": "2026-12-11",
+      "price": 404,
+      "depart": "2026-12-04",
+      "ret": "2026-12-07",
       "airline": "Wizz Air",
-      "transfers": 4,
-      "link": "https://www.aviasales.com/search/TLV0912JTR11121?t=W617968032001796888700001425TLVLCAATHJTR17970033001797145500002370JTRATHLCATLV_3233f2f4464967c48cbe280390f81093_32953&search_date=21112026&expected_price_uuid=01a1ff4c-f312-8030-e399-e1819f60abce&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2q5ADjsygCenPKSAiP8Ffg&expected_price_source=share&expected_price_currency=eur&expected_price=366&marker=782936"
+      "transfers": 3,
+      "link": "https://www.aviasales.com/search/TLV0412JTR07121?t=W617963712001796483100001865TLVLCAATHJTR17966232001796642400000320JTRATHTLV_ecd326983a0624543a98b5537fe7ed92_36333&search_date=27112026&expected_price_uuid=01a21dbe-2cd1-8031-64b1-49acd52b891a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=T3-qQQwu8c2zTea_UrSYTw&expected_price_source=share&expected_price_currency=eur&expected_price=404&marker=782936"
     }
   ]
 }
