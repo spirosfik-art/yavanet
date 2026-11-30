@@ -1614,7 +1614,13 @@
     "1860132df35c": 1795989162153,
     "4d8724624203": 1795989162153,
     "3441ca431897": 1795989162153,
-    "c1b23b3f47bd": 1795989162153
+    "c1b23b3f47bd": 1795989162153,
+    "57ae18640e53": 1795996846304,
+    "c16bb2fb8e40": 1795996846304,
+    "fe6370f2870a": 1795996846304,
+    "8098a27f0a78": 1795996846304,
+    "8541f7107f50": 1795996846304,
+    "1b6925755c26": 1795996846304
   },
   "pending": {},
   "sourceStatus": {
@@ -1626,12 +1632,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-11-29T21:52:30.172Z",
+      "at": "2026-11-30T00:00:35.286Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-11-29T21:52:30.887Z",
+      "at": "2026-11-30T00:00:35.901Z",
       "items": 3
     },
     "civilprotection": {
@@ -1642,27 +1648,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-11-29T21:52:32.744Z",
-      "items": 50
+      "at": "2026-11-30T00:00:37.801Z",
+      "items": 38
     },
     "usgs": {
       "ok": true,
-      "at": "2026-11-29T21:52:32.936Z",
+      "at": "2026-11-30T00:00:37.976Z",
       "items": 7
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-11-29T21:52:34.182Z",
+      "at": "2026-11-30T00:00:39.337Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-11-29T21:52:34.999Z",
+      "at": "2026-11-30T00:00:39.860Z",
       "items": 1
     },
     "gtp": {
       "ok": true,
-      "at": "2026-11-29T21:52:35.839Z",
+      "at": "2026-11-30T00:00:40.488Z",
       "items": 10
     },
     "toi-greece": {
@@ -1673,23 +1679,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-11-29T21:52:36.325Z",
+      "at": "2026-11-30T00:00:40.910Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-11-29T21:52:36.670Z",
+      "at": "2026-11-30T00:00:41.207Z",
       "items": 14
     },
     "ingr": {
       "ok": true,
-      "at": "2026-11-29T21:52:37.388Z",
-      "items": 6
+      "at": "2026-11-30T00:00:41.288Z",
+      "items": 3
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-11-29T21:52:37.582Z",
-      "items": 3
+      "at": "2026-11-30T00:00:41.453Z",
+      "items": 2
     },
     "ynet-greece": {
       "ok": true,
@@ -1698,12 +1704,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-11-29T21:52:31.209Z",
+      "at": "2026-11-30T00:00:36.575Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-11-29T21:52:38.312Z",
+      "at": "2026-11-30T00:00:41.943Z",
       "items": 0
     },
     "hcg": {
@@ -1714,145 +1720,49 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-11-29T21:52:39.661Z",
+      "at": "2026-11-30T00:00:43.789Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-11-29T21:52:39.925Z",
+      "at": "2026-11-30T00:00:43.995Z",
       "items": 7
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-11-29T21:52:40.089Z",
+      "at": "2026-11-30T00:00:44.153Z",
       "items": 1
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-11-29T21:52:40.309Z",
-      "items": 2
+      "at": "2026-11-30T00:00:44.397Z",
+      "items": 1
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-11-29T21:52:40.652Z",
-      "items": 14
+      "at": "2026-11-30T00:00:44.724Z",
+      "items": 15
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-11-29T21:52:41.156Z",
+      "at": "2026-11-30T00:00:45.137Z",
       "items": 14
     }
   },
   "tgOffset": 829774786,
   "today": {
-    "date": "2026-11-29",
-    "count": 5,
-    "published": [
-      {
-        "slug": "albania-protests-tirana-2026",
-        "title": "Clashes and Protests in Tirana: Demonstrators Confront Police",
-        "at": "2026-11-29T01:59:08+02:00",
-        "section": "israelis"
-      },
-      {
-        "slug": "cards-overtake-cash-greece-ecb",
-        "title": "Cards Overtake Cash in Greek Shops for the First Time",
-        "at": "2026-11-29T01:59:59+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "greece-receives-israeli-defense-shipment",
-        "title": "Greece Receives First Shipment of Israeli-Made Precision Munitions",
-        "at": "2026-11-29T07:30:21+02:00",
-        "section": "israelis"
-      },
-      {
-        "slug": "argos-storm-red-code-athens",
-        "title": "↻ Storm Argos: Heavy rainfall hits the Attica region in Greece",
-        "at": "2026-11-29T07:31:03+02:00",
-        "section": "breaking"
-      },
-      {
-        "slug": "greek-hotels-second-mediterranean-satisfaction",
-        "title": "Greek Hotels Rank Second in Mediterranean for Guest Satisfaction",
-        "at": "2026-11-29T07:31:27+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "athens-metro-line-2-early-closure-2",
-        "title": "Athens: Four stations on Metro Line 2 to close earlier starting Sunday",
-        "at": "2026-11-29T16:29:24+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "argos-storm-red-code-athens",
-        "title": "↻ Storm Argos Hits Greece: Heavy Rains, Flooding in Athens and Snow in the North",
-        "at": "2026-11-29T23:53:06+02:00",
-        "section": "breaking"
-      },
-      {
-        "slug": "argos-storm-red-code-athens",
-        "title": "↻ Athens Tram Line 7 Disrupted Due to Bad Weather and Fallen Tree",
-        "at": "2026-11-29T23:53:19+02:00",
-        "section": "breaking"
-      }
-    ],
-    "rejected": [
-      {
-        "title": "READ ALERT Warning: Storm ARGOS hits Greece with heavy rain, snow, winds at 10 B",
-        "reason": "Ίδιο θέμα με «Storm Argos in Greece: Red Code Alert Issued for Athens and Regions» – δεν γράφτηκε ξανά",
-        "at": "2026-11-28T23:59:24.138Z"
-      },
-      {
-        "title": "Κακοκαιρία Αργος: Σε ισχύ απαγορευτικό απόπλου – Εως 10 μποφόρ στο Αιγαίο - Kathimerini",
-        "reason": "Ίδιο θέμα με «Storm Argos: Heavy rainfall hits the Attica region in Greece» – δεν γράφτηκε ξανά",
-        "at": "2026-11-29T08:39:25.937Z"
-      },
-      {
-        "title": "Greece Golden Visa: Applications Drop and Tax Increase Expected",
-        "reason": "Ουδέτερη εκδοχή: Rule 9 violation / Direct Translation: The Hebrew text translates 'Golden Visa' as 'החברה הוותיקה' which is a nonsensical machine-translation error of the English words 'Golden' (misread/mistranslated) and 'Visa'.",
-        "at": "2026-11-29T14:28:26.619Z"
-      },
-      {
-        "title": "Greece Deploys New High-Resolution Satellite Mapping System",
-        "reason": "Ουδέτερη εκδοχή: The Hebrew tldr bullet 3 contains an invented word or error ('מרכז החופש והחלל היווני' instead of 'המרכז היווני לחלל', as 'החופש' is not in the source text).",
-        "at": "2026-11-29T14:28:35.704Z"
-      },
-      {
-        "title": "Η κακοκαιρία «Άργος» σφυροκοπά τη χώρα, 112 σε Αττική, Εύβοια, Σκύρο – Πού υπάρχουν σοβαρά προβλήματα",
-        "reason": "Ίδιο θέμα με «Storm Argos: Heavy rainfall hits the Attica region in Greece» – δεν γράφτηκε ξανά",
-        "at": "2026-11-29T14:28:54.360Z"
-      },
-      {
-        "title": "Στα «λευκά» τα ορεινά της Λάρισας και της Μαγνησίας",
-        "reason": "Ίδιο θέμα με «Storm Argos: Heavy rainfall hits the Attica region in Greece» – δεν γράφτηκε ξανά",
-        "at": "2026-11-29T14:28:58.843Z"
-      },
-      {
-        "title": "Orange Thunderstorm Warning issued for Greece - Dodekanisa Islands",
-        "reason": "λείπει γλώσσα",
-        "at": "2026-11-29T17:42:47.413Z"
-      },
-      {
-        "title": "Κακοκαιρία Άργος: Επελαύνει με μανιώδεις ανέμους – Αγνοούμενος στον Φλοίσβο, εγκλωβισμένοι στην Κοζάνη, πού θα χτυπήσει τη Δευτέρα",
-        "reason": "Ίδιο θέμα με «Storm Argos: Heavy rainfall hits the Attica region in Greece» – δεν γράφτηκε ξανά",
-        "at": "2026-11-29T17:42:47.977Z"
-      }
-    ],
-    "errors": [],
-    "fb": [
-      {
-        "slug": "greece-receives-israeli-defense-shipment",
-        "at": "2026-11-29T05:30:22.245Z"
-      },
-      {
-        "slug": "athens-metro-line-2-early-closure-2",
-        "at": "2026-11-29T14:29:24.470Z"
-      }
-    ],
-    "ig": []
+    "date": "2026-11-30",
+    "count": 0,
+    "published": [],
+    "rejected": [],
+    "errors": []
   },
   "history": [
+    {
+      "date": "2026-11-29",
+      "count": 5,
+      "rejected": 8
+    },
     {
       "date": "2026-11-28",
       "count": 3,
@@ -2147,36 +2057,20 @@
       "date": "2026-10-01",
       "count": 11,
       "rejected": 12
-    },
-    {
-      "date": "2026-09-30",
-      "count": 14,
-      "rejected": 12
     }
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-11-29T21:52:42.153Z",
-    "considered": 17,
-    "picked": 2,
+    "at": "2026-11-30T00:00:46.304Z",
+    "considered": 6,
+    "picked": 0,
     "items": [
-      "· gct | Greeks in Hollywood: The Greek Roots of Law & Order Star Angie Harmon",
-      "· naftemporiki | Κακοκαιρία «Άργος»: Δεν σταματά να χτυπάει το 112",
-      "· ert | Το Ισραήλ δηλώνει ότι θα επιτρέψει σε ένα αρχικό πιλοτικό πρόγραμμα την ανάπτυξη της «Διεθ",
-      "· ingr | «Άργος»: Σαρωτική επέλαση της κακοκαιρίας – Μεγάλα ύψη βροχής και θυελλώδεις άνεμοι – Οι π",
-      "· gn-kathimerini | Κακοκαιρία «Αργος»: Εκλεισε γέφυρα στη Ραφήνα, πτώση κολόνας στα Καλύβια - Kathimerini",
-      "· ingr | 112 για Κέα, Κύθνο, Μήλο, Χανιά και Ρέθυμνο – «Περιορίστε τις μετακινήσεις»",
-      "· gct | Varosha Refugee Finds Family Building Gone on Google Maps",
-      "· naftemporiki | Κακοκαιρία «Αργος»:112 και στην Σέριφο – Απαγόρευση μετακίνησης σε παραλιακή οδό",
-      "· gct | Tasoulas Visits Halki Seminary, Puts Reopening Back on the Agenda",
-      "· gn-iefimerida | Κακοκαιρία «Άργος»: Απαγόρευση μετακινήσεων στη Σέριφο με μήνυμα από το 112 - iefimerida.g",
-      "· gn-kathimerini | Κακοκαιρία «Αργος»: Κλειστά τη Δευτέρα τα σχολεία στον Δήμο Λουτρακίου – Περαχώρας – Αγίων",
-      "✓ ingr | Προβλήματα στην κυκλοφορία του Τραμ λόγω της κακοκαιρίας «Άργος»",
-      "· gn-kathimerini | Κακοκαιρία «Αργος»: Ποια σχολεία θα παραμείνουν κλειστά τη Δευτέρα - Kathimerini",
-      "· ingr | Καιρός: Η απόκλιση από τα κλιματικά δεδομένα που φέρνει η κακοκαιρία – «Τούτος ο Άργος δαγ",
-      "· gn-iefimerida | Πού θα είναι κλειστά τα σχολεία τη Δευτέρα λόγω της κακοκαιρίας «Άργος» - iefimerida.gr",
-      "· ingr | Κλειστά σχολεία λόγω της κακοκαιρίας «Άργος» – Σε ποιες περιοχές δεν θα λειτουργήσουν",
-      "✓ ingr | Κακοκαιρία Άργος: Έπεσε το νερό ενός μήνα σε 20 ώρες – Χείμαρροι οι δρόμοι στην Αττική, πυ"
+      "· gct | Petros Iakovidis Unveils New Song “Isos” in His MadWalk Debut",
+      "· gct | Turkey Blocked More Than 2,100 X Accounts in Two Months, Watchdog Says",
+      "· gct | Spain’s China Policy Could Shift After Sánchez Defeat: Why Greece Should Watch",
+      "· ingr | Το Ισραήλ προχωρά στην πρώτη εκτέλεση βάσει του νέου νόμου για την «θανατική ποινή μόνο γι",
+      "· gct | Agios Andreas Feast Day: Patras Honours Its Patron Saint",
+      "· gn-iefimerida | Κακοκαιρία «Άργος»: Μπαράζ μηνυμάτων από το 112 για περιορισμό μετακινήσεων τη Δευτέρα -Πώ"
     ]
   },
   "evergreenDone": [
