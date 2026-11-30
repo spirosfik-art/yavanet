@@ -1,0 +1,60 @@
+{
+  "slug": "azerbaijan-airlines-baku-tel-aviv-tunesian-crew",
+  "section": "israelis",
+  "publishedAt": "2026-11-30T14:57:39+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": {
+    "lat": 40.4093,
+    "lng": 49.8671,
+    "name": "Baku"
+  },
+  "sources": [
+    {
+      "name": "ΕΡΤ (ertnews.gr)",
+      "url": "https://www.ertnews.gr/eidiseis/ptisi-tis-azerbaijan-airlines-me-proorismo-to-tel-aviv-epestrepse-sto-mpakou-eksaitias-tis-parousias-tynisiou-sto-pliroma/"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/7418644/pexels-photo-7418644.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Pilot using tablet for navigation inside an airplane cockpit, showcasing aviation technology.",
+    "credit": "Photo: Leah Newhouse / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/dashboard-in-helicopter-cockpit-7418644/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "טיסת אזרבייג'ן איירליינס לתל אביב חזרה למקומה",
+    "dek": "המטוס שב לבאקו בעקבות נוכחות איש צוות מטוניסיה, בהתאם להנחיות המועצה לביטחון לאומי.",
+    "tldr": [
+      "טיסת אזרבייג'ן איירליינס לתל אביב חזרה לבאקו עם 189 נוסעים.",
+      "הסיבה: איש צוות טוניסי ששהה על המטוס בניגוד לנהלי הביטחון.",
+      "החברה נדרשת להחליף את הצוות בטרם תחדש את הטיסה."
+    ],
+    "means": "המקרה נוגע לנוסעים הישראלים הטסים בנתיבים בינלאומיים ומדגיש את יישום נהלי הביטחון המחמירים בטיסות לישראל.",
+    "body": "טיסה של חברת אזרבייג'ן איירליינס שהייתה בדרכה לתל אביב ועליה 189 נוסעים נאלצה לשוב למקומה בבאקו. לפי דיווחים רשמיים, המהלך בוצע בהוראת המועצה לביטחון לאומי לאחר שהתברר כי בין אנשי הצוות נמצא אזרח טוניסיה. על פי הנהלים, אנשי צוות ממדינות שאינן מקיימות קשרים דיפלומטיים עם ישראל אינם מורשים לשרת בטיסות ליעד. הנושא התברר לאחר שהמטוס כבר המריא, והחברה תדרש להחליף את הצוות לפני חידוש הטיסה."
+  },
+  "en": {
+    "title": "Azerbaijan Airlines Tel Aviv flight returns to Baku",
+    "dek": "Flight turned back due to a Tunisian crew member onboard, following National Security Council directives.",
+    "tldr": [
+      "An Azerbaijan Airlines flight to Tel Aviv returned to Baku with 189 passengers.",
+      "The return was ordered due to a Tunisian crew member onboard.",
+      "The airline must replace the crew before resuming the flight."
+    ],
+    "means": "This highlights the strict security protocols applied to commercial flights heading to Israel.",
+    "body": "An Azerbaijan Airlines flight headed to Tel Aviv with 189 passengers was forced to return to Baku after it was discovered that a Tunisian national was among the crew members. According to official reports, the decision was made by the National Security Council under heightened security measures. Israeli protocols do not permit crew members from countries without diplomatic relations with Israel to work on flights bound for the country. The airline is required to replace the flight crew before the aircraft can depart again for Tel Aviv."
+  },
+  "meta": {
+    "itemId": "9cabea17d8cb",
+    "imageQuery": "airplane cockpit flight",
+    "sourceHash": "fb335ea220cf",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-11-30T12:57:39.668Z",
+    "official": false
+  }
+}
