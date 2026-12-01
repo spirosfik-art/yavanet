@@ -1655,233 +1655,36 @@
     "5ae17f244c63": 1796073417810,
     "801367cb68ab": 1796073417810,
     "7dc2a101ab59": 1796073417810,
-    "5a1be2b32502": 1796073417810
+    "5a1be2b32502": 1796073417810,
+    "a0c43355bfb9": 1796095582107,
+    "b46cc941511f": 1796095582107,
+    "0282ca73f48d": 1796095582107,
+    "22f3a5adbd00": 1796095582107,
+    "684d8e340b76": 1796095582107,
+    "9bbc0a54803d": 1796095582107,
+    "00e84c1c0a79": 1796095582107,
+    "fadd6ff7fca5": 1796095582107,
+    "f2c73448f8a7": 1796095582107,
+    "c60f5721f2d6": 1796095582107,
+    "f49614c45662": 1796095582107,
+    "f4d9af3fd16a": 1796095582107,
+    "9a8c4eb248c2": 1796095582107,
+    "1a2c6020dc69": 1796095582107,
+    "947dddbc0188": 1796095582107,
+    "27523261b7ce": 1796095582107,
+    "9cd683d8e5e2": 1796095582107,
+    "ed5a950ad662": 1796095582107,
+    "c51bcb6c671b": 1796095582107,
+    "295dc8c7d17f": 1796095582107,
+    "88169f6b495e": 1796095582107,
+    "b886c34bcb53": 1796095582107,
+    "435c25d0d69f": 1796095582107,
+    "6be0e8409607": 1796095582107,
+    "e10eb2f8ea48": 1796095582107,
+    "2ccb304b5af1": 1796095582107,
+    "0ce0ef82df5b": 1796095582107
   },
-  "pending": {
-    "2ce202": {
-      "createdAt": 1796073440491,
-      "item": {
-        "title": "Νέα μεγάλη απεργία στις 15 Δεκεμβρίου -Ποιοι συμμετέχουν και τι θα γίνει με τα ΜΜΜ - iefimerida.gr",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZDZpS1FxOS16TGlLMWMwNk43bG55Rm5vSTZCbUo2RkpFVEstOFBXYzJYeDNJWXRqdFlNSVJmMDVuODQ5UlUwdmNVbXNfb0VXaGxFZWtaRmlUa3k1ekh2dUhHbU12MEtBMUhmWm05a3Jwc0QtMzF0ZV9xR0RtTjZkMUNVVVJxWVdidlBMUw?oc=5",
-        "summary": "Νέα μεγάλη απεργία στις 15 Δεκεμβρίου -Ποιοι συμμετέχουν και τι θα γίνει με τα ΜΜΜ &nbsp;&nbsp; iefimerida.gr",
-        "published": "Mon, 30 Nov 2026 12:30:33 GMT",
-        "id": "396bc1fce997",
-        "sourceId": "gn-iefimerida",
-        "sourceName": "iefimerida (μέσω Google News)",
-        "official": false,
-        "emergency": false,
-        "sectionHint": "politics",
-        "strike": true
-      },
-      "pick": {
-        "id": "396bc1fce997",
-        "section": "travel",
-        "priority": 10,
-        "sensitive": true,
-        "breaking": true,
-        "reason": "Major upcoming general strike on December 15 affecting public transport and mass transit in Athens, crucial for tourists and Israeli travelers.",
-        "item": {
-          "title": "Νέα μεγάλη απεργία στις 15 Δεκεμβρίου -Ποιοι συμμετέχουν και τι θα γίνει με τα ΜΜΜ - iefimerida.gr",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZDZpS1FxOS16TGlLMWMwNk43bG55Rm5vSTZCbUo2RkpFVEstOFBXYzJYeDNJWXRqdFlNSVJmMDVuODQ5UlUwdmNVbXNfb0VXaGxFZWtaRmlUa3k1ekh2dUhHbU12MEtBMUhmWm05a3Jwc0QtMzF0ZV9xR0RtTjZkMUNVVVJxWVdidlBMUw?oc=5",
-          "summary": "Νέα μεγάλη απεργία στις 15 Δεκεμβρίου -Ποιοι συμμετέχουν και τι θα γίνει με τα ΜΜΜ &nbsp;&nbsp; iefimerida.gr",
-          "published": "Mon, 30 Nov 2026 12:30:33 GMT",
-          "id": "396bc1fce997",
-          "sourceId": "gn-iefimerida",
-          "sourceName": "iefimerida (μέσω Google News)",
-          "official": false,
-          "emergency": false,
-          "sectionHint": "politics",
-          "strike": true
-        }
-      },
-      "draft": {
-        "slug": "greece-general-strike-december-15",
-        "section": "travel",
-        "sensitive": true,
-        "breaking": true,
-        "geo": {
-          "lat": 37.9838,
-          "lng": 72.7275
-        },
-        "strike": {
-          "dates": [
-            "2026-12-15"
-          ],
-          "sectors": [
-            "public-sector",
-            "transport"
-          ],
-          "hours": "all day",
-          "he": "שביתה כללית ביוון ב-15 בדצמבר, כולל תחבורה ציבורית.",
-          "en": "General strike in Greece on December 15, including public transport."
-        },
-        "alert": {
-          "he": "שביתה ביוון",
-          "en": "Strike in Greece"
-        },
-        "imageKey": "strike",
-        "imageQuery": "protest street greece strike",
-        "he": {
-          "title": "שביתה חדשה ביוון: מה צפוי ב-15 בדצמבר בתחבורה הציבורית",
-          "seoTitle": "שביתה ביוון ב-15 בדצמבר: מה יפעל ומה חשוב לדעת",
-          "seoDesc": "שביתה חדשה וגדולה מתוכננת ביוון ב-15 בדצמבר. כל הפרטים המעודכנים על המשתתפים, התחבורה הציבורית וההשפעה האפשרית על המטיילים.",
-          "keywords": [
-            "שביתה ביוון",
-            "יוון דצמבר",
-            "תחבורה ציבורית יוון",
-            "שביתה באתונה",
-            "חדשות יוון"
-          ],
-          "dek": "שביתה ארצית חדשה וגדולה צפויה לצאת לפועל ביוון ב-15 בדצמבר, והיא צפוית להשפיע על שירותים שונים ועל התחבורה הציבורית.",
-          "tldr": [
-            "שביתה חדשה ביוון נקבעה לתאריך 15 בדצמבר.",
-            "השביתה צפויה להשפיע על התחבורה הציבורית (MMM).",
-            "מומלץ לעקוב אחר עדכונים רשמיים לקראת המועד."
-          ],
-          "means": "אם אתם מתכננים חופשה ביוון או טיסה בימים הקרובים, חשוב לעקוב אחר ההודעות הרשמיות של חברות התעופה וחברות התחבורה. בדקו היטב את זמני ההגעה שלכם והיערכו לשינויים פוטנציאליים בלוחות הזמנים של התחבורה הציבורית.",
-          "body": "## פרטי השביתה ביוון ב-15 בדצמבר\n\nרשויות העבודה ביוון הודיעו על קיומה של שביתה חדשה וגדולה שצפויה להתקיים ב-15 בדצמבר. מדובר במהלך מחאה שצפוי להשפיע על מגזרים שונים במדינה, עם דגש מיוחד על מערך התחבורה הציבורית המקומי (MMM).\n\n## השפעה על התחבורה הציבורית\n\nבמסגרת השביתה, צפויים שיבושים והפסקי פעילות חלקיים או מלאים במערכות התחבורה הציבורית המרכזיות. ציבור הנוסעים והתיירים השוהים ביעד מתבקשים לקחת בחשבון את האפשרות של עיכובים או ביטולים בשירותים השונים.\n\n## מה מומלץ לעשות\n\nלקראת תאריך השביתה, מומלץ להישאר מעודכנים דרך אמצעי התקשורת המקומיים וההודעות הרשמיות של מפעילי התחבורה. יש לוודא מראש את סטטוס ההגעה של אמצעי התחבורה שבהם אתם מתכוונים להשתמש.\n\n## שאלות נפוצות\n\n**האם השביתה תתקיים ב-15 בדצמבר?**\nכן, השביתה המרכזית צפויה להיערך ב-15 בדצמבר.\n\n**אילו תחומים צפויים להיות מושפעים מהשביתה?**\nהשביתה תכלול גורמים שונים וכן צפויה להשפיע על מערך התחבורה הציבורית (MMM).\n\n**היכן ניתן למצוא עדכונים נוספים על השיבושים?**\nמומלץ לעקוב אחר הודעות רשמיות של רשויות התחבורה וגופי החדשות המקומיים ביוון לקראת המועד."
-        },
-        "en": {
-          "title": "New major strike in Greece on December 15 affecting public transport",
-          "seoTitle": "Greece strike December 15: transport and updates",
-          "seoDesc": "A new major strike is announced in Greece for December 15. Check the details regarding public transport and what travelers should know.",
-          "keywords": [
-            "strike in greece",
-            "greece december 15",
-            "public transport greece",
-            "greece travel updates",
-            "athens strike"
-          ],
-          "dek": "A new large-scale strike is scheduled to take place across Greece on December 15, impacting various sectors including public transport.",
-          "tldr": [
-            "A new general strike is set for December 15 in Greece.",
-            "Public transport (ΜΜΜ) services are expected to be affected.",
-            "Travelers should monitor official announcements ahead of the date."
-          ],
-          "means": "If you are planning to travel to Greece or are currently there, keep a close eye on official announcements from transport operators and airlines. Allow extra time for your journeys and check for real-time updates regarding any service disruptions.",
-          "body": "## Details of the Strike on December 15\n\nLabor authorities in Greece have announced a new major strike scheduled for December 15. The mobilization is expected to involve various workers and impact key public services across the country.\n\n## Impact on Public Transport\n\nAs part of the upcoming action, the local public transport network (ΜΜΜ) is expected to experience disruptions. Travelers and residents in the affected areas should anticipate potential changes to regular schedules and service availability.\n\n## Recommended Steps for Travelers\n\nAnyone with travel plans during this period should stay informed through official channels and local news updates. Checking directly with service providers is strongly advised before heading out.\n\n## FAQ\n\n**Is the general strike happening on December 15?**\nYes, the new major strike is scheduled for December 15.\n\n**Will public transport be affected by the strike?**\nYes, public transport services (ΜΜΜ) are among the sectors expected to participate.\n\n**Where can I check for real-time updates regarding the strike?**\nTravelers should check official transport operator announcements and local Greek news sources for the latest information."
-        }
-      },
-      "text": "Νέα μεγάλη απεργία στις 15 Δεκεμβρίου -Ποιοι συμμετέχουν και τι θα γίνει με τα ΜΜΜ - iefimerida.gr\nΝέα μεγάλη απεργία στις 15 Δεκεμβρίου -Ποιοι συμμετέχουν και τι θα γίνει με τα ΜΜΜ &nbsp;&nbsp; iefimerida.gr",
-      "issues": [],
-      "el": {
-        "title": "Νέα μεγάλη απεργία στην Ελλάδα στις 15 Δεκεμβρίου με επιπτώσεις στα μέσα μαζικής μεταφοράς",
-        "dek": "Μια νέα ευρείας κλίμακας απεργία έχει προγραμματιστεί να πραγματοποιηθεί σε ολόκληρη την Ελλάδα στις 15 Δεκεμβρίου, επηρεάζοντας διάφορους τομείς, συμπεριλαμβανομένων των μέσων μαζικής μεταφοράς.",
-        "tldr": [
-          "Μια νέα γενική απεργία έχει προγραμματιστεί για τις 15 Δεκεμβρίου στην Ελλάδα.",
-          "Οι υπηρεσίες των μέσων μαζικής μεταφοράς (ΜΜΜ) αναμένεται να επηρεαστούν.",
-          "Οι ταξιδιώτες θα πρέπει να παρακολουθούν τις επίσημες ανακοινώσεις ενόψει της ημερομηνίας."
-        ]
-      },
-      "notified": true
-    },
-    "aa9eab": {
-      "createdAt": 1796073522823,
-      "item": {
-        "title": "Frigate “Nearchos” arrives in Greece; 2nd Belharra for the Navy (Video)",
-        "url": "https://www.keeptalkinggreece.com/2026/11/30/frigatenearchos-in-greece-secondbelharra-for-greek-navy/",
-        "summary": "The new FDI frigate “Nearchos” arrived at the Frigate Command at Salamis Naval Base on Monday, completing its integration into the Hellenic Navy. VIDEO: Frigate “Nearchos” sailing in the Saronic Gulf on Nov 30 Τhe arrival was attended by National Defence Minister Nikos Dendias, who was present for the frigate’s ceremonial reception at sea in […]\n The post Frigate “Nearchos” arrives in Greece; 2nd Belharra for the Navy (Video) appeared first on Keep Talking Greece .",
-        "published": "Mon, 30 Nov 2026 17:17:30 +0000",
-        "id": "bb78228c5ba7",
-        "sourceId": "ktg",
-        "sourceName": "Keep Talking Greece",
-        "official": false,
-        "emergency": false,
-        "sectionHint": "politics",
-        "strike": false
-      },
-      "pick": {
-        "id": "bb78228c5ba7",
-        "section": "politics",
-        "priority": 6,
-        "sensitive": true,
-        "breaking": false,
-        "reason": "Arrival of the second FDI Belharra frigate 'Nearchos' at Salamis Naval Base highlights Greece's defense developments, relevant to strategic and economic observers.",
-        "item": {
-          "title": "Frigate “Nearchos” arrives in Greece; 2nd Belharra for the Navy (Video)",
-          "url": "https://www.keeptalkinggreece.com/2026/11/30/frigatenearchos-in-greece-secondbelharra-for-greek-navy/",
-          "summary": "The new FDI frigate “Nearchos” arrived at the Frigate Command at Salamis Naval Base on Monday, completing its integration into the Hellenic Navy. VIDEO: Frigate “Nearchos” sailing in the Saronic Gulf on Nov 30 Τhe arrival was attended by National Defence Minister Nikos Dendias, who was present for the frigate’s ceremonial reception at sea in […]\n The post Frigate “Nearchos” arrives in Greece; 2nd Belharra for the Navy (Video) appeared first on Keep Talking Greece .",
-          "published": "Mon, 30 Nov 2026 17:17:30 +0000",
-          "id": "bb78228c5ba7",
-          "sourceId": "ktg",
-          "sourceName": "Keep Talking Greece",
-          "official": false,
-          "emergency": false,
-          "sectionHint": "politics",
-          "strike": false
-        }
-      },
-      "draft": {
-        "slug": "frigate-nearchos-arrives-in-greece",
-        "section": "politics",
-        "sensitive": false,
-        "breaking": false,
-        "geo": {
-          "lat": 37.9583,
-          "lng": 23.5556
-        },
-        "strike": null,
-        "alert": {
-          "he": "צי יוון",
-          "en": "Greek Navy"
-        },
-        "imageKey": "sea",
-        "imageQuery": "naval frigate sea defense",
-        "he": {
-          "title": "הפְּרִיגָטָה השנייה מסוג בלהרה הגיעה ליוון",
-          "seoTitle": "פריגטה חדשה בצי יוון: נארכוס הגיעה לבסיס סלמיס",
-          "seoDesc": "הפריגטה השנייה מסוג FDI HN בשם נארכוס הגיעה לבסיס הימי בסלמיס כחלק מתוכנית ההתעצמות של יוון עד 2030. כל הפרטים ביוונט.",
-          "keywords": [
-            "יוון",
-            "צי יוון",
-            "פריגטה בלהרה",
-            "ביטחון ביוון",
-            "אגנדה 2030 יוון"
-          ],
-          "dek": "הפְּרִיגָטָה החדשה \"נארכוס\" נקלטה רשמית בבסיס הצי בסלמיס בנוכחות שר ההגנה ניקוס דנדיאס, כחלק מתוכנית הרכש הימית של יוון.",
-          "tldr": [
-            "הפריגטה השנייה מסוג FDI HN, המכונה בלהרה, הגיעה לבסיס סלמיס.",
-            "שר ההגנה ניקוס דנדיאס השתתף בקבלת הפנים הרשמית במפרץ פאלירו.",
-            "הכלי צפוי לשדרוג מתקדם עד שנת 2030 כחלק מתוכנית ההתעצמות."
-          ],
-          "means": "מדובר בעדכון מדיני-ביטחוני שאינו משפיע ישירות על תיירים או משקיעים ישראלים ביוון. אין שינויים בטיסות, בתחבורה או בהתנהלות השוטפת במדינה.",
-          "body": "## הגעת הפריגטה נארכוס לבסיס סלמיס\n\nהפריגטה החדשה \"נארכוס\" הגיעה ביום שני אל פיקוד הפריגטות בבסיס הימי בסלמיס והשלימה את שילובמה בצי ההלני. ההגעה לוותה בטקס קבלת פנים ימי במפרץ סרוניק ובמפרץ פאלירו, בהשתתפות שר ההגנה הלאומית ניקוס דנדיאס.\n\nלפי הודעת משרד ההגנה, נארכוס התקבלה על ידי הפריגטה הראשונה בסדרה \"קימון\", לצד שתי ספינות טילים מהירות ושתי סירות של כוחות מיוחדים. מדובר בציוד מתקדם המצטרף לשורות הצי במסגרת תוכנית ההצטיידות הרחבה של המדינה.\n\n## שילוב מערכות מתקדמות ובניית הצי העתידי\n\nבמהלך אירוע הקבלה, הדגיש שר ההגנה דנדיאס את חשיבות השילוב בין פלטפורמות קונבנציונליות מתקדמות לבין מערכות אוטונומיות. לדבריו, שילוב זה מסייע בבניית הצי של המאה ה-21, אשר יפעל כיסוד ליציבות באזור.\n\nהצטיידות זו מתבצעת במסגרת תוכנית הרפורמות המכונה \"אגנדה 2030\". השר ציין כי עד סוף עשור זה צפויה הנארכוס לשדרוג לתצורת FDI Standard 2 +++ המתקדמת ביותר, במטרה לחזק את יכולות ההגנה והריבונות של המדינה בהתאם למשפט הבינלאומי.\n\n## תוכניות עתידיות לצי ההלני\n\nהפריגטה נארכוס היא השנייה מסוגה (FDI HN או קלאס-בלהרה) המגיעה למים הטריטוריאליים של יוון, מיד אחרי קודמתה \"קימון\". בהמשך צפויות להצטרף לצי גם הפריגטות \"פורמיון\" ו\"תמיסטוקלס\", אשר יחתמו את שלבי האספקה המתוכננים לפעילות הימית.\n\nמשרד ההגנה הדגיש כי כלל תהליכי החימוש נועדו לשמש כגורם הרתעה ויציבות אזורית בלבד, מבלי לפגוע בשגרת החיים האזרחית במדינה או בתנועת המטוסים והמעבורות אל היעדים השונים ביוון.\n\n## שאלות נפוצות\n\n**האם הגעת הפריגטה משפיעה על טיסות או תיירות ביוון?**\nלא, מדובר באירוע ביטחוני פנימי של הצי היווני שאינו משפיע כלל על טיסות, שדות תעופה, מעבורות או מוקדי תיירות.\n\n**אילו עוד פריגטות צפויות להצטרף לצי היווני בהמשך?**\nבהתאם להודעת משרד ההגנה, הפריגטות הבאות המיועדות להצטרף לצי הן \"פורמיון\" ו\"תמיסטוקלס\"."
-        },
-        "en": {
-          "title": "Frigate Nearchos Arrives in Greece for the Hellenic Navy",
-          "seoTitle": "New Frigate Nearchos Arrives in Greece at Salamis Base",
-          "seoDesc": "The second FDI HN Belharra-class frigate Nearchos has arrived at Salamis Naval Base as part of Greece's Agenda 2030 naval modernization.",
-          "keywords": [
-            "Greece navy",
-            "Frigate Nearchos",
-            "Belharra Greece",
-            "Hellenic Navy",
-            "Agenda 2030 Greece"
-          ],
-          "dek": "The new FDI frigate Nearchos has officially arrived at the Salamis Naval Base, attended by National Defence Minister Nikos Dendias.",
-          "tldr": [
-            "The second FDI HN frigate, Nearchos, completed its integration into the Hellenic Navy.",
-            "National Defence Minister Nikos Dendias attended the ceremonial reception in the Saronic Gulf.",
-            "The acquisition forms part of Greece's Agenda 2030 defense modernization program."
-          ],
-          "means": "This defense update has no impact on tourists, investors, or residents in Greece. Normal travel, transport, and daily operations continue as usual.",
-          "body": "## Arrival of Frigate Nearchos at Salamis\n\nThe new FDI frigate \"Nearchos\" arrived at the Frigate Command at Salamis Naval Base, completing its integration into the Hellenic Navy. National Defence Minister Nikos Dendias attended the ceremonial reception at sea in the Saronic Gulf.\n\nAccording to the Ministry of National Defence, Nearchos was welcomed in Faliro Bay by the Hellenic Navy's first FDI HN frigate, \"Kimon\", alongside two fast attack missile craft and two special operations vessels as part of the formal integration.\n\n## Modernization and Operational Approach\n\nSpeaking from the ship's bridge, Minister Dendias highlighted the new operational approach adopted by the Hellenic Navy, combining state-of-the-art conventional platforms with autonomous systems to build a 21st-century naval force.\n\nThis acquisition is a core component of \"Agenda 2030\", aimed at establishing Greece as a force for stability in the region. By 2030, Nearchos is scheduled to be upgraded to the FDI Standard 2 +++ configuration, described as an advanced naval configuration.\n\n## Future Additions to the Fleet\n\nFollowing Kimon, Nearchos is the second FDI HN Belharra-class frigate to enter Greek waters. Additional vessels, namely the frigates \"Formion\" and \"Themistocles\", are scheduled to join the Hellenic Navy fleet in subsequent phases.\n\nThe Ministry reiterated that Greece's defense acquisitions are intended solely for deterrence, stability, and defending its sovereign rights under international law, maintaining normal civil conditions across the country.\n\n## FAQ\n\n**Does the arrival of the frigate affect flights or ferries in Greece?**\nNo, this is an internal Hellenic Navy event with no impact on commercial flights, ferries, or tourist travel.\n\n**Which frigates are scheduled to join the Hellenic Navy next?**\nAccording to the official Ministry announcement, the frigates \"Formion\" and \"Themistocles\" are next in line to join the fleet."
-        }
-      },
-      "text": "Frigate “Nearchos” arrives in Greece; 2nd Belharra for the Navy (Video)\n FEATURED Politics Greece \n November 30, 2026 \n 1 min. read \n Share\n Facebook\n Twitter\n Pinterest\n WhatsApp\n Linkedin\n Email\n The new FDI frigate “Nearchos” arrived at the Frigate Command at Salamis Naval Base on Monday, completing its integration into the Hellenic Navy. \n VIDEO : Frigate “Nearchos” sailing in the Saronic Gulf on Nov 30\n Τhe arrival was attended by National Defence Minister Nikos Dendias, who was present for the frigate’s ceremonial reception at sea in the Saronic Gulf. \n According to an official announcement by the Ministry of National Defence, the ‘Nearchos’ was welcomed in Faliro Bay by the Hellenic Navy’s first FDI HN frigate, ‘Kimon’, two fast attack missile craft and two special operations vessels. \n Minister Dendias highlighted that the incorporation of the second FDI frigate, ‘Nearchos’, together with the new operational approach adopted by the Hellenic Navy – namely, cooperation between state-of-the-art conventional platforms on the one hand and autonomous systems on the other – was helping to build the Navy of the 21st century, which he described as potentially one of the most advanced navies in the world. \n Speaking from the ship’s bridge, Dendias stressed that the acquisition of FDI frigates, also known as Belharra-class vessels, formed part of the ‘Agenda 2030’. He added that this was an effort by Greece to act as a force for stability in the turbulent region in which it is situated. \n By 2030 ‘Nearchos’ will have been upgraded to the FDI Standard 2 +++ configuration, which Dendias described as ‘the most advanced and most powerful ship of its class in the world’. \n Defence minister Dendias stressed that Greece was arming itself for one reason only: “to act as a force for stability and deterrence, and to be able to defend its sovereignty and sovereign rights, as provided for under international law and international law alone.” \n Following ‘Kimon’, ‘Nearchos’ is the second FDI HN (Belharra-class) frigate to arrive in Greek waters. The frigates ‘Formion’ and ‘Themistocles’ are next scheduled to join the Hellenic Navy’s fleet. \n Share\n Facebook\n Twitter\n Pinterest\n WhatsApp\n Linkedin\n Email\n Tags \n Belharra \n frigate NEARCHOS \n Greece \n LEAVE A REPLY Cancel reply \n Popular News\n RED ALERT Warning: Storm ARGOS hits Greece with heavy rain, snow, winds at 10 B \n FEATURED \n November 28, 2026 \n Minister resigns from Mitsotakis gov’t just 2 weeks after appointment \n FEATURED \n November 28, 2026 \n Seven arrests for sexual abuse of 15-year-old girl in W. Greece \n FEATURED \n November 27, 2026 \n Floods and landslides in Corfu; dramatic evacuation of Animal Shelter (videos) \n FEATURED \n November 27, 2026 \n RED ALERT weather warning for Crete and Dodecanese (video) \n FEATURED \n November 30, 2026 \n We want your opinion\n Polls \n &nbsp;Loading ...\n Weather Greece Live\n Find us\n Facebook \n RSS \n Twitter \n Latest News\n “Greece moving from using to producing AI,” says Digital Gov’t Min \n November 30, 2026 \n Over 3,000 migrants arrive in Crete in the last few days \n November 30, 2026 \n PM Mitsotakis congratulates Feijoo on his victory in Spain \n November 30, 2026 \n RED ALERT weather warning for Crete and Dodecanese (video) \n November 30, 2026 \n Sea traffic disrupted as gale-force winds sweep across Greece \n November 30, 2026 \n RED ALERT Warning: Storm ARGOS hits Greece with heavy rain, snow, winds at 10 B \n November 28, 2026",
-      "issues": [],
-      "el": {
-        "title": "Η φρεγάτα «Νέαρχος» κατέφθασε στην Ελλάδα για το Πολεμικό Ναυτικό",
-        "dek": "Η νέα φρεγάτα FDI «Νέαρχος» κατέφθασε επίσημα στη Ναυτική Βάση Σαλαμίνας, παρουσία του Υπουργού Εθνικής Άμυνας Νίκου Δένδια.",
-        "tldr": [
-          "Η δεύτερη φρεγάτα FDI HN, ο «Νέαρχος», ολοκλήρωσε την ένταξή της στο Πολεμικό Ναυτικό.",
-          "Ο Υπουργός Εθνικής Άμυνας Νίκος Δένδιας παρέστη στην τελετή υποδοχής στον Σαρωνικό κόλπο.",
-          "Η απόκτησή της αποτελεί μέρος του αμυντικού προγράμματος εκσυγχρονισμού «Ατζέντα 2030» της Ελλάδας."
-        ]
-      },
-      "notified": true
-    }
-  },
+  "pending": {},
   "sourceStatus": {
     "pm": {
       "ok": false,
@@ -1891,12 +1694,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-11-30T21:16:43.755Z",
+      "at": "2026-12-01T03:26:09.181Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-11-30T21:16:44.837Z",
+      "at": "2026-12-01T03:26:10.057Z",
       "items": 2
     },
     "civilprotection": {
@@ -1907,27 +1710,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-11-30T21:16:46.804Z",
-      "items": 42
+      "at": "2026-12-01T03:26:12.220Z",
+      "items": 16
     },
     "usgs": {
       "ok": true,
-      "at": "2026-11-30T21:16:46.892Z",
+      "at": "2026-12-01T03:26:12.666Z",
       "items": 7
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-11-30T21:16:48.763Z",
+      "at": "2026-12-01T03:26:13.822Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-11-30T21:16:49.691Z",
+      "at": "2026-12-01T03:26:14.675Z",
       "items": 2
     },
     "gtp": {
       "ok": true,
-      "at": "2026-11-30T21:16:50.422Z",
+      "at": "2026-12-01T03:26:15.260Z",
       "items": 10
     },
     "toi-greece": {
@@ -1938,24 +1741,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-11-30T21:16:51.070Z",
+      "at": "2026-12-01T03:26:15.815Z",
       "items": 5
     },
     "gct": {
-      "ok": false,
-      "at": "2026-11-30T21:16:51.122Z",
-      "error": "HTTP 403",
-      "fails": 1
+      "ok": true,
+      "at": "2026-12-01T03:26:15.944Z",
+      "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-11-30T21:16:51.671Z",
-      "items": 2
+      "at": "2026-12-01T03:26:16.572Z",
+      "items": 5
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-11-30T21:16:51.915Z",
-      "items": 5
+      "at": "2026-12-01T03:26:17.086Z",
+      "items": 6
     },
     "ynet-greece": {
       "ok": true,
@@ -1964,12 +1766,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-11-30T21:16:45.369Z",
+      "at": "2026-12-01T03:26:11.028Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-11-30T21:16:52.898Z",
+      "at": "2026-12-01T03:26:17.824Z",
       "items": 0
     },
     "hcg": {
@@ -1980,110 +1782,63 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-11-30T21:16:54.631Z",
+      "at": "2026-12-01T03:26:19.620Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-11-30T21:16:54.870Z",
+      "at": "2026-12-01T03:26:19.823Z",
       "items": 10
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-11-30T21:16:55.009Z",
+      "at": "2026-12-01T03:26:20.010Z",
       "items": 4
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-11-30T21:16:55.283Z",
-      "items": 3
+      "at": "2026-12-01T03:26:20.271Z",
+      "items": 4
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-11-30T21:16:55.647Z",
-      "items": 11
+      "at": "2026-12-01T03:26:20.606Z",
+      "items": 10
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-11-30T21:16:56.053Z",
-      "items": 16
+      "at": "2026-12-01T03:26:20.980Z",
+      "items": 13
     }
   },
   "tgOffset": 829774786,
   "today": {
-    "date": "2026-11-30",
-    "count": 4,
+    "date": "2026-12-01",
+    "count": 1,
     "published": [
       {
-        "slug": "greece-golden-visa-and-property-tax-2026",
-        "title": "Greece Golden Visa: Investment Tiers and Property Tax Updates",
-        "at": "2026-11-30T09:59:04+02:00",
-        "section": "real-estate"
-      },
-      {
-        "slug": "argos-storm-red-code-athens",
-        "title": "↻ Storm Argos Batters Greece with Flooding, High Winds and Snow",
-        "at": "2026-11-30T09:59:48+02:00",
-        "section": "breaking"
-      },
-      {
-        "slug": "azerbaijan-airlines-baku-tel-aviv-tunesian-crew",
-        "title": "Azerbaijan Airlines Tel Aviv flight returns to Baku",
-        "at": "2026-11-30T14:57:39+02:00",
+        "slug": "nearchos-frigate-arrival-greece",
+        "title": "New frigate “Nearchos” arrives at Salamis Naval Base",
+        "at": "2026-12-01T05:26:05+02:00",
         "section": "israelis"
-      },
-      {
-        "slug": "digital-platform-orphan-inheritances-greece-2027",
-        "title": "Greece to launch digital platform for unclaimed inheritances in 2027",
-        "at": "2026-11-30T14:57:48+02:00",
-        "section": "real-estate"
-      },
-      {
-        "slug": "argos-storm-red-code-athens",
-        "title": "↻ Storm Argos: Gale-Force Winds Disrupt Ferry Services Across Greece",
-        "at": "2026-11-30T14:58:19+02:00",
-        "section": "breaking"
-      },
-      {
-        "slug": "argos-storm-red-code-athens",
-        "title": "↻ Severe Weather in Greece: Gale-Force Winds, Cold and Snow",
-        "at": "2026-11-30T23:18:13+02:00",
-        "section": "breaking"
-      },
-      {
-        "slug": "argos-storm-red-code-athens",
-        "title": "↻ Red Alert Weather Warning Issued for Crete and Dodecanese Amid Storm Argos",
-        "at": "2026-11-30T23:18:28+02:00",
-        "section": "breaking"
-      },
-      {
-        "slug": "greece-investment-gap-alpha-bank",
-        "title": "Alpha Bank report: Greece reduces investment gap but remains near the EU bottom",
-        "at": "2026-11-30T23:19:02+02:00",
-        "section": "politics"
       }
     ],
     "rejected": [
       {
-        "title": "Call for joint security agreement to protect Greece-Cyprus-Israel energy link",
-        "reason": "Ουδέτερη εκδοχή: Rule 1 and Rule 12 violation: The source states that an Israeli analyst (Shay Gal) urged Greece and Cyprus to unite. The article's Hebrew body falsely claims that 'Greece, Cyprus and Israel urged' ('יוון, קפריסין וישראל נקטו קריאה'), which misrepresents an analyst's opinion as an ac",
-        "at": "2026-11-30T21:16:41.174Z"
+        "title": "New major strike in Greece on December 15 affecting public transport",
+        "reason": "Ουδέτερη εκδοχή: The source mentions a strike on December 15 (Νέα μεγάλη απεργία στις 15 Δεκεμβρίου), but the body of the article mentions a 'general strike' (שביתה כללית / general strike) while the source does not state it is a general strike. Rule 8: Do not add facts that are not in the source.",
+        "at": "2026-12-01T03:25:42.227Z"
       }
     ],
     "errors": [],
-    "fb": [
-      {
-        "slug": "greece-golden-visa-and-property-tax-2026",
-        "at": "2026-11-30T07:59:04.741Z"
-      },
-      {
-        "slug": "azerbaijan-airlines-baku-tel-aviv-tunesian-crew",
-        "at": "2026-11-30T12:57:39.669Z"
-      }
-    ],
-    "ig": []
+    "fb": []
   },
   "history": [
+    {
+      "date": "2026-11-30",
+      "count": 4,
+      "rejected": 1
+    },
     {
       "date": "2026-11-29",
       "count": 5,
@@ -2378,49 +2133,41 @@
       "date": "2026-10-02",
       "count": 10,
       "rejected": 11
-    },
-    {
-      "date": "2026-10-01",
-      "count": 11,
-      "rejected": 12
     }
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-11-30T21:16:57.810Z",
-    "considered": 40,
-    "picked": 5,
+    "at": "2026-12-01T03:26:22.107Z",
+    "considered": 27,
+    "picked": 0,
     "items": [
-      "· naftemporiki | Κολομβία: Έκρηξη σε πλοίο που μετέφερε φιάλες αερίου – Έξι αγνοούμενοι, 15 τραυματίες",
-      "· gn-pm | Συζήτηση του Πρωθυπουργού Κυριάκου Μητσοτάκη με επτά επιχειρηματίες κάτω των 40 ετών, στο ",
-      "· naftemporiki | Κακοκαιρία: Κλειστά τα σχολεία στους Δήμους Ξάνθης και Μύκης, μια ώρα αργότερα στον Δήμο Φ",
-      "✓ ingr | Με θυελλώδεις βοριάδες, τσουχτερό κρύο, βροχές και χιόνια επιμένει η κακοκαιρία Άργος – Πο",
-      "✓ naftemporiki | Alpha Bank: Tρίτη θέση από το τέλος μεταξύ των «27» της ΕΕ η Ελλάδα στις επενδύσεις",
-      "· naftemporiki | «Όχι» Νετανιάχου στην προτροπή του Μλαντένοφ να σταματήσει το Ισραήλ τις δολοφονίες στελεχ",
-      "· gn-iefimerida | Κακοκαιρία «Άργος»: Τα σχολεία που θα είναι κλειστά την Τρίτη, ποια θα ανοίξουν αργότερα -",
-      "· naftemporiki | Γλυφάδα: Το «ιπτάμενο» σκέπαστρο ταξίδεψε 40 μέτρα με τους θυελλώδεις ανέμους",
-      "· ingr | Βέτο του προέδρου της Πολωνίας σε νομοσχέδια για την άμβλωση – Σχεδόν καθολική η απαγόρευσ",
-      "· gn-civilprotection | Ευ. Τουρνάς στη Βουλή: Προχωρούν οι διαδικασίες για την επιχειρησιακή ένταξη των νέων ελικ",
-      "· ert | Γάζα: Τρεις νεκροί, ανάμεσά τους δυο παιδιά, από πυρά του ισραηλινού στρατού",
-      "· gn-kathimerini | Πολωνία: Προεδρικό βέτο σε νομοσχέδια για την άμβλωση, παραμένει η σχεδόν καθολική απαγόρε",
+      "· gct | Free Open-Air Christmas Films Return to Athens",
+      "· ingr | Σαουδική Αραβία: Πυρκαγιά σε εγκατάσταση αερίου που μπήκε στο στόχαστρο των Χούθι",
+      "· ert | Σαουδική Αραβία: Πυρκαγιά σε εγκατάσταση φυσικού αερίου μετά από επίθεση των Χούθι",
+      "· gct | Six Greeks make Lloyd’s Top 25 of Global Shipping Power List",
+      "· ingr | Ισραήλ: Αρχισε στο κοινοβούλιο το ξήλωμα της δικαστικής μεταρρύθμισης του Νετανιάχου",
+      "· ert | Ισραήλ: Η Κνεσέτ αποδομεί τη δικαστική μεταρρύθμιση Νετανιάχου – Στο επίκεντρο οι διορισμο",
+      "· gct | Greek Village Sends 30,000 Christmas Trees to Market",
+      "· gct | NSW Premier Attends Launch of Omega-3 Refinery",
+      "· gct | Canberra’s Greek Theatre Now Heads to Mount Olympus",
+      "· gct | Greece Braces for Freezing Temperatures and Snow Around Athens",
+      "· naftemporiki | Κνεσέτ: Πρώτο βήμα για την κατάργηση της δικαστικής μεταρρύθμισης του Νετανιάχου",
+      "· ingr | Πολιτικός σεισμός στη Γαλλία: Οι Πράσινοι αποφασίζουν να στηρίξουν τον Μελανσόν στις προεδ",
+      "· gct | Migration Minister Warns of Asylum Freeze as Arrivals Surge",
+      "· gct | Greek Box Office Hit LAST CALL Heads to US Cinemas",
+      "· ingr | Φωτιά σημειώθηκε σε εργοτάξιο διαμερισμάτων υπό κατασκευή στο Πεκίνο",
+      "· gct | Storm Argos Leaves 1,639 Fire Service Calls in Attica",
+      "· gn-iefimerida | Ισραήλ: Μπένετ και Άιζενκοτ κοντά σε συμφωνία κυβερνητικής συνεργασίας -«Αγκάθι» η στράτευ",
+      "· gct | UN Chief Calls Cyprus Leaders to New York Before His Exit",
+      "· gct | Greece Puts €121 Million Into Defence Bank Alongside Turkey",
       "· gn-iefimerida | Κακοκαιρία «Άργος»: Βροχές, άνεμοι 10 μποφόρ και τσουχτερό κρύο -Πότε υποχωρούν τα φαινόμε",
-      "· ktg | “Greece moving from using to producing AI,” says Digital Gov’t Min",
-      "· gn-iefimerida | Γάζα: Τρεις νεκροί, ανάμεσά τους δύο παιδιά, από ισραηλινά πλήγματα - iefimerida.gr",
-      "· ert | Φωτιά σε μονοκατοικία στη Λευκοπηγή Κοζάνης",
-      "✓ ktg | Frigate “Nearchos” arrives in Greece; 2nd Belharra for the Navy (Video)",
-      "· minfin | Συναντήσεις του Κυριάκου Πιερρακάκη στο Λονδίνο με τον Υπουργό Οικονομικών του Ηνωμένου Βα",
-      "· gn-kathimerini | Κακοκαιρία – Αττική: Πάνω από 4.000 βλάβες στο δίκτυο ηλεκτροδότησης – Πού εντοπίζονται πρ",
-      "· gn-kathimerini | Κακοκαιρία «Αργος»: 17 θραύσεις αγωγών στα βόρεια προάστια από πτώσεις - Kathimerini",
-      "· gtp | Greece Records 27.1M International Air Arrivals in First Ten Months, but October Growth Sl",
-      "· minfin | Προγράμματα «Εξοικονομώ» και «Εξοικονομώ Επιχειρώ»: Παράταση έως τις 31 Μαρτίου 2027 σε συ",
-      "· gn-kathimerini | Σεισμός στο Μεξικό: Εκκενώθηκαν κτίρια, στους δρόμους οι κάτοικοι (βίντεο) - Kathimerini",
-      "· gn-pm | Πρόγραμμα του Πρωθυπουργού Κυριάκου Μητσοτάκη για αύριο, Τρίτη 1 Δεκεμβρίου 2026 - www.pri",
-      "· ktg | Over 3,000 migrants arrive in Crete in the last few days",
-      "· gn-civilprotection | Συνέντευξη του Υπουργού Κλιματικής Κρίσης και Πολιτικής Προστασίας Ευάγγελου Τουρνά στην ε",
-      "· gn-iefimerida | Πάνω από 1.200 πτώσεις δέντρων στην Αττική από την κακοκαιρία «Άργος» -Ριπές ανέμου έως 16",
-      "· gn-iefimerida | Η κακοκαιρία «Άργος» σάρωσε το Άλσος Βεΐκου στο Γαλάτσι -Ξεριζώθηκαν δέντρα, απαγορεύτηκε ",
-      "· gn-iefimerida | Ισχυρός σεισμός 6,8 Ρίχτερ στην περιοχή Τσιάπας στο Μεξικό -Έγινε αισθητός και στην πρωτεύ",
-      "· gn-civilprotection | Συνέντευξη του Υπουργού Κλιματικής Κρίσης και Πολιτικής Προστασίας Ευάγγελου Τουρνά στην ε"
+      "· gct | Turkey Issues Illegal Maritime Notice South of Kastellorizo",
+      "· gct | Postecoglou’s Al-Nassr Make History With 100-Match Scoring Run",
+      "· gct | Missing Greek Monk Joseph Reunited With Family After Four Months in Turkey",
+      "· gn-iefimerida | Παλαιό Φάληρο: Εκτεταμένες ζημιές από την κακοκαιρία «Άργος» -Δέντρα καταπλάκωσαν τέσσερα ",
+      "· gn-civilprotection | ΑΔΑ: ΨΨΞ546ΝΠΙΘ-8ΣΔ - Civilprotection.gov.gr",
+      "· gn-civilprotection | ΑΔΑ: ΨΧΔ646ΝΠΙΘ-361 - Civilprotection.gov.gr",
+      "· gn-kathimerini | Σαρωτικό το πέρασμα της κακοκαιρίας «Αργος»: Πλημμύρες και πτώσεις δέντρων – Πού υπάρχουν "
     ]
   },
   "evergreenDone": [
