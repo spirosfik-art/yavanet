@@ -1,0 +1,60 @@
+{
+  "slug": "road-accidents-september-2026",
+  "section": "israelis",
+  "publishedAt": "2026-12-01T23:39:30+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": {
+    "lat": 37.9838,
+    "lon": 23.7275,
+    "name": "אתונה"
+  },
+  "sources": [
+    {
+      "name": "Greek City Times",
+      "url": "https://greekcitytimes.com/2026/12/01/road-accidents-in-greece-fall-but-fatalities-rise/"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/29138345/pexels-photo-29138345.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Driving towards Meteora's iconic rock formations with motorcycles on an open road view.",
+    "credit": "Photo: George  Zografidis / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/road-trip-view-of-meteora-rock-formations-29138345/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "תאונות דרכים ביוון: ירידה במספר התאונות אך עלייה במספר ההרוגים בספטמבר",
+    "dek": "נתונים שפרסמה הרשות הסטטיסטית ההלנית (ELSTAT) מעידים על ירידה של 7% בסך תאונות הדרכים ביוון בחודש ספטמבר 2026, לצד עלייה במספר ההרוגים בכבישים.",
+    "tldr": [
+      "ירידה של 7% במספר תאונות הדרכים ביוון בספטמבר 2026 לעומת אשתקד",
+      "עלייה של 18.2% במספר ההרוגים ל-52 מקרי מוות בסך הכל",
+      "עלייה קלה במספר הפצועים קשה וירידה במספר הפצועים קל"
+    ],
+    "means": "הנתונים הרשמיים רלוונטיים עבור ישראלים הנוהגים ברכבים שכורים או מתניידים בכבישי יוון, ומזכירים להקפיד על כללי הבטיחות בדרכים במהלך טיול או נסיעה במדינה.",
+    "body": "רשות הסטטיסטיקה ההלנית (ELSTAT) פרסמה את נתוני תאונות הדרכים לחודש ספטמבר 2026 ברחבי יוון. על פי הדו\"ח הרשמי, סך תאונות הדרכים שהסתיימו במוות או בפציעה עמד על 891 ברחבי המדינה, נתון המצביע על ירידה של 7% בהשוואה לחודש ספטמבר 2025. לצד הירידה הכללית במספר התאונות, הרשויות דיווחו על עלייה של 18.2% במספר ההרוגים, שהגיע ל-52 בני אדם לעומת התקופה המקבילה אשתקד. עוד עולה מהנתונים כי מספר הפצועים באורח קשה עלה ב-2.3% ועמד על 45 בני אדם, מנגד, מספר הפצועים באורח קל ירד ב-11.9% ל-1,009 נפגעים בסך הכל."
+  },
+  "en": {
+    "title": "Road Accidents in Greece: Total Incidents Fall While Fatalities Rise in September",
+    "dek": "Data published by the Hellenic Statistical Authority (ELSTAT) shows a 7% drop in road accidents across Greece in September 2026, alongside an increase in fatalities.",
+    "tldr": [
+      "A 7% decrease in total road accidents across Greece in September 2026",
+      "An 18.2% increase in fatalities with 52 deaths recorded nationwide",
+      "A slight rise in serious injuries and a decrease in minor injuries"
+    ],
+    "means": "Official traffic data is useful for Israeli travelers renting cars or driving in Greece, emphasizing the importance of road safety and awareness while traveling.",
+    "body": "The Hellenic Statistical Authority (ELSTAT) has released traffic accident statistics for September 2026 across Greece. According to the official report, road accidents resulting in death or injury fell by 7% nationwide to 891 incidents compared to the same month in 2025. Despite the overall decrease in accidents, authorities recorded 52 fatalities, marking an 18.2% increase from September 2025. The data also shows that the number of seriously injured individuals rose by 2.3% to 45, while those sustaining minor injuries decreased by 11.9% to 1,009 people."
+  },
+  "meta": {
+    "itemId": "025b3593cbd5",
+    "imageQuery": "greece road traffic",
+    "sourceHash": "17c8ff87774b",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-01T21:39:31.334Z",
+    "official": false
+  }
+}
