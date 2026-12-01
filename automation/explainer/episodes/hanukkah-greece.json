@@ -31,10 +31,12 @@
   {
    "say": "רוצים הדלקה עם קהילה? *בית חב״ד* באתונה, בסלוניקי וברודוס.",
    "q": [
-    "athens old town street night",
+    "athens street night",
     "plaka athens",
-    "athens street night"
-   ]
+    "monastiraki athens",
+    "athens night"
+   ],
+   "must": "athens|plaka|monastiraki|psiri|greece|greek|acropolis"
   },
   {
    "say": "אוכל כשר? יש מסעדה בשרית ובית קפה חלבי *בפסירי*.",
@@ -48,10 +50,11 @@
    "say": "ולוקומאדס, הסופגניות של *יוון*.",
    "q": [
     "loukoumades",
-    "greek honey donuts",
-    "honey puffs"
+    "honey donuts",
+    "donuts honey",
+    "fried dough balls"
    ],
-   "must": "loukoumad|greek|greece|honey"
+   "must": "loukoumad|donut|honey|dough"
   },
   {
    "say": "רוצים את כל הכתובות? כתבו *חנוכה* בתגובות.",
