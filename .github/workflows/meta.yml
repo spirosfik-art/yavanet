@@ -43,13 +43,13 @@ jobs:
         with:
           node-version: 20
       - name: Check / comments
-        if: env.TASK == 'check' || env.TASK == 'comments' || env.TASK == 'diag' || env.TASK == 'dms' || env.TASK == 'social-weekly'
+        if: env.TASK == 'check' || env.TASK == 'reel-stats' || env.TASK == 'comments' || env.TASK == 'diag' || env.TASK == 'dms' || env.TASK == 'social-weekly'
         run: |
           if [ -z "$META_TOKEN" ]; then echo "::warning::NO_META_TOKEN"; [ "$TASK" = "check" ] && exit 1; exit 0; fi
           node automation/meta.mjs $TASK 2>&1 | tee meta.log
           if [ "$TASK" = "comments" ]; then node automation/meta.mjs dms 2>&1 | tee -a meta.log || true; fi
           echo "::notice::$(tail -c 900 meta.log | tr '\n' ' ')" || true
-          grep DIAG meta.log | while read -r l; do echo "::notice::$l"; done || true
+          grep -E "DIAG|STAT" meta.log | while read -r l; do echo "::notice::$l"; done || true
       - name: Save DM state
         if: env.TASK == 'comments' || env.TASK == 'dms'
         run: |
