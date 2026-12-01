@@ -1,0 +1,14 @@
+{
+ "slug": "is-this-greece",
+ "title": "זה לא המלדיביים. זה יוון",
+ "azureVoice": "he-IL-AvriNeural",
+ "caption": "זה לא המלדיביים. זה יוון 🌊🇬🇷\n\nשעתיים טיסה מתל אביב, ומים כאלה באמצע אירופה.\nהכי יפה? יוני וספטמבר – בלי העומס של אוגוסט.\n\n👇 רוצים לדעת איפה זה? כתבו \"יוון\" בתגובות ונשלח לכם את המדריך בפרטי\n📤 תייגו את מי שאתם לוקחים איתכם\n\n#יוון #איים #יוונט #טיוליםביוון #חופים #קיץ",
+ "scenes": [
+  {"say": "זה לא *המלדיביים*.", "q": ["turquoise water beach aerial", "crystal clear water aerial", "greek island beach aerial"]},
+  {"say": "זה *יוון*.", "q": ["navagio beach", "zakynthos", "greek island beach"], "must": "greece|greek|zakynthos|navagio|crete|milos|santorini|kefalonia|island"},
+  {"say": "שעתיים *טיסה* מתל אביב.", "big": "2:00", "q": ["airplane window sea", "airplane wing sea", "plane landing island"]},
+  {"say": "מים *כאלה*, ממש באירופה.", "q": ["crete beach", "balos lagoon", "clear water swimming"]},
+  {"say": "הכי יפה? יוני וספטמבר, *בלי* העומס של אוגוסט.", "q": ["kefalonia", "myrtos beach", "greek beach cliffs"]},
+  {"say": "רוצים לדעת איפה זה? כתבו *יוון* בתגובות.", "logo": true, "q": ["santorini sunset", "greece sunset sea", "oia santorini"]}
+ ]
+}

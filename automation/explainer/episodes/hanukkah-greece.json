@@ -1,0 +1,15 @@
+{
+ "slug": "hanukkah-greece",
+ "title": "חנוכה ביוון – ככה מדליקים נרות בחופשה",
+ "azureVoice": "he-IL-AvriNeural",
+ "caption": "חנוכה ביוון? ככה מדליקים נרות בחופשה 🕎🇬🇷\n\n🕯️ נר ראשון: יום שישי, 4 בדצמבר – לפני נרות שבת\n🏠 הדלקה עם קהילה: בתי חב״ד באתונה, בסלוניקי וברודוס\n🍽️ אוכל כשר בפסירי, אתונה\n🍯 ולוקומאדס – הסופגניות של יוון\n\n👇 רוצים את כל הכתובות? כתבו \"חנוכה\" בתגובות ונשלח לכם בפרטי\n📤 שלחו למי שחוגג חנוכה ביוון\n\n#חנוכה #יוון #אתונה #יוונט #כשר #חבד",
+ "scenes": [
+  {"say": "חנוכה ביוון? ככה מדליקים נרות *בחופשה*.", "q": ["hanukkah candles", "menorah candles", "hanukkah"]},
+  {"say": "נר ראשון: יום שישי, *ארבעה* בדצמבר.", "big": "4.12", "q": ["menorah", "hanukkah menorah lighting"]},
+  {"say": "שימו לב: מדליקים חנוכה *לפני* נרות שבת.", "q": ["shabbat candles", "candles lighting dark"]},
+  {"say": "רוצים הדלקה עם קהילה? *בית חב״ד* באתונה, בסלוניקי וברודוס.", "q": ["athens old town street night", "plaka athens", "athens street night"]},
+  {"say": "אוכל כשר? יש מסעדה בשרית ובית קפה חלבי *בפסירי*.", "q": ["restaurant table food night", "dinner table friends", "cafe athens"]},
+  {"say": "ולוקומאדס, הסופגניות של *יוון*.", "q": ["loukoumades", "honey donuts", "fried dough honey"]},
+  {"say": "רוצים את כל הכתובות? כתבו *חנוכה* בתגובות.", "logo": true, "q": ["athens night aerial", "acropolis night", "athens night"]}
+ ]
+}

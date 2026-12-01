@@ -1,0 +1,15 @@
+{
+ "slug": "holidays-closed",
+ "title": "טסים ליוון בחגים? זה מה שסגור",
+ "azureVoice": "he-IL-AvriNeural",
+ "caption": "טסים ליוון בדצמבר? זה מה שסגור ומתי 🎄🇬🇷\n\n📅 25–26.12 וגם 1.1 – כמעט הכל סגור, כולל האקרופוליס\n🛍️ 13, 20 ו־27 בדצמבר – חנויות פתוחות גם ביום ראשון (11:00–20:00)\n⛪ 6.1 – חג ההתגלות, שוב סגור\n\n👇 רוצים את כל התאריכים? כתבו \"חגים\" בתגובות ונשלח לכם בפרטי\n📤 שלחו למי שטס איתכם\n\n#יוון #אתונה #יוונט #טיוליםביוון #חגים #כריסמס",
+ "scenes": [
+  {"say": "טסים ליוון בחגים? *רגע*, תבדקו את זה קודם.", "q": ["athens christmas", "christmas lights street night", "athens night street"]},
+  {"say": "עשרים וחמישה ועשרים ושישה בדצמבר: כמעט *הכל* סגור.", "big": "25–26.12", "q": ["closed shop shutter", "empty street christmas", "closed store"]},
+  {"say": "באחד בינואר, *אותו* דבר. גם האקרופוליס סגור.", "big": "1.1", "q": ["acropolis athens", "parthenon athens", "acropolis"], "must": "acropolis|parthenon|athens"},
+  {"say": "בעשרים וארבעה ובשלושים ואחד, חנויות נסגרות בדרך כלל *מוקדם*.", "q": ["shopping bags christmas", "christmas shopping street"]},
+  {"say": "החדשות *הטובות*: בשלושה עשר, עשרים ועשרים ושבעה בדצמבר, החנויות פתוחות גם ביום ראשון.", "big": "13 · 20 · 27", "q": ["shopping street crowd", "christmas market", "shopping street europe"]},
+  {"say": "ובשישה בינואר, חג ההתגלות, שוב *סגור*.", "big": "6.1", "q": ["greek orthodox church", "orthodox church greece", "church greece"]},
+  {"say": "רוצים את כל התאריכים? כתבו *חגים* בתגובות, ושלחו למי שטס איתכם.", "logo": true, "q": ["athens aerial sunset", "athens sunset", "greece sunset sea"]}
+ ]
+}
