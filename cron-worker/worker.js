@@ -2,23 +2,11 @@
 // Τρέχει κάθε 5 λεπτά στο Cloudflare, κοιτάζει την ώρα Αθήνας (σωστά και με θερινή ώρα) και ξεκινά ό,τι έχει έρθει η ώρα του.
 const REPO = "spirosfik-art/yavanet";
 const DAILY = [
+  // Δεκ 2026: σταμάτησαν τα αυτόματα reels, carousels και ig-batch (μόνο επιλεγμένα reels χειροκίνητα).
   // [ώρα Αθήνας "HH:MM", ημέρες (0=Κυρ … 6=Σάβ) ή null για όλες, workflow, inputs]
   ["08:25", null, "ig-stories.yml", { kind: "morning", publish: "yes", sched: "1" }],
   ["12:50", null, "ig-stories.yml", { kind: "topic", publish: "yes", sched: "1" }],
   ["20:40", null, "ig-stories.yml", { kind: "evening", publish: "yes", sched: "1" }],
-  ["19:05", null, "meta.yml", { task: "reel" }],
-  ["07:35", null, "meta.yml", { task: "reel", mode: "guide" }],
-  ["12:05", null, "meta.yml", { task: "reel", mode: "guide" }],
-  ["16:05", null, "guide-carousel.yml", { publish: "yes" }],
-  ["18:15", [0, 1, 2, 3, 4], "ig-batch.yml", { sched: "1" }],
-  ["19:45", [0, 1, 2, 3, 4], "ig-batch.yml", { sched: "1" }],
-  ["21:15", [0, 1, 2, 3, 4], "ig-batch.yml", { sched: "1" }],
-  ["11:15", [5], "ig-batch.yml", { sched: "1" }],
-  ["12:45", [5], "ig-batch.yml", { sched: "1" }],
-  ["14:15", [5], "ig-batch.yml", { sched: "1" }],
-  ["19:15", [6], "ig-batch.yml", { sched: "1" }],
-  ["20:15", [6], "ig-batch.yml", { sched: "1" }],
-  ["21:15", [6], "ig-batch.yml", { sched: "1" }],
 ];
 function athens(d) {
   const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Athens", hour: "2-digit", minute: "2-digit", hour12: false, weekday: "short" }).formatToParts(d).map((x) => [x.type, x.value]));
