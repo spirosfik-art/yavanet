@@ -328,11 +328,11 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     }
     else if (cmd === "reel-stats") {
       const c = await ctx();
-      const media = await api(`/${c.igId}/media`, { token: c.userToken, params: { fields: "id,caption,media_product_type,timestamp,like_count,comments_count", limit: "20" } });
+      const media = await api(`/${c.igId}/media`, { token: c.userToken, params: { fields: "id,caption,media_product_type,timestamp,like_count,comments_count,is_shared_to_feed", limit: "40" } });
       for (const m of media.data || []) {
         let ins = {};
         try { const r = await api(`/${m.id}/insights`, { token: c.userToken, params: { metric: "reach,saved,shares,views" } }); for (const x of r.data || []) ins[x.name] = (x.values && x.values[0] && x.values[0].value) || x.total_value?.value || 0; } catch (e) { ins.err = e.message.slice(0, 60); }
-        log("STAT", m.timestamp.slice(0, 16), m.media_product_type, JSON.stringify(ins), "likes", m.like_count, "com", m.comments_count, "|", (m.caption || "").split("\n")[0].slice(0, 50));
+        log("STAT", m.timestamp.slice(0, 16), m.media_product_type, "feed=" + m.is_shared_to_feed, JSON.stringify(ins), "likes", m.like_count, "com", m.comments_count, "|", (m.caption || "").split("\n")[0].slice(0, 50));
       }
     }
     else if (cmd === "comments") await replyComments();
