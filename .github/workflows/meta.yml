@@ -3,9 +3,7 @@
 name: Meta (reel + comments)
 on:
   schedule:
-    - cron: "7 17 * * *"          # reel
-    - cron: "7 10 * * *"          # reel οδηγού (12:07 Αθήνα / Ισραήλ)
-    - cron: "37 5 * * *"          # 2ο reel οδηγού (07:37 Αθήνα / Ισραήλ)
+    # Δεκ 2026: σταμάτησαν τα 3 αυτόματα reels/ημέρα (χαμηλή απήχηση) — reels μόνο χειροκίνητα (publish-explainer)
     - cron: "*/30 5-21 * * *"     # σχόλια
   workflow_dispatch:
     inputs:

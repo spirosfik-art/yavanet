@@ -78,7 +78,7 @@ if (cmd === "publish") {
   const report = [];
   for (const j of plan) {
     const res = [];
-    if (j.post && c.igId) {
+    if (j.post && c.igId && process.env.IG_NEWS_POSTS === "1") { // Δεκ 2026: οι ειδήσεις πάνε μόνο σε story — στο Instagram μόνο προσεγμένα reels
       try {
         const m = await api(`/${c.igId}/media`, { method: "POST", token: c.userToken, params: { image_url: raw(j.post), caption: j.caption, alt_text: j.alt } });
         for (let i = 0; i < 20; i++) { const s = await api(`/${m.id}`, { token: c.userToken, params: { fields: "status_code" } }); if (s.status_code === "FINISHED") break; if (s.status_code === "ERROR") throw new Error("IG επεξεργασία: ERROR"); await sleep(4000); }
