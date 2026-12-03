@@ -1,0 +1,32 @@
+# Μία φορά: το as-is.gr και το www δείχνουν στο site του Άσι (Pages project as-is) αντί για τον παλιό server του Papaki.
+name: AS-IS DNS
+on:
+  workflow_dispatch:
+jobs:
+  dns:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Point as-is.gr to Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          T="$(printf '%s' "$CLOUDFLARE_API_TOKEN" | grep -oE '[A-Za-z0-9_-]{40,}' | head -1)"
+          A="$(printf '%s' "${CLOUDFLARE_ACCOUNT_ID:-}" | tr -d '[:space:]')"
+          H=(-H "Authorization: Bearer $T" -H "content-type: application/json")
+          API=https://api.cloudflare.com/client/v4
+          Z=$(curl -s "${H[@]}" "$API/zones?name=as-is.gr" | jq -r '.result[0].id')
+          echo "::notice::zone $Z"
+          curl -s "${H[@]}" "$API/zones/$Z/dns_records?per_page=100" | jq -r '.result[] | "\(.type) \(.name) \(.content) proxied=\(.proxied)"'
+          for name in as-is.gr www.as-is.gr; do
+            for id in $(curl -s "${H[@]}" "$API/zones/$Z/dns_records?name=$name" | jq -r '.result[] | select(.type=="A" or .type=="AAAA" or .type=="CNAME") | .id'); do
+              r=$(curl -s -X DELETE "${H[@]}" "$API/zones/$Z/dns_records/$id"); echo "::notice::delete $name -> $(echo "$r" | jq -c '{success,errors}')"
+            done
+            r=$(curl -s -X POST "${H[@]}" "$API/zones/$Z/dns_records" --data "{\"type\":\"CNAME\",\"name\":\"$name\",\"content\":\"as-is-9st.pages.dev\",\"proxied\":true,\"ttl\":1}")
+            echo "::notice::create $name -> $(echo "$r" | jq -c '{success,errors}')"
+          done
+          sleep 20
+          for d in as-is.gr www.as-is.gr; do
+            r=$(curl -s -X PATCH "${H[@]}" "$API/accounts/$A/pages/projects/as-is/domains/$d" --data '{}')
+            echo "::notice::recheck $d -> $(echo "$r" | jq -c '{success, status: .result.status, errors}')"
+          done
