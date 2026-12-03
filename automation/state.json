@@ -19,49 +19,6 @@
     "e4aa31c00218": 1798268738798,
     "c6b22e818571": 1799025881565,
     "d18f8b989441": 1799100415872,
-    "566986a3a92a": 1795092777696,
-    "37a686657eb3": 1795092777696,
-    "5166e58edb58": 1795092777696,
-    "01d4bc12fcdd": 1795092777696,
-    "4450d8022fe0": 1795092777696,
-    "dcd7d74c318d": 1795092777696,
-    "db98960fdd5a": 1795092777696,
-    "b8b4761794eb": 1795092777696,
-    "89efa0b8bc2c": 1795092777696,
-    "2514c16913e2": 1795092777696,
-    "6c49aae51544": 1795092777696,
-    "d82b31b75d2a": 1795092777696,
-    "e0094cb7ed6c": 1795092777696,
-    "9b1ecdd83d51": 1795092777696,
-    "6be072085f02": 1795092777696,
-    "f6b33122a6f3": 1795092777696,
-    "9320fb209d47": 1795092777696,
-    "2879567ac01d": 1795092777696,
-    "a2f7569e129a": 1795092777696,
-    "bcbb518044e8": 1795092777696,
-    "c5a730a8b489": 1795092777696,
-    "1ae0d4cadefa": 1795092777696,
-    "0149b7fa9c93": 1795092777696,
-    "2a30c289635c": 1795092777696,
-    "9e28dda491db": 1795092777696,
-    "c6fc209a2cdd": 1795092777696,
-    "b498f75e3e99": 1795092777696,
-    "d9f18e92b70e": 1795092777696,
-    "3c31ebdb3c41": 1795092777696,
-    "41c2450bf2c9": 1795092777696,
-    "31819ac5d291": 1795092777696,
-    "4b470bf8ad1f": 1795092777696,
-    "3a2b458757fc": 1795092777696,
-    "32b37a46aab4": 1795092777696,
-    "648957a6c1e3": 1795092777696,
-    "7397ec2da4be": 1795092777696,
-    "f56f6d75ebb0": 1795092777696,
-    "7e5e2ea55b47": 1795092777696,
-    "9c839e1f884c": 1795092777696,
-    "3980aeb319f0": 1795095401546,
-    "3fb77db56f0c": 1795095401546,
-    "0bd04324eda6": 1795095401546,
-    "5a335bb246ab": 1795095401546,
     "57bc5354464a": 1795123502042,
     "155a33b5cce0": 1795123502042,
     "fa5408eb4c68": 1795123502042,
@@ -1567,9 +1524,245 @@
     "3e8771b8aa02": 1796296953172,
     "2f88af3cb333": 1796296953172,
     "bba64cb50972": 1796296953172,
-    "387bd73ee0a6": 1796296953172
+    "387bd73ee0a6": 1796296953172,
+    "eca4b0fe8330": 1796323095252,
+    "ad7dac3be900": 1796323095252,
+    "513003c435eb": 1796323095252,
+    "ab648fd6b028": 1796323095252,
+    "8d6179a919f3": 1796323095252,
+    "db3bbe23cde3": 1796323095252,
+    "183596360554": 1796323095252,
+    "a827fccf2b2e": 1796323095252,
+    "3b736c6781b7": 1796323095252,
+    "bda8ee27336a": 1796323095252,
+    "4ab9cdd9f7e6": 1796323095252,
+    "1bf1be149a9e": 1796323095252,
+    "aa98f7e73b9e": 1796323095252,
+    "60407e5b792e": 1796323095252,
+    "77778d23bea2": 1796323095252,
+    "f0369615217d": 1796323095252,
+    "214256271d87": 1796323095252,
+    "62fb81b86daa": 1796323095252,
+    "8935c3385fb9": 1796323095252,
+    "e82705c508c1": 1796323095252,
+    "d9e3d6b24c6f": 1796323095252,
+    "972f8d1ea3be": 1796323095252,
+    "d86b43c53f41": 1796323095252,
+    "d8875713de2a": 1796323095252,
+    "5ebd49d11ce0": 1796323095252,
+    "360226073cbb": 1796323095252,
+    "eff24daf9829": 1796323095252,
+    "c8c1c62d49c8": 1796323095252,
+    "a01863a493ed": 1796323095252,
+    "82e4a9bd4e9f": 1796323095252,
+    "2070844e1c6d": 1796323095252
   },
-  "pending": {},
+  "pending": {
+    "292508": {
+      "createdAt": 1796323454107,
+      "item": {
+        "title": "Greek Government Approves €54.3 Million in Business Investments on Small Islands",
+        "url": "https://news.gtp.gr/2026/12/03/greek-government-approves-e54-3-million-in-business-investments-small-islands/",
+        "summary": "Small Greek islands will benefit from 38 million euros in public funding for 445 business investment plans expected to create over 618 full-time equivalent jobs....\n Source",
+        "published": "Thu, 03 Dec 2026 11:55:28 +0000",
+        "id": "360226073cbb",
+        "sourceId": "gtp",
+        "sourceName": "GTP Headlines",
+        "official": false,
+        "emergency": false,
+        "sectionHint": "travel",
+        "strike": false
+      },
+      "pick": {
+        "id": "360226073cbb",
+        "section": "real-estate",
+        "priority": 8,
+        "sensitive": true,
+        "breaking": false,
+        "reason": "Greek government approves 54.3 million euros for business investments and developments on small Greek islands, interesting for investors.",
+        "item": {
+          "title": "Greek Government Approves €54.3 Million in Business Investments on Small Islands",
+          "url": "https://news.gtp.gr/2026/12/03/greek-government-approves-e54-3-million-in-business-investments-small-islands/",
+          "summary": "Small Greek islands will benefit from 38 million euros in public funding for 445 business investment plans expected to create over 618 full-time equivalent jobs....\n Source",
+          "published": "Thu, 03 Dec 2026 11:55:28 +0000",
+          "id": "360226073cbb",
+          "sourceId": "gtp",
+          "sourceName": "GTP Headlines",
+          "official": false,
+          "emergency": false,
+          "sectionHint": "travel",
+          "strike": false
+        }
+      },
+      "draft": {
+        "slug": "greece-small-islands-business-investment-program",
+        "section": "real-estate",
+        "sensitive": false,
+        "breaking": false,
+        "geo": null,
+        "strike": null,
+        "alert": null,
+        "imageKey": "island",
+        "imageQuery": "greek island small town harbour aerial",
+        "he": {
+          "title": "מענקים באיי יוון: 54 מיליון אירו להשקעות בעסקים קטנים",
+          "seoTitle": "השקעות באיים ביוון: מענקים של 54 מיליון אירו",
+          "seoDesc": "ממשלת יוון אישרה 445 תוכניות השקעה בעסקים קטנים באיים הקטנים. כ-38 מיליון אירו יגיעו ממימון ציבורי לפיתוח תיירות ואנרגיה ירוקה.",
+          "keywords": [
+            "נדל\"ן ביוון",
+            "השקעה בנדל\"ן ביוון",
+            "איים ביוון",
+            "עסקים ביוון",
+            "השקעות ביוון"
+          ],
+          "dek": "הממשלה ביוון אישרה מאות תוכניות תמיכה בעסקים קטנים באיים קטנים | המטרה: חיזוק הכלכלה המקומית, שדרוג דיגיטלי ויצירת מקומות עבודה",
+          "tldr": [
+            "ממשלת יוון אישרה 445 תוכניות השקעה בעסקים קטנים באיים עם עד 3,100 תושבים.",
+            "שווי התוכניות הכולל עומד על 54.3 מיליון אירו, מתוכם כ-38 מיליון אירו במימון ציבורי.",
+            "המענקים מיועדים לעסקים חדשים וקיימים בדרום הים האגאי, בצפון הים האגאי ובכרתים."
+          ],
+          "means": "עבור משקיעים ויזמים ישראלים הפועלים ביוון, התוכנית מעידה על דגש ממשלתי ואירופי משמעותי לפיתוח תשתיות ועסקים באיים הקטנים. אם אתם מתכננים שיתופי פעולה עסקיים או השקעה בתיירות ובנדל\"ן מסחרי באיים, מומלץ להתייעץ עם יועץ מס או עורך דין מקומי. שימו לב כי מדובר במידע כללי בלבד ולא ייעוץ משפטי או פיננסי.",
+          "body": "ממשלת יוון צועדת צעד נוסף לחיזוק האיים הקטנים במדינה: השר החלופי לכלכלה לאומית ולכספים, ניקוס פאפתנאסיס, חתם על אישורן של 445 תוכניות השקעה עסקיות בהיקף כולל של 54.3 מיליון אירו. המהלך מיועד לאיים קטנים שאוכלוסייתם אינה עולה על 3,100 תושבים.\n\nהתוכנית ממומנת בחלקה הגדול על ידי מענקים ציבוריים בהיקף של כ-38 מיליון אירו, כאשר שאר הסכום יכוסה על ידי הון פרטי. המיזם פועל במסגרת תוכנית מעבר ירוק אירופית לצידוק פיתוחי (Just Development Transition Program) לשנים 2021–2027, ומציע שיעור סבסוד של 70% מתקציב ההשקעה המאושר.\n\n## חלוקת התקציב והאזורים הנתמכים\n\nרוב תוכניות ההשקעה שואפות לשדרג את התשתיות העסקיות והתיירותיות באזורי האיים:\n\n* **דרום הים האגאי:** 432 תוכניות השקעה אושרו באזור זה, ויזכו למימון ציבורי של 36.91 מיליון אירו.\n* **צפון הים האגאי וכרתים:** 13 תוכניות נוספות אושרו באיים רלוונטיים באזורים אלה, בהיקף מימון ציבורי של מעל 1.12 מיליון אירו.\n* **עסקים חדשים מול קיימים:** 183 תוכניות מיועדות להקמת עסקים חדשים (בתקציב כולל של 23.29 מיליון אירו), בעוד 262 תוכניות מיועדות להרחבה ושדרוג של עסקים קיימים (בתקציב של 31.05 מיליון אירו).\n\n## יצירת מקומות עבודה ושדרוג טכנולוגי\n\nלפי הערכות בעלי העסקים, ההשקעות החדשות צפויות ליצור יותר מ-618 משרות מלאות באיים. התוכנית שמה דגש על שיפור ההתייעלות האנרגטית, שדרוג היכולות הדיגיטליות ופיתוח מוצרים ושירותים תחרותיים יותר.\n\nברשויות ביוון מסבירים כי היעד המרכזי הוא הפחתת הפערים האזוריים ויצירת תנאים שיאפשרו לתושבי האיים, ובפרט לצעירים, להישאר ולהתפרנס בקהילותיהם.\n\n## שאלות נפוצות\n\n**לאילו איים ביוון מיועדים המענקים?**\nהמימון מיועד לאיים קטנים ביוון שאוכלוסייתם אינה עולה על 3,100 תושבים, בעיקר באזורי דרום הים האגאי, צפון הים האגאי וכרתים.\n\n**מהו שיעור המענק שהמדינה מעניקה לעסקים?**\nהתוכנית מספקת מענק בגובה 70% מהתקציב המאושר, כאשר יתרת הסכום ממומנת על ידי המשקיעים הפרטיים."
+        },
+        "en": {
+          "title": "Greece Approves €54.3 Million for Small Island Business Investments",
+          "seoTitle": "Greece Approves €54.3M Investment in Small Island Businesses",
+          "seoDesc": "Greece has approved 445 business plans worth €54.3 million for small islands in the Aegean and Crete, offering 70% public funding grants.",
+          "keywords": [
+            "Greece island investments",
+            "Greek island business",
+            "invest in Greece",
+            "Aegean islands business",
+            "Greece tourism grants"
+          ],
+          "dek": "The Greek government approves support for small island businesses | Funding targets green transition, digitalization, and local job creation",
+          "tldr": [
+            "The Greek government approved 445 business investment plans for small islands with up to 3,100 residents.",
+            "The projects total €54.3 million, with approximately €38 million provided in public funding.",
+            "Grants cover up to 70% of costs for new and existing small businesses in the Aegean and Crete."
+          ],
+          "means": "For Israeli investors and business owners looking at the Greek market, this program reflects strong government and EU backing for small island economies. If you are exploring commercial real estate or tourism partnerships on smaller islands, consult local legal and financial advisors regarding eligibility and regulations. Please note that this is general information and not legal or financial advice.",
+          "body": "The Greek government has approved 445 business investment plans totaling 54.3 million euros aimed at supporting micro and small enterprises on smaller Greek islands. Signed by Alternate Minister of National Economy and Finance Nikos Papathanasis, the funding targets islands with populations of up to 3,100 residents.\n\nThe initiative features approximately 38 million euros in public funding, with remaining costs covered by private participation. Part of the Just Development Transition Program 2021–2027 and its Green Business actions, the scheme offers a grant rate of 70% of eligible investment budgets.\n\n## Regional Allocation and Project Breakdown\n\nThe approved plans focus on boosting commercial and tourism activity across smaller island communities:\n\n* **South Aegean:** Accounts for 432 investment plans, receiving 36.91 million euros in public funding.\n* **North Aegean and Crete:** 13 plans were approved for eligible small islands in these regions, with public funding exceeding 1.12 million euros.\n* **New vs Existing Enterprises:** 183 projects involve establishing new businesses (combined budget of 23.29 million euros), while 262 projects focus on expanding existing businesses (combined budget of 31.05 million euros).\n\n## Employment and Modernization Goals\n\nAccording to business estimates, the funded projects are expected to generate over 618 full-time equivalent jobs on the islands. Key objectives include enhancing energy efficiency, improving digital capabilities, and developing more competitive island products and services.\n\nGreek officials highlight that the broader goal is to reduce regional inequalities and provide better economic opportunities for local residents, particularly young people, encouraging them to remain on the islands.\n\n## FAQ\n\n**Which Greek islands are eligible for this investment funding?**\nThe program targets smaller Greek islands with a population of up to 3,100 residents, located primarily in the South Aegean, North Aegean, and Crete regions.\n\n**What percentage of the investment budget is covered by public grants?**\nThe program provides a grant rate of 70% of the eligible investment budget, with the remaining balance covered by private participation."
+        }
+      },
+      "text": "Greek Government Approves €54.3 Million in Business Investments on Small Islands | GTP Headlines \n connect with us\r\nGreece's latest tourism industry news by Greek Travel Pages \n-->\r\n-->\n — Main Menu — Home \n Industry Sectors » - Hospitality \n - Aviation \n - Sea Tourism - - Ferries \n - Land Transportation \n - Travel Operators \n - Marketplace \n - Technology \n - MICE \n - Culture - - Top Archaeological Sites \n - Gastronomy \n - More… - - Brief News \n - - Tourism Education \n - - Niche Markets \n - - Laws, Regulations & Policy - - - Greek Laws \n - - Trade Associations – Gov – Org \n Covid-19 » - Timeline \n - Restart \n - Greek Hotels Reopening \n - Impact \n - Measures \n - Support \n - Guidance \n - Solidarity \n - The Day After \n - Local Actions \n - Τουρισμος \n Investments » - Investment News \n - Tenders \n People » - Interviews \n - Opinions - - Thought Leaders 2026 \n - - Thought Leaders 2024 \n - - Thought Leaders 2023 \n - - Thought Leaders 2022 \n - Business Talk \n - New faces \n - Recruitments \n - Women in Tourism - - 2024 – International Women’s Day \n - - 2021 – International Women’s Day \n - - 2018 – International Women’s Day \n Destinations » - Athens \n - Northern Greece \n Event News » - Events - - Sports \n - Calendar of events \n - Awards - - Greek Hospitality Awards \n - - Tourism Awards 2019 \n - Travel Exhibitions Specials - - WTM London 2026 Special \n - - WTM London 2025 Special \n - - WTM London 2024 Special \n - - WTM London 2023 Special \n - - WTM London 2022 Special \n - - WTM London 2018 Special \n - - WTM London 2019 Special \n - - WTM London 2017 Special \n - - ITB Berlin 2024 Special \n - - ITB Berlin 2023 Special \n - - ITB Berlin 2019 Special \n - - ITB Berlin 2018 Special \n - - ITB Berlin 2017 Special \n - - Philoxenia 2014 Special \n - - 100% Hotel Show \n Ενημερωση \n gtp Network » - gtp.gr \n - GTP Careers in Tourism \n - GTP Travel Offers \n - About GTP \n - GTP eBook \n Home \n Industry Sectors » \n Hospitality \n Aviation \n Sea Tourism \n Ferries \n Land Transportation \n Travel Operators \n Marketplace \n Technology \n MICE \n Culture \n Top Archaeological Sites \n Gastronomy \n More… \n Brief News \n Tourism Education \n Niche Markets \n Laws, Regulations & Policy \n Greek Laws \n Trade Associations – Gov – Org \n Covid-19 » \n Timeline \n Restart \n Greek Hotels Reopening \n Impact \n Measures \n Support \n Guidance \n Solidarity \n The Day After \n Local Actions \n Τουρισμος \n Investments » \n Investment News \n Tenders \n People » \n Interviews \n Opinions \n Thought Leaders 2026 \n Thought Leaders 2024 \n Thought Leaders 2023 \n Thought Leaders 2022 \n Business Talk \n New faces \n Recruitments \n Women in Tourism \n 2024 – International Women’s Day \n 2021 – International Women’s Day \n 2018 – International Women’s Day \n Destinations » \n Athens \n Northern Greece \n Event News » \n Events \n Sports \n Calendar of events \n Awards \n Greek Hospitality Awards \n Tourism Awards 2019 \n Travel Exhibitions Specials \n WTM London 2026 Special \n WTM London 2025 Special \n WTM London 2024 Special \n WTM London 2023 Special \n WTM London 2022 Special \n WTM London 2018 Special \n WTM London 2019 Special \n WTM London 2017 Special \n ITB Berlin 2024 Special \n ITB Berlin 2023 Special \n ITB Berlin 2019 Special \n ITB Berlin 2018 Special \n ITB Berlin 2017 Special \n Philoxenia 2014 Special \n 100% Hotel Show \n Ενημερωση \n gtp Network » \n gtp.gr \n GTP Careers in Tourism \n GTP Travel Offers \n About GTP \n GTP eBook \n Greek Government Approves €54.3 Million in Business Investments on Small Islands \n Posted On 03 Dec 2026 \n By : Elias Palialexis \n Comment: 0 \n Tag: Crete , Epicheiro Prasina , Greece , investment funding , island economy , Just Development Transition Program , Just Transition Fund , Ministry of National Economy and Finance , Nikos Papathanasis , North Aegean , NSRF 2021-2027 , small businesses , small islands , South Aegean \n 0 shares \n The approved business investments are expected to generate more than 618 full-time equivalent jobs, helping strengthen local economies and create employment opportunities on Greece’s smaller islands. Photo source: Visit Greece\n The Greek government has approved 445 business investment plans worth 54.3 million euros on small Greek islands with populations of up to 3,100 residents.\n The investments will receive approximately 38 million euros in public funding , with the remainder covered by private participation.\n Approved through decisions signed by Alternate Minister of National Economy and Finance Nikos Papathanasis , the plans concern micro and small enterprises in the South Aegean , North Aegean and Crete regions, the ministry announced on Wednesday.\n Investment and funding breakdown \n The plans fall under the Just Development Transition Program 2021–2027 and its “Epicheiro Prasina” (Green Business) actions, with a grant rate of 70 percent of the eligible investment budget.\n Of the approved investment plans:\n – 183 concern new businesses and businesses being established, with a combined budget of 23.29 million euros and public funding of 16.30 million euros.\n– 262 concern existing businesses, with a combined budget of 31.05 million euros and public funding of 21.73 million euros.\n The South Aegean accounts for 432 investment plans , with public funding of 36.91 million euros. The remaining 13 plans concern eligible islands in the North Aegean and Crete, with public funding exceeding 1.12 million euros.\n The funding program targets small Greek islands with up to 3,100 residents, aiming to strengthen local economies, create employment opportunities and encourage residents to remain in their communities. Photo source: Visit Greece\n Supporting island economies and employment \n According to estimates submitted by the businesses, the investments are expected to generate more than 618 full-time equivalent jobs .\n The program aims to encourage entrepreneurship, modernize existing businesses, improve energy efficiency and digital capabilities , and support the development of more competitive products and services.\n It also seeks to strengthen local economies , reduce regional inequalities and create better conditions for island residents, particularly young people, to remain in their communities.\n The actions are co-financed by the European Union’s Just Transition Fund and national resources under the National Strategic Reference Framework (NSRF) 2021-2027.\n Follow GTP Headlines on Google News to keep up to date with all the latest on tourism and travel in Greece. \n About the Author\n Previous Story\n INSETE: Priorities to Strengthen Greek Tourism Competitiveness \n Next Story\n IOBE: Tourism Drives Greece-US Economic Ties, Offers New Growth Opportunities \n Add your comment Cancel reply \n Join our Newsletter\n Join our GTP Headlines free daily newsletter\n 44.8k Followers \n Facebook \n 29.6k Followers \n X (formerly Twitter) \n 25.3k Followers \n LinkedIn \n 7.7k Followers \n Instagram \n 2.2k Followers \n Pinterest \n 110k Total \n Newsletter\n Signup to receive our daily travel-tourism industry newsletter.\n CLICK HERE TO SIGN UP \n SUBSCRIBE TO RSS\n https://news.gtp.gr/feed/ \n CONTRIBUTE\n Guest posts are welcome. Read the editorial guidelines here.\n Advertise\n GTP Headlines Media Kit \n Contact Details\n Greek Travel Pages,\n6, Psylla str. Athens GR 10557\nCall center: +30 210 324 7511\n CONTACT FORM \n Copyright Notice\n Unauthorized use and/or duplication of this material without express and written permission from the author and/or owner is strictly prohibited . Excerpts of texts published in this page and links may be used, provided that full and clear credit is given to Greek Travel Pages – gtp.gr and / or GTP Headlines - news.gtp.gr with appropriate and specific direction (hyperlink) to the original content. All photographs appearing on this site are not to be downloaded or reproduced in any way, without the prior written permission of the copyright owner.\n About Us\n The team | About GTP Headlines \n ΤΑΥΤΟΤΗΤΑ \n Ιδιοκτήτρια Εταιρεία &\nΔικαιούχος Ονόματος:\nΔιεθνείς Εκδόσεις ΕΠΕ\nΑΦΜ: 095083253,\nΔΟΥ ΚΕΦΟΔΕ Αττικής\nΕταίρος (≥25%), Νόμιμος Εκπρόσωπος, Διευθύντρια & Διαχειρ. Ιστοσελίδας: Μαρία Θεοφανοπούλου\nΔιευθυντής Σύνταξης: Νίκος Κρινής\nΔικαιούχος Ονόματος: Διεθνείς Εκδόσεις ΕΠΕΑριθμός Πιστοποίησης Μ.Η.Τ.: 252115 \n Search\n Archives\n Archives \n Select Month \n December 2026 &nbsp;(22) \n November 2026 &nbsp;(228) \n October 2026 &nbsp;(214) \n September 2026 &nbsp;(222) \n August 2026 &nbsp;(155) \n July 2026 &nbsp;(228) \n June 2026 &nbsp;(219) \n May 2026 &nbsp;(197) \n April 2026 &nbsp;(191) \n March 2026 &nbsp;(229) \n February 2026 &nbsp;(187) \n January 2026 &nbsp;(174) \n December 2025 &nbsp;(184) \n November 2025 &nbsp;(220) \n October 2025 &nbsp;(215) \n September 2025 &nbsp;(206) \n August 2025 &nbsp;(129) \n July 2025 &nbsp;(212) \n June 2025 &nbsp;(203) \n May 2025 &nbsp;(205) \n April 2025 &nbsp;(208) \n March 2025 &nbsp;(195) \n February 2025 &nbsp;(209) \n January 2025 &nbsp;(180) \n December 2024 &nbsp;(186) \n November 2024 &nbsp;(241) \n October 2024 &nbsp;(221) \n September 2024 &nbsp;(211) \n August 2024 &nbsp;(154) \n July 2024 &nbsp;(227) \n June 2024 &nbsp;(201) \n May 2024 &nbsp;(200) \n April 2024 &nbsp;(226) \n March 2024 &nbsp;(204) \n February 2024 &nbsp;(204) \n January 2024 &nbsp;(195) \n December 2023 &nbsp;(167) \n November 2023 &nbsp;(221) \n October 2023 &nbsp;(256) \n September 2023 &nbsp;(214) \n August 2023 &nbsp;(158) \n July 2023 &nbsp;(197) \n June 2023 &nbsp;(204) \n May 2023 &nbsp;(220) \n April 2023 &nbsp;(169) \n March 2023 &nbsp;(243) \n February 2023 &nbsp;(199) \n January 2023 &nbsp;(201) \n December 2022 &nbsp;(179) \n November 2022 &nbsp;(231) \n October 2022 &nbsp;(202) \n September 2022 &nbsp;(191) \n August 2022 &nbsp;(172) \n July 2022 &nbsp;(199) \n June 2022 &nbsp;(250) \n May 2022 &nbsp;(225) \n April 2022 &nbsp;(211) \n March 2022 &nbsp;(249) \n February 2022 &nbsp;(215) \n January 2022 &nbsp;(199) \n December 2021 &nbsp;(229) \n November 2021 &nbsp;(267) \n October 2021 &nbsp;(244) \n September 2021 &nbsp;(255) \n August 2021 &nbsp;(214) \n July 2021 &nbsp;(251) \n June 2021 &nbsp;(249) \n May 2021 &nbsp;(257) \n April 2021 &nbsp;(257) \n March 2021 &nbsp;(304) \n February 2021 &nbsp;(246) \n January 2021 &nbsp;(218) \n December 2020 &nbsp;(245) \n November 2020 &nbsp;(264) \n October 2020 &nbsp;(291) \n September 2020 &nbsp;(274) \n August 2020 &nbsp;(215) \n July 2020 &nbsp;(279) \n June 2020 &nbsp;(305) \n May 2020 &nbsp;(299) \n April 2020 &nbsp;(280) \n March 2020 &nbsp;(305) \n February 2020 &nbsp;(243) \n January 2020 &nbsp;(215) \n December 2019 &nbsp;(195) \n November 2019 &nbsp;(289) \n October 2019 &nbsp;(241) \n September 2019 &nbsp;(222) \n August 2019 &nbsp;(183) \n July 2019 &nbsp;(224) \n June 2019 &nbsp;(209) \n May 2019 &nbsp;(236) \n April 2019 &nbsp;(226) \n March 2019 &nbsp;(233) \n February 2019 &nbsp;(242) \n January 2019 &nbsp;(214) \n December 2018 &nbsp;(186) \n November 2018 &nbsp;(297) \n October 2018 &nbsp;(276) \n September 2018 &nbsp;(216) \n August 2018 &nbsp;(214) \n July 2018 &nbsp;(240) \n June 2018 &nbsp;(251) \n May 2018 &nbsp;(262) \n April 2018 &nbsp;(234) \n March 2018 &nbsp;(277) \n February 2018 &nbsp;(245) \n January 2018 &nbsp;(220) \n December 2017 &nbsp;(197) \n November 2017 &nbsp;(300) \n October 2017 &nbsp;(264) \n September 2017 &nbsp;(271) \n August 2017 &nbsp;(216) \n July 2017 &nbsp;(224) \n June 2017 &nbsp;(268) \n May 2017 &nbsp;(263) \n April 2017 &nbsp;(200) \n March 2017 &nbsp;(232) \n February 2017 &nbsp;(194) \n January 2017 &nbsp;(191) \n December 2016 &nbsp;(194) \n November 2016 &nbsp;(285) \n October 2016 &nbsp;(203) \n September 2016 &nbsp;(226) \n August 2016 &nbsp;(175) \n July 2016 &nbsp;(191) \n June 2016 &nbsp;(211) \n May 2016 &nbsp;(202) \n April 2016 &nbsp;(204) \n March 2016 &nbsp;(224) \n February 2016 &nbsp;(195) \n January 2016 &nbsp;(164) \n December 2015 &nbsp;(190) \n November 2015 &nbsp;(203) \n October 2015 &nbsp;(224) \n September 2015 &nbsp;(186) \n August 2015 &nbsp;(137) \n July 2015 &nbsp;(234) \n June 2015 &nbsp;(213) \n May 2015 &nbsp;(212) \n April 2015 &nbsp;(183) \n March 2015 &nbsp;(199) \n February 2015 &nbsp;(162) \n January 2015 &nbsp;(177) \n December 2014 &nbsp;(183) \n November 2014 &nbsp;(206) \n October 2014 &nbsp;(160) \n September 2014 &nbsp;(155) \n August 2014 &nbsp;(137) \n July 2014 &nbsp;(197) \n June 2014 &nbsp;(174) \n May 2014 &nbsp;(205) \n April 2014 &nbsp;(151) \n March 2014 &nbsp;(154) \n February 2014 &nbsp;(161) \n January 2014 &nbsp;(173) \n December 2013 &nbsp;(134) \n November 2013 &nbsp;(174) \n October 2013 &nbsp;(178) \n September 2013 &nbsp;(182) \n August 2013 &nbsp;(113) \n July 2013 &nbsp;(192) \n June 2013 &nbsp;(158) \n May 2013 &nbsp;(162) \n April 2013 &nbsp;(188) \n March 2013 &nbsp;(151) \n February 2013 &nbsp;(107) \n January 2013 &nbsp;(110) \n December 2012 &nbsp;(95) \n November 2012 &nbsp;(119) \n October 2012 &nbsp;(105) \n September 2012 &nbsp;(70) \n August 2012 &nbsp;(31) \n July 2012 &nbsp;(22) \n June 2012 &nbsp;(28) \n May 2012 &nbsp;(31) \n April 2012 &nbsp;(26) \n March 2012 &nbsp;(26) \n February 2012 &nbsp;(27) \n January 2012 &nbsp;(22) \n December 2011 &nbsp;(16) \n November 2011 &nbsp;(32) \n October 2011 &nbsp;(28) \n September 2011 &nbsp;(32) \n August 2011 &nbsp;(25) \n July 2011 &nbsp;(29) \n June 2011 &nbsp;(22) \n May 2011 &nbsp;(25) \n April 2011 &nbsp;(25) \n March 2011 &nbsp;(21) \n February 2011 &nbsp;(26) \n January 2011 &nbsp;(25) \n December 2010 &nbsp;(22) \n November 2010 &nbsp;(22) \n October 2010 &nbsp;(25) \n September 2010 &nbsp;(27) \n August 2010 &nbsp;(19) \n July 2010 &nbsp;(20) \n June 2010 &nbsp;(26) \n May 2010 &nbsp;(11) \n April 2010 &nbsp;(22) \n March 2010 &nbsp;(23) \n February 2010 &nbsp;(25) \n January 2010 &nbsp;(10) \n December 2009 &nbsp;(13) \n November 2009 &nbsp;(20) \n October 2009 &nbsp;(26) \n September 2009 &nbsp;(27) \n August 2009 &nbsp;(29) \n July 2009 &nbsp;(50) \n June 2009 &nbsp;(18) \n May 2009 &nbsp;(25) \n April 2009 &nbsp;(16) \n March 2009 &nbsp;(22) \n February 2009 &nbsp;(23) \n January 2009 &nbsp;(25) \n December 2008 &nbsp;(14) \n November 2008 &nbsp;(19) \n October 2008 &nbsp;(29) \n September 2008 &nbsp;(34) \n August 2008 &nbsp;(26) \n July 2008 &nbsp;(26) \n June 2008 &nbsp;(21) \n May 2008 &nbsp;(27) \n April 2008 &nbsp;(25) \n March 2008 &nbsp;(25) \n February 2008 &nbsp;(29) \n January 2008 &nbsp;(20) \n December 2007 &nbsp;(16) \n November 2007 &nbsp;(23) \n October 2007 &nbsp;(26) \n September 2007 &nbsp;(28) \n August 2007 &nbsp;(23) \n July 2007 &nbsp;(16) \n June 2007 &nbsp;(21) \n May 2007 &nbsp;(16) \n April 2007 &nbsp;(22) \n March 2007 &nbsp;(20) \n February 2007 &nbsp;(28) \n January 2007 &nbsp;(21) \n December 2006 &nbsp;(15) \n November 2006 &nbsp;(25) \n October 2006 &nbsp;(22) \n September 2006 &nbsp;(26) \n August 2006 &nbsp;(26) \n July 2006 &nbsp;(22) \n June 2006 &nbsp;(12) \n May 2006 &nbsp;(26) \n April 2006 &nbsp;(20) \n March 2006 &nbsp;(21) \n February 2006 &nbsp;(23) \n January 2006 &nbsp;(20) \n December 2005 &nbsp;(18) \n November 2005 &nbsp;(22) \n October 2005 &nbsp;(19) \n September 2005 &nbsp;(25) \n August 2005 &nbsp;(27) \n July 2005 &nbsp;(24) \n June 2005 &nbsp;(26) \n May 2005 &nbsp;(24) \n April 2005 &nbsp;(20) \n March 2005 &nbsp",
+      "issues": [],
+      "el": {
+        "title": "Εγκρίθηκαν 54,3 εκατ. ευρώ για επενδύσεις σε επιχειρήσεις μικρών νησιών",
+        "dek": "Η ελληνική κυβέρνηση εγκρίνει τη στήριξη μικρών νησιωτικών επιχειρήσεων | Η χρηματοδότηση στοχεύει στην πράσινη μετάβαση, την ψηφιοποίηση και τη δημιουργία τοπικών θέσεων εργασίας",
+        "tldr": [
+          "Η ελληνική κυβέρνηση ενέκρινε 445 επιχειρηματικά επενδυτικά σχέδια για μικρά νησιά με έως και 3.100 κατοίκους.",
+          "Τα έργα ανέρχονται συνολικά σε 54,3 εκατ. ευρώ, εκ των οποίων περίπου 38 εκατ. ευρώ προέρχονται από δημόσιους πόρους.",
+          "Οι επιχορηγήσεις καλύπτουν έως και το 70% του κόστους για νέες και υφιστάμενες μικρές επιχειρήσεις στο Αιγαίο και την Κρήτη."
+        ]
+      },
+      "notified": true
+    },
+    "d15eb0": {
+      "createdAt": 1796323148824,
+      "item": {
+        "title": "MoD Dendias announces creation of shelters in Athens for civilian population",
+        "url": "https://www.keeptalkinggreece.com/2026/12/03/defense-minister-dendias-shelters-in-athenscivilian-population/",
+        "summary": "Greek Defense Minister, Nikos Dendias, announced on Thursday the creation of a model shelter with a capacity of 1,000 people in Athens as well as an assessment of the feasibility of using Metro and ISAP (urban rail) facilities as shelters. Τhe construction of the model shelter with a capacity of 1,000 people is planned at […]\n The post MoD Dendias announces creation of shelters in Athens for civilian population appeared first on Keep Talking Greece .",
+        "published": "Thu, 03 Dec 2026 13:04:30 +0000",
+        "id": "e82705c508c1",
+        "sourceId": "ktg",
+        "sourceName": "Keep Talking Greece",
+        "official": false,
+        "emergency": false,
+        "sectionHint": "politics",
+        "strike": false
+      },
+      "pick": {
+        "id": "e82705c508c1",
+        "section": "breaking",
+        "priority": 9,
+        "sensitive": true,
+        "breaking": true,
+        "reason": "Greek Defense Minister announces the creation of civil shelters in Athens and evaluates using Metro stations as shelters, relevant for residents and safety.",
+        "item": {
+          "title": "MoD Dendias announces creation of shelters in Athens for civilian population",
+          "url": "https://www.keeptalkinggreece.com/2026/12/03/defense-minister-dendias-shelters-in-athenscivilian-population/",
+          "summary": "Greek Defense Minister, Nikos Dendias, announced on Thursday the creation of a model shelter with a capacity of 1,000 people in Athens as well as an assessment of the feasibility of using Metro and ISAP (urban rail) facilities as shelters. Τhe construction of the model shelter with a capacity of 1,000 people is planned at […]\n The post MoD Dendias announces creation of shelters in Athens for civilian population appeared first on Keep Talking Greece .",
+          "published": "Thu, 03 Dec 2026 13:04:30 +0000",
+          "id": "e82705c508c1",
+          "sourceId": "ktg",
+          "sourceName": "Keep Talking Greece",
+          "official": false,
+          "emergency": false,
+          "sectionHint": "politics",
+          "strike": false
+        }
+      },
+      "draft": {
+        "slug": "athens-civilian-shelters-plan-dendias",
+        "section": "breaking",
+        "sensitive": true,
+        "breaking": true,
+        "geo": {
+          "lat": 37.9838,
+          "lng": 23.7275
+        },
+        "strike": null,
+        "alert": {
+          "he": "ביטחון באתונה",
+          "en": "Athens Security"
+        },
+        "imageKey": "politics",
+        "imageQuery": "athens city urban architecture",
+        "he": {
+          "title": "יוון מודיעה על הקמת מקלטים אזרחיים חדשים באתונה",
+          "seoTitle": "מקלט אזרחי באתונה: תוכנית חדשה לביטחון בבירה",
+          "seoDesc": "שר ההגנה של יוון ניקוס דנדיאס הודיע על תוכנית להקמת מקלט אזרחי ראשון באתונה ובדיקת מתקני הרכבת התחתית למצבי חירום.",
+          "keywords": [
+            "מקלטים באתונה",
+            "יוון חדשות",
+            "משרד ההגנה יוון",
+            "ביטחון באתונה"
+          ],
+          "dek": "שר ההגנה היווני הציג תוכנית לבניית מקלט דגם ל-1,000 איש באתונה ובדיקת שימוש ברכבת התחתית לצרכי הגנה אזרחית.",
+          "tldr": [
+            "שר ההגנה ניקוס דנדיאס הודיע על הקמת מקלט אזרחי באתונה.",
+            "המקלט הראשון יכיל 1,000 איש ויוקם במתחם תיאטרון בדמינטון לשעבר.",
+            "נבחנת גם אפשרות לשלב את מתקני המטרו והרכבת העירונית ISAP למטרה זו."
+          ],
+          "means": "מה זה אומר עבורכם? עבור ישראלים החיים או משקיעים באתונה, מדובר ביוזמה ממשלתית ארוכת טווח בתחום התשתיות והביטחון המקומי שאינה משפיעה כרגע על שגרת התיירות או העסקים בבירה.",
+          "body": "## תוכנית חדשה להקמת מקלטים באתונה\n\nשר ההגנה של יוון, ניקוס דנדיאס, הכריז על יוזמה חדשה בתחום ההגנה האזרחית בעיר הבירה. לדבריו, הממשלה מתכננת לבנות מקלט דגם חדש שיוכל להכיל כאלף בני אדם. הפרויקט מתוכנן להיבנות באזור גודי באתונה, באתר שבו פעל בעבר תיאטרון בדמינטון. \n\nהמשרד הציג את המהלך כחלק מחידוש תשתיות הביטחון של המדינה. השר הדגיש כי אתונה, כעיר בירה מרכזית, חייבת להחזיק בתשתיות הגנה מודרניות, אך הבהיר כי אין הכוונה לשנות את פני העיר באופן דרסטי.\n\n## לוחות זמנים ובדיקת תשתיות המטרו\n\nתהליך המכרז לפרויקט צפוי להתחיל כבר במחצית הראשונה של שנת 2027, כאשר היעד להשלמת הבנייה נקבע לשנת 2030. מעל למקלט עצמו מתכננות הרשויות להקים פארק לרווחת הציבור הרחב.\n\nבמקביל לבניית מקלט הדגם, משרד ההגנה החל בבדיקה משותפת עם משרד התשתיות והתחבורה לבחינת האפשרות להשתמש במתקני הרכבת התחתית (המטרו) ורכבת העירונית ISAP לצרכים דומים. במסגרת זו נבחנת גם תחנת רכבת ישנה בכיכר אומוניה, תוך התבססות על תחנת המטרו 'אתניקי אמינה' כמודל להשוואה.\n\n## עדכון תוכניות הגנה ימיות\n\nנוסף על היוזמה באתונה, משרד ההגנה העדכן גם את תוכניות ההגנה על התשתיות הימיות האסטרטגיות של המדינה, הכוללות בסיסי צי ונמלים בשימוש הצי היווני. הגנה זו תתפרס על פני שלושה תחומים: אוויר, פני הים ותת-הים, כדי להתמודד עם אתגרים ביטחוניים מודרניים.\n\n## שאלות נפוצות\n\n* **האם יש שינוי בשגרת הנסיעות לאתונה בעקבות ההודעה?**\nלא, מדובר בתוכנית ארוכת טווח לבניית תשתיות עד שנת 2030 שאינה משפיעה על טיסות או על תיירים המבקרים בעיר כיום.\n\n* **מתי צפויות להתחיל העבודות על המקלט הראשון?**\nתהליך המכרז לפרויקט מתוכנן למחצית הראשונה של שנת 2027."
+        },
+        "en": {
+          "title": "Greece Announces New Civilian Shelter Plans in Athens",
+          "seoTitle": "Athens Civilian Shelters: New Defense Infrastructure Plans",
+          "seoDesc": "Greek Defense Minister Nikos Dendias announced plans to build a model civilian shelter in Athens and assess metro facilities for safety.",
+          "keywords": [
+            "Athens shelters",
+            "Greece defense ministry",
+            "Nikos Dendias",
+            "Athens news"
+          ],
+          "dek": "Greek Defense Minister Nikos Dendias announced plans to construct a model civilian shelter for 1,000 people in Athens and evaluate metro facilities for emergency use.",
+          "tldr": [
+            "Defense Minister Nikos Dendias announced a new civil defense project in Athens.",
+            "A model shelter for 1,000 people is planned at the former Badminton Theater site.",
+            "Authorities are also studying the potential use of metro and urban rail stations as shelters."
+          ],
+          "means": "What it means for you: For Israelis living, working, or investing in Athens, this is a long-term government infrastructure initiative that has no current impact on travel plans or daily business in the capital.",
+          "body": "## New Civil Defense Plans in Athens\n\nGreek Defense Minister Nikos Dendias announced a new civil defense initiative for the capital, confirming plans to build a model shelter capable of accommodating 1,000 people. The project is planned for the Goudi district in Athens, specifically at the site of the now-demolished Badminton Theater.\n\nThe ministry presented the plan as part of an effort to update the country's security infrastructure. The Minister stated that as a capital city, Athens should possess modern safety facilities, while clarifying that the city's character remains unchanged.\n\n## Timelines and Metro Infrastructure Assessment\n\nThe tender process for the shelter project is scheduled to take place in the first half of 2027, with completion targeted for 2030. Authorities also plan to create a public park above the newly constructed underground shelter.\n\nIn addition to the standalone structure, the Ministry of National Defense is conducting a feasibility study in cooperation with the Ministry of Infrastructure and Transport regarding the potential use of Metro and ISAP urban rail facilities for civilian protection. The study includes examining an old train station in Omonia Square, using the 'Ethniki Amyna' Metro station as a model.\n\n## Upgrading Naval Infrastructure\n\nAlongside the Athens shelter plans, the Defense Minister announced that security plans for the country's strategic naval bases and ports are being updated. Protection measures will span three domains: the air, the sea surface, and underwater, addressing modern security requirements.\n\n## FAQ\n\n* **Do these shelter plans affect current travel to Athens?**\nNo, this is a long-term infrastructure project scheduled through 2030 and has no impact on current flights, tourism, or daily life in Athens.\n\n* **When will construction on the new shelter begin?**\nThe tender process for the project is scheduled for the first half of 2027."
+        }
+      },
+      "text": "MoD Dendias announces creation of shelters in Athens for civilian population\n FEATURED Politics Greece \n December 3, 2026 \n 1 min. read \n Share\n Facebook\n Twitter\n Pinterest\n WhatsApp\n Linkedin\n Email\n Greek Defense Minister, Nikos Dendias, announced on Thursday the creation of a model shelter with a capacity of 1,000 people in Athens as well as an assessment of the feasibility of using Metro and ISAP (urban rail) facilities as shelters.\n Τhe construction of the model shelter with a capacity of 1,000 people is planned at the former site of Badminton theater in Goudi district of Athens.\n The project is scheduled for completion by 2030.\n Aim of the shelters plans is the protection of civilian population.\n “We will proceed with the construction of a model shelter—initially on the site beneath the now-demolished Badminton Theatre—with a capacity of 1,000 people. It will be the first major shelter built in the country since the post-war period and will serve as a prototype for other such facilities,” Dendias stated during a press conference.\n “This is something that will be implemented immediately,” the Minister adding that a park for the public will be created above the shelter.\n The tender process is scheduled for the first half of 2027, with the goal of completing the project by 2030. “I am not suggesting that Athens will turn into Kyiv,” the Minister clarified, emphasizing that, as a capital city, Athens ought to possess modern security infrastructure.\n He further noted that a study is currently underway, in collaboration with the Ministry of Infrastructure and Transport, regarding the potential use of Metro and ISAP (urban rail) facilities for this purpose.\n For this purpose, the possibility of utilizing an old train station in Omonia Square is also being examined, taking the “Ethniki Amyna” (National Defence) Metro station as a model.\n Furthermore, the Minister of National Defence announced that the security plans for the country’s strategic naval infrastructure—including naval bases and ports used by the Hellenic Navy—are currently being updated.\n According to Minister Dendias, the protection of these facilities will be structured across three domains: the air, the sea surface, and underwater. This initiative addresses new security requirements arising from modern forms of military threats, as well as the necessity of safeguarding critical military infrastructure.\n Additionally, Dendias announced that the Ministry of National Defense is considering the acquisition of two purpose-built “anti-drone carriers”—vessels he described as “aircraft carriers for drones.”\n “We are looking into acquiring two specially constructed anti-drone carriers. They are aircraft carriers for drones,” the Minister remarked.\n Share\n Facebook\n Twitter\n Pinterest\n WhatsApp\n Linkedin\n Email\n Tags \n Athens \n civil defense shelters \n defense minister \n Greece \n shelters \n LEAVE A REPLY Cancel reply \n Popular News\n 62-year-old man caught in action sexually assaulting minor \n FEATURED \n December 1, 2026 \n Energy Ministry: Subsidies for household gas, business electricity \n Economy \n December 1, 2026 \n Ferries from Piraeus gradually resume services to islands & Crete; sailing ban remains in other ports \n FEATURED \n December 2, 2026 \n F-35 supersonic jets for Turkey? Greeks stun, pin hopes on US Congress \n FEATURED \n December 2, 2026 \n ND officials urge Mitsotakis to go to “elections” asap! \n FEATURED \n December 1, 2026 \n We want your opinion\n Polls \n &nbsp;Loading ...\n Weather Greece Live\n Find us\n Facebook \n RSS \n Twitter \n Latest News\n Schools without heating: Students in classes with blankets and gloves \n December 3, 2026 \n Cycladic Cheese-making inscribed on UNESCO Intangible Cultural Heritage list \n December 2, 2026 \n “Recycling Houses”: 3 defendants remanded in custody, one in house arrest \n December 2, 2026 \n F-35 supersonic jets for Turkey? Greeks stun, pin hopes on US Congress \n December 2, 2026 \n Ferries from Piraeus gradually resume services to islands & Crete; sailing ban remains in other ports \n December 2, 2026 \n Consumer Confidence in Greece weakens, Economic Sentiment declines \n December 2, 2026",
+      "issues": [],
+      "el": {
+        "title": "Η Ελλάδα Ανακοινώνει Νέα Σχέδια για Καταφύγια Πολιτών στην Αθήνα",
+        "dek": "Ο Έλληνας Υπουργός Άμυνας Νίκος Δένδιας ανακοίνωσε σχέδια για την κατασκευή ενός πρότυπου καταφυγίου πολιτών χωρητικότητας 1.000 ατόμων στην Αθήνα και την αξιολόγηση των εγκαταστάσεων του μετρό για χρήση σε καταστάσεις έκτακτης ανάγκης.",
+        "tldr": [
+          "Ο Υπουργός Άμυνας Νίκος Δένδιας ανακοίνωσε ένα νέο έργο πολιτικής προστασίας στην Αθήνα.",
+          "Ένα πρότυπο καταφύγιο 1.000 ατόμων σχεδιάζεται στον χώρο του πρώην Θεάτρου Μπάντμιντον.",
+          "Οι αρχές μελετούν επίσης την πιθανή χρήση σταθμών του μετρό και του αστικού σιδηροδρόμου ως καταφυγίων."
+        ]
+      },
+      "notified": true
+    }
+  },
   "sourceStatus": {
     "pm": {
       "ok": false,
@@ -1579,13 +1772,13 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-03T11:22:19.440Z",
-      "items": 10
+      "at": "2026-12-03T18:38:01.321Z",
+      "items": 0
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-03T11:22:20.412Z",
-      "items": 1
+      "at": "2026-12-03T18:38:02.088Z",
+      "items": 0
     },
     "civilprotection": {
       "ok": false,
@@ -1595,27 +1788,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-03T11:22:21.741Z",
+      "at": "2026-12-03T18:38:03.841Z",
       "items": 4
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-03T11:22:21.866Z",
+      "at": "2026-12-03T18:38:03.976Z",
       "items": 4
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-03T11:22:23.606Z",
+      "at": "2026-12-03T18:38:05.335Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-03T11:22:24.566Z",
-      "items": 2
+      "at": "2026-12-03T18:38:06.270Z",
+      "items": 3
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-03T11:22:25.076Z",
+      "at": "2026-12-03T18:38:07.170Z",
       "items": 10
     },
     "toi-greece": {
@@ -1626,23 +1819,24 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-03T11:22:25.684Z",
+      "at": "2026-12-03T18:38:07.846Z",
       "items": 5
     },
     "gct": {
-      "ok": true,
-      "at": "2026-12-03T11:22:25.777Z",
-      "items": 15
+      "ok": false,
+      "at": "2026-12-03T18:38:08.361Z",
+      "error": "HTTP 403",
+      "fails": 1
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-03T11:22:26.006Z",
-      "items": 6
+      "at": "2026-12-03T18:38:08.929Z",
+      "items": 2
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-03T11:22:26.207Z",
-      "items": 2
+      "at": "2026-12-03T18:38:09.357Z",
+      "items": 5
     },
     "ynet-greece": {
       "ok": true,
@@ -1651,12 +1845,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-03T11:22:20.637Z",
+      "at": "2026-12-03T18:38:02.820Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-03T11:22:27.022Z",
+      "at": "2026-12-03T18:38:10.229Z",
       "items": 0
     },
     "hcg": {
@@ -1667,33 +1861,33 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-03T11:22:28.668Z",
+      "at": "2026-12-03T18:38:11.876Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-03T11:22:28.860Z",
-      "items": 4
+      "at": "2026-12-03T18:38:12.052Z",
+      "items": 5
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-03T11:22:29.016Z",
-      "items": 5
+      "at": "2026-12-03T18:38:12.186Z",
+      "items": 8
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-03T11:22:29.285Z",
-      "items": 3
+      "at": "2026-12-03T18:38:12.386Z",
+      "items": 5
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-03T11:22:29.613Z",
-      "items": 4
+      "at": "2026-12-03T18:38:12.730Z",
+      "items": 7
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-03T11:22:29.926Z",
-      "items": 3
+      "at": "2026-12-03T18:38:13.166Z",
+      "items": 6
     }
   },
   "tgOffset": 829774786,
@@ -1713,6 +1907,16 @@
         "title": "Pleuris on Migration: 28,000 People Arrived in Crete",
         "reason": "Ουδέτερη εκδοχή: The source is about Greek domestic migration policy and statements by Greek Minister Plevris, which has no direct relation to Israel, Israelis in Greece, Greece-Israel relations, or Jewish life in Greece, violating Rule 12.",
         "at": "2026-12-03T11:22:16.842Z"
+      },
+      {
+        "title": "Ισραήλ: Επανέρχονται οι πτήσεις της Flydubai προς Τελ Αβίβ δύο μήνες μετά την απόπειρα επίθεσης αυτοκτονίας - iefimerida.gr",
+        "reason": "Rule 12 violation: The article is about Flydubai flights to Tel Aviv, which does not involve Greece, Greek-Israeli relations, or Jewish life in Greece. This is a story about an Emirati airline flying to Israel, which falls outside Yavanet's scope.",
+        "at": "2026-12-03T18:38:39.656Z"
+      },
+      {
+        "title": "Greece Announces €55 Million in Energy Support for Households and SMEs",
+        "reason": "Ίδιο θέμα με «Greece: Government to Announce Natural Gas Support Measures» – δεν γράφτηκε ξανά",
+        "at": "2026-12-03T18:44:25.812Z"
       }
     ],
     "errors": [],
@@ -2028,40 +2232,40 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-03T11:22:33.172Z",
-    "considered": 40,
-    "picked": 0,
+    "at": "2026-12-03T18:38:15.252Z",
+    "considered": 33,
+    "picked": 6,
     "items": [
-      "· gct | Tahinosoupa: A Quick Greek Tahini Soup for the Christmas Fast",
-      "· ert | ΕΛΓΑ: Καταβάλλονται σήμερα 42 εκατ. ευρώ για το Προανθικό 2025",
-      "· ert | Ιστορικά ρεκόρ αφίξεων και «έκρηξη» στην επιμήκυνση της σεζόν στα Δωδεκάνησα",
-      "· ingr | Δένδιας για νέα καταφύγια σε Badminton και μετρό και παράταση της θητείας των αρχηγών",
-      "· ingr | Ο Γιαμάλ θύμισε… Μέσι: «Χόρεψε» τη μισή Ατλέτικο με… ντρίμπλες (vids)",
-      "· ingr | Ισραήλ: Μπούμερανγκ το βέτο του Μπένετ στον Άιζενκοτ για τη στήριξη των Αράβων – Αποχώρησα",
-      "· gct | World Disability Day Highlights the Challenges in Greece",
-      "· naftemporiki | Χρηματιστήριο: Σημάδια κόπωσης μετά το πενθήμερο ράλι – Profit taking στις τράπεζες",
-      "· gct | Skiathos Wins Visitor Loyalty as 76% Say They Plan to Return",
-      "· gct | Black Friday-Cyber Monday: What Greek Consumers Bought",
-      "· naftemporiki | Πολιτική θύελλα στο Ισραήλ: Αποχώρησαν όλοι οι βουλευτές από το κόμμα του Ναφτάλι Μπένετ –",
-      "· gct | Greek Woman’s Organ Donation Gives Hope to Patients in Greece and Italy",
-      "· gct | Bondi Beach Attack Survivors Face Painful First Anniversary",
-      "· gct | Greek Police Arrest Two Men Over Child Pornography Material",
-      "· gct | Greek Official Meets US Lawmakers Ahead of Greece’s EU Presidency",
-      "· ingr | Ακίνητα: Πόσο κοστίζει το ρετιρέ στην Αττική – Οι περιοχές με τις υψηλότερες τιμές [πίνακε",
-      "· gn-pm | Συζήτηση του Πρωθυπουργού Κυριάκου Μητσοτάκη με τον Oliver Crook, Chief Europe Corresponde",
-      "· minfin | Νίκος Παπαθανάσης: 1,97 εκατ. ευρώ για την αναβάθμιση του ορεινού κατασκηνωτικού κέντρου τ",
-      "· ingr | Κλούβες των ΜΑΤ με… ντισκομπάλες; – Σε εξέλιξη εσωτερική έρευνα μετά την πυρκαγιά που κατέ",
-      "· gct | Greece Make Historic Debut at European Handball Championship",
-      "· gct | Greek Box Office Hit LAST CALL Hits US Cinemas",
-      "· gct | Eight Tech Giants Call for Urgent Encryption Upgrade. Is Greece Ready?",
-      "· minfin | Κυριάκος Πιερρακάκης: «Το ταλέντο είναι πολύ πιο ισότιμα κατανεμημένο στην κοινωνία από ό,",
-      "· ingr | Ισραήλ: Πέθανε ο ιστορικός Μοσέ Ζίμερμαν, σφοδρός επικριτής της κυβέρνησης Νετανιάχου",
-      "· gct | Greek Cord Blood Bank Offers Transplant Units Worldwide",
-      "· gct | Pregnancy Hypertension Raises Risk of Heart Disease and Stroke",
-      "· gct | Greece Unveils 10-Sector Growth Strategy for Next Decade",
-      "· gct | Greece to Host First Mitsubishi Power Advanced Gas Turbine",
-      "· gn-kathimerini | Πέθανε ο Ισραηλινός διανοούμενος Μοσέ Ζίμερμαν, επικριτής του Νετανιάχου - Kathimerini",
-      "· gn-kathimerini | Ισραήλ: Κρίση της ύστατης στιγμής πριν από τον σχηματισμό κυβέρνησης υπό τον Aϊζενκοτ - Ka"
+      "· ingr | Συνελήφθη 54χρονος που μετέφερε 19,5 κιλά κάνναβης στο αεροδρόμιο «Ελ. Βενιζέλος»",
+      "· gtp | Air France-KLM to Rebrand as Aravel Group in New Corporate Era",
+      "· naftemporiki | Οκτώ Ισραηλινοί μπήκαν στο «κλαμπ» των δισεκατομμυριούχων φέτος – Ανεβαίνει στους 41 ο συν",
+      "· gn-iefimerida | Δημοσκόπηση MRB: Προβάδισμα 10,5 μονάδων για τη ΝΔ -Ακρίβεια και χαμηλά εισοδήματα τα μεγα",
+      "· naftemporiki | Πλεύρης: Προς υπογραφή συμφωνία με Ρουάντα για «return hubs» – Νέα πτήση επιστροφής στο Μπ",
+      "· naftemporiki | Χρηματιστήριο: Δώρο… Χριστουγέννων 214 εκατ. ευρώ για τους μετόχους σε οκτώ εισηγμένες",
+      "· ert | ΟΗΕ: Στα 21,95 δισ. δολάρια εκτιμά η Βενεζουέλα το κόστος αποκατάστασης μετά τους σεισμούς",
+      "· gn-pm | Ενημερωτικό σημείωμα για τη συνάντηση του Πρωθυπουργού Κυριάκου Μητσοτάκη με τον Πρωθυπουρ",
+      "· naftemporiki | Ισραήλ: Συνεδριάζει απόψε το «Γιασάρ» υπό τον Άιζενκοτ – «Χρόνο» ζητεί το υπερορθόδοξο UTJ",
+      "· ingr | «Αρκετά! Έχουμε φωνή»: Συλλαλητήριο στην Αθήνα για την ακρίβεια, τη στεγαστική κρίση, τις ",
+      "· naftemporiki | Τουριστικό Περίπτερο Ζαγοράς: Νέα χρήση ως κέντρο πολιτισμού και κοινωνικής δραστηριότητας",
+      "· gn-pm | Ενημερωτικό σημείωμα για τη συνάντηση του Πρωθυπουργού Κυριάκου Μητσοτάκη με μέλη του Συλλ",
+      "· ert | Μία σύλληψη στην Κύπρο για το τερματικό LNG στο Βασιλικό – Κατασχέθηκαν ακίνητα σε Κύπρο κ",
+      "✓ ert | Γεμίζουν οι χειμερινοί προορισμοί για τις γιορτές",
+      "✓ gn-iefimerida | Ισραήλ: Επανέρχονται οι πτήσεις της Flydubai προς Τελ Αβίβ δύο μήνες μετά την απόπειρα επί",
+      "· gn-hcg | Εντοπισμός και διάσωση 45 αλλοδαπών στην Καλόλιμνο - Αδυναμία προσέγγισης Ε/Γ-Ο/Γ πλοίου σ",
+      "· ktg | Schools without heating: Students in classes with blankets and gloves",
+      "· gn-pm | Παρουσία του Πρωθυπουργού Κυριάκου Μητσοτάκη στον τερματισμό του φιλανθρωπικού υπερμαραθων",
+      "· gtp | IOBE: Tourism Drives Greece-US Economic Ties, Offers New Growth Opportunities",
+      "· gtp | Celestyal Appoints Julie White as Chief Commercial Officer",
+      "✓ ktg | MoD Dendias announces creation of shelters in Athens for civilian population",
+      "· gn-kathimerini | Βρυξέλλες: Εληξε ο συναγερμός για βόμβα – Ανοιξε ξανά ο σταθμός του μετρό - Kathimerini",
+      "· gn-iefimerida | Σεισμός 5,4 Ρίχτερ στην κεντρική Τουρκία - iefimerida.gr",
+      "· gn-kathimerini | Ε.Ε.: Στο «ελάχιστο» οι τουριστικές βίζες για Ρώσους πολίτες - Kathimerini",
+      "· gn-kathimerini | Σεισμός 5,5 Ρίχτερ στην κεντρική Τουρκία – Αισθητός και στην Aγκυρα - Kathimerini",
+      "· gn-pm | Δηλώσεις του Προέδρου της Δημοκρατίας Κωνσταντίνου Τασούλα και του Πρωθυπουργού Κυριάκου Μ",
+      "✓ gtp | Greek Government Approves €54.3 Million in Business Investments on Small Islands",
+      "· gn-kathimerini | Ισραήλ: Ξανά «σε τροχιά» η προσπάθεια Αϊζενκοτ να ανατρέψει τον Νετανιάχου - Kathimerini",
+      "· gn-civilprotection | ΑΔΑ: ΨΤΧ346ΝΠΙΘ-28Ο - Civilprotection.gov.gr",
+      "· gn-kathimerini | Γερμανία: Ενας νεκρός και επτά τραυματίες από πυρκαγιά σε νοσοκομείο της Βρέμης - Kathimer"
     ]
   },
   "evergreenDone": [
