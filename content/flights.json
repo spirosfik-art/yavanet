@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:04:50+02:00",
+  "updated": "2026-12-04T15:53:12+02:00",
   "source": {
     "name": "Aviasales",
     "url": "https://www.aviasales.com"
@@ -9,12 +9,12 @@
       "dest": "ATH",
       "he": "אתונה",
       "en": "Athens",
-      "price": 91,
-      "depart": "2027-01-15",
-      "ret": "2027-01-19",
+      "price": 90,
+      "depart": "2027-01-10",
+      "ret": "2027-01-14",
       "airline": "Wizz Air",
       "transfers": 0,
-      "link": "https://www.aviasales.com/search/TLV1501ATH19011?t=W418000174001800025800000140TLVATH18003522001800359700000125ATHTLV_396c5aebfea44e47c4189197ae46d3b8_8193&search_date=04122026&expected_price_uuid=01a23f99-29d4-8031-2360-8e1edf6fccb9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eaOSZtoDW6EXAM78P9-Xtg&expected_price_source=share&expected_price_currency=eur&expected_price=91&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV1001ATH14011?t=W417995854001799593800000140TLVATH17999202001799927700000125ATHTLV_0bff5eb3e0353f6cfc716ebf8cbaff69_8045&search_date=04122026&expected_price_uuid=01a240d1-7ed1-8030-686b-5833802bb5dd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eaOSZtoDW6EXAM78P9-Xtg&expected_price_source=share&expected_price_currency=eur&expected_price=90&marker=782936"
     },
     {
       "dest": "SKG",
@@ -26,17 +26,6 @@
       "airline": "Arkia",
       "transfers": 1,
       "link": "https://www.aviasales.com/search/TLV0601SKG20011?t=IZ17992515001799260200000145TLVSKG18004494001800468600000320SKGATHTLV_b4895f0a6ea1c249a37aa230df3b1fa5_14953&search_date=28112026&expected_price_uuid=01a2232b-be50-8030-ec6c-d301f59278ca&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Gr5W4pGxgt0WiFF3jvpAhw&expected_price_source=share&expected_price_currency=eur&expected_price=167&marker=782936"
-    },
-    {
-      "dest": "CFU",
-      "he": "קורפו",
-      "en": "Corfu",
-      "price": 182,
-      "depart": "2027-01-16",
-      "ret": "2027-01-18",
-      "airline": "Aegean",
-      "transfers": 2,
-      "link": "https://www.aviasales.com/search/TLV1601CFU18011?t=A318000768001800131400000910TLVATHCFU18003066001800327300000345CFUATHTLV_9c1c405f7263251060f6290ba937c8d5_16371&search_date=27112026&expected_price_uuid=01a21c6e-965f-8031-62a6-1ad17f76ad16&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=V1drr3bNIg5xw-N9w-Lo2A&expected_price_source=share&expected_price_currency=eur&expected_price=182&marker=782936"
     },
     {
       "dest": "HER",
@@ -61,15 +50,15 @@
       "link": "https://www.aviasales.com/search/TLV1412JTR21121?t=GQ17972910001797323700000545TLVATHJTR17978328001797852000000320JTRATHTLV_7f93be3de7f344f94cefecd49fe913c6_25054&search_date=30112026&expected_price_uuid=01a22e68-45dd-8030-690c-e15f69d2c79a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NZcyLjlUjg1-cfWl-4GIPw&expected_price_source=share&expected_price_currency=eur&expected_price=280&marker=782936"
     },
     {
-      "dest": "RHO",
-      "he": "רודוס",
-      "en": "Rhodes",
-      "price": 291,
-      "depart": "2026-12-31",
-      "ret": "2027-01-03",
+      "dest": "CFU",
+      "he": "קורפו",
+      "en": "Corfu",
+      "price": 292,
+      "depart": "2026-12-24",
+      "ret": "2026-12-31",
       "airline": "Arkia",
       "transfers": 2,
-      "link": "https://www.aviasales.com/search/TLV3112RHO03011?t=IZ17987496001798884300002245TLVATHRHO17990064001799150100002395RHOATHTLV_1bef92d0458004b48f3d03ce5c46599c_26209&search_date=27112026&expected_price_uuid=01a21cf8-ba75-8030-e247-e63fc800b50e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=V2Yb8VauV2ZhJBmmFRJWcQ&expected_price_source=share&expected_price_currency=eur&expected_price=291&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV2412CFU31121?t=IZ17981448001798185600000680TLVATHCFU17987541001798781400000455CFUATHTLV_d3a93ba81b42963673dcd579aa9ff2ef_26187&search_date=30112026&expected_price_uuid=01a22dd9-2d44-8040-668c-b17d7bbe64ad&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ynqRFkt5-EAXioafNiwcpg&expected_price_source=share&expected_price_currency=eur&expected_price=292&marker=782936"
     }
   ]
 }
