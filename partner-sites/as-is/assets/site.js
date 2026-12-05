@@ -58,5 +58,5 @@
     out.textContent=EN?'Sending…':'שולח…';
     fetch('/api/lead',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({name:v.get('name'),phone:v.get('phone'),goal:v.get('goal'),msg:v.get('msg'),website:v.get('website'),page:location.pathname,src:src})})
     .then(function(r){if(!r.ok)throw 0;f.reset();out.textContent=EN?'Received, thank you. We will get back to you soon.':'קיבלנו, תודה. נחזור אליכם בהקדם.'})
-    .catch(function(){out.textContent=EN?'Sending failed. Message us on WhatsApp: +30 690 672 3676':'השליחה לא הצליחה. כתבו לנו בוואטסאפ: ‎+30 690 672 3676'})})}
+    .catch(function(){out.textContent=EN?'Sending failed. Message us on WhatsApp: +972 54-622-1414':'השליחה לא הצליחה. כתבו לנו בוואטסאפ: ‎+972 54-622-1414'})})}
 })();
