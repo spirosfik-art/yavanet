@@ -262,3 +262,6 @@ h1,h2,h3{font-family:var(--serif);font-weight:300;margin:0;text-wrap:balance;let
 .dark .tst .av{background:var(--brass-l);color:var(--deep)}
 .tst .who{font:500 17px/1.3 var(--sans)}
 .tst .what{font:300 15px/1.4 var(--sans);opacity:.72}
+.tst figure{display:flex;flex-direction:column}
+.tst blockquote{flex:1}
+.tst:not(:has(>:only-child)) blockquote{font-size:clamp(19px,1.65vw,23px)}
