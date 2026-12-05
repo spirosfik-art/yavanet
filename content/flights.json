@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:53:12+02:00",
+  "updated": "2026-12-05T15:22:07+02:00",
   "source": {
     "name": "Aviasales",
     "url": "https://www.aviasales.com"
@@ -9,12 +9,12 @@
       "dest": "ATH",
       "he": "אתונה",
       "en": "Athens",
-      "price": 90,
-      "depart": "2027-01-10",
-      "ret": "2027-01-14",
-      "airline": "Wizz Air",
+      "price": 96,
+      "depart": "2027-01-17",
+      "ret": "2027-01-22",
+      "airline": "Sky Express",
       "transfers": 0,
-      "link": "https://www.aviasales.com/search/TLV1001ATH14011?t=W417995854001799593800000140TLVATH17999202001799927700000125ATHTLV_0bff5eb3e0353f6cfc716ebf8cbaff69_8045&search_date=04122026&expected_price_uuid=01a240d1-7ed1-8030-686b-5833802bb5dd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eaOSZtoDW6EXAM78P9-Xtg&expected_price_source=share&expected_price_currency=eur&expected_price=90&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV1701ATH22011?t=GQ18001674001800175500000135TLVATH18005886001800595800000120ATHTLV_9b022c30551cd468c30003535a77efd6_8618&search_date=30112026&expected_price_uuid=01a22d4e-b8a3-8031-2167-fd7273ea8135&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8yO9ViDIP9rGJv7ody27rw&expected_price_source=share&expected_price_currency=eur&expected_price=96&marker=782936"
     },
     {
       "dest": "SKG",
@@ -31,12 +31,23 @@
       "dest": "HER",
       "he": "הרקליון, כרתים",
       "en": "Heraklion, Crete",
-      "price": 241,
+      "price": 235,
       "depart": "2026-12-10",
       "ret": "2026-12-19",
       "airline": "Blue Bird",
       "transfers": 0,
-      "link": "https://www.aviasales.com/search/TLV1012HER19121?t=BZ17968986001796905200000110TLVHER17977068001797712800000100HERTLV_ed5ffb7c607e94640236a2d1f0ad81a0_21692&search_date=01122026&expected_price_uuid=01a23119-4c08-8040-2069-71067f970e80&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wmJpz_pz7qVSkcVZderPIw&expected_price_source=share&expected_price_currency=eur&expected_price=241&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV1012HER19121?t=BZ17968986001796905200000110TLVHER17977068001797712800000100HERTLV_ed5ffb7c607e94640236a2d1f0ad81a0_21119&search_date=04122026&expected_price_uuid=01a241f1-a27b-8031-6bce-d6742fa6af3b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wmJpz_pz7qVSkcVZderPIw&expected_price_source=share&expected_price_currency=eur&expected_price=235&marker=782936"
+    },
+    {
+      "dest": "RHO",
+      "he": "רודוס",
+      "en": "Rhodes",
+      "price": 275,
+      "depart": "2027-01-07",
+      "ret": "2027-01-10",
+      "airline": "Sky Express",
+      "transfers": 2,
+      "link": "https://www.aviasales.com/search/TLV0701RHO10011?t=GQ17993646001799396100000525TLVATHRHO17996184001799754900002275RHOATHTLV_ba6cc8db5f25b02ed86d9f8a40bcaccc_24859&search_date=04122026&expected_price_uuid=01a242df-66c7-8030-a297-f36e5b70c440&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8iDFGeU5-nvunqY2XQcoOg&expected_price_source=share&expected_price_currency=eur&expected_price=275&marker=782936"
     },
     {
       "dest": "JTR",
