@@ -1653,3 +1653,4 @@ a{text-underline-offset:.18em;text-decoration-thickness:from-font}
 .igfollow>span:first-child{color:#DD2A7B}
 .btn.ig{background:linear-gradient(45deg,#F58529,#DD2A7B 55%,#8134AF);color:#fff;border-color:#DD2A7B;white-space:nowrap}
 .home-nav{margin-block:22px 6px}
+.sfg{margin:28px 0;padding:18px 20px;border:1px solid var(--line,#e3e3e3);border-radius:14px;background:var(--card,#fff)}.sfg .zone-h{display:flex;align-items:center;gap:10px}.sfg ul{margin:10px 0 6px;padding:0 18px}.sfg li{margin:6px 0}.sfg a{font-weight:600}

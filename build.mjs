@@ -167,6 +167,23 @@ GLOBAL.madad = !!(madad && Array.isArray(madad.areas) && madad.areas.length);
 const NADLAN = loadListings(ROOT);
 GLOBAL.nadlan = !!(NADLAN && NADLAN.listings.length);
 GLOBAL.nadlanBox = GLOBAL.nadlan ? { he: nadlanBox("he", NADLAN), en: nadlanBox("en", NADLAN) } : null;
+
+/* Σύνδεσμοι προς τους οδηγούς του sfproperties.gr σε άρθρα ακινήτων (με ένδειξη χορηγίας) */
+const SF_GUIDES = [
+  { slug: "sf-properties-athens-real-estate-company", he: "S.F. Properties: נדל״ן וניהול נכסים באתונה", en: "S.F. Properties: real estate & property management in Athens", k: /./ },
+  { slug: "airbnb-management-athens", he: "ניהול Airbnb באתונה: מה חברת ניהול עושה בשבילכם", en: "Airbnb management in Athens: what a manager does for you", k: /airbnb|השכרה קצרה|short-term|אירבנב/i },
+  { slug: "greece-golden-visa-investment-thresholds", he: "ויזת זהב ביוון: סכומי ההשקעה לפי אזור", en: "Greece Golden Visa: investment thresholds by area", k: /golden|ויזת זהב|ויזה/i },
+  { slug: "property-purchase-costs-greece", he: "כמה עולה לקנות דירה ביוון: כל ההוצאות", en: "Property purchase costs in Greece", k: /מס|tax|עלויות|cost|מחיר|price/i },
+  { slug: "buying-property-greece-foreigner-steps", he: "קניית דירה ביוון כזר: כל השלבים", en: "Buying property in Greece as a foreigner: every step", k: /קני|buy|רכישה|purchase/i },
+  { slug: "greek-tax-number-bank-account-property", he: "מספר מס וחשבון בנק ביוון לקניית נכס", en: "Greek tax number and bank account for buying property", k: /afm|מספר מס|בנק|bank/i },
+];
+function sfGuidesBox(a, lang) {
+  const he = lang === "he"; const txt = [a[lang].title, a[lang].dek, a[lang].body].join(" ");
+  const pick = [SF_GUIDES[0], ...SF_GUIDES.slice(1).filter((g) => g.k.test(txt))];
+  for (const g of SF_GUIDES) if (pick.length < 3 && !pick.includes(g)) pick.push(g);
+  const base = he ? "https://sfproperties.gr/he/guides/" : "https://sfproperties.gr/en/guides/";
+  return `<section class="sfg" aria-label="S.F. Properties"><div class="zone-h"><h2>${he ? "מדריכים מ-S.F. Properties" : "Guides from S.F. Properties"}</h2><span class="spons">${he ? "תוכן ממומן" : "Sponsored"}</span></div><ul>${pick.slice(0, 3).map((g) => `<li><a href="${base}${g.slug}/?utm_source=yavanet&amp;utm_medium=guide_box" target="_blank" rel="noopener sponsored">${esc(g[lang])} ↗</a></li>`).join("")}</ul><p class="small">${he ? "S.F. Properties היא המו״לית של יוונט." : "S.F. Properties is Yavanet's publisher."}</p></section>`;
+}
 const nadlanFor = (a) => GLOBAL.nadlan && !a.partner && !a.sponsored && (a.section === "real-estate" || ["invest", "real-estate"].includes(a.guideCat));
 
 const orgLd = { "@context": "https://schema.org", "@type": "NewsMediaOrganization", name: SITE.name, alternateName: SITE.nameHe, url: SITE.url, logo: abs("/icon-512.png"), publishingPrinciples: abs("/p/corrections/"), correctionsPolicy: abs("/p/corrections/") , sameAs: [SITE.facebookPage, SITE.instagram].filter(Boolean) };
@@ -271,6 +288,7 @@ ${newsletterBox(lang)}
     const body = a.showcase === "sf" ? sfShowcase(a, lang) : a.showcase === "almyra" ? almyraShowcase(a, lang) : a.showcase === "medtour" ? medtourShowcase(a, lang) : a.showcase === "voula" ? voulaShowcase(a, lang) : a[lang].profile ? profileBody(a, lang) : `<div class="grid"><div class="col">${articleBody(a, lang, prev, next)}
 ${a.wx ? wxArticleBox(a, lang) : ""}
 ${nadlanFor(a) ? GLOBAL.nadlanBox[lang] : ""}
+${!a.partner && !a.sponsored && (a.section === "real-estate" || ["invest", "real-estate"].includes(a.guideCat)) ? sfGuidesBox(a, lang) : ""}
 ${a.slug === "golden-visa-greece-2026-guide" ? `<a class="fteaser" href="${P(lang, "/golden-visa-quiz/")}"><span class="ft-ic" aria-hidden="true">${ic("quiz")}</span><span class="ft-t"><b>${lang === "he" ? "איזו ויזת זהב מתאימה לכם?" : "Which Golden Visa applies to you?"}</b><small>${lang === "he" ? "5 שאלות קצרות ותדעו כמה צריך להשקיע" : "5 short questions to see how much you need to invest"}</small></span><span class="ft-go">${lang === "he" ? "לשאלון ←" : "Take the quiz →"}</span></a>` : ""}
 ${a.section === "real-estate" && !a.partner ? formBox(lang, { id: "lead-a", kind: "property-lead", fields: ["name", "phone", "email", "msg"],
   title: lang === "he" ? (/15-percent/.test(a.slug) ? "שוקלים לקנות דירה ביוון לפני שהמס משתנה?" : "שוקלים לקנות דירה ביוון?") : (/15-percent/.test(a.slug) ? "Thinking of buying in Greece before the tax changes?" : "Thinking of buying property in Greece?"),
