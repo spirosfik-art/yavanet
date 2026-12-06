@@ -1,0 +1,63 @@
+# «בונים את יוון ב-3D»: reel με σκηνή Blender σε 6 στάδια (δοκιμαστικό, χωρίς δημοσίευση). Αποτέλεσμα στο branch b3d.
+name: Build 3D reel
+on:
+  workflow_dispatch:
+    inputs:
+      samples:
+        default: "0"
+      stages:
+        description: "κενό = όλα"
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: yavanet-b3d
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        stage: [1, 2, 3, 4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Blender 4.2
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libegl1 >/dev/null 2>&1 || true
+          curl -sSL -o /tmp/b.tar.xz https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz
+          mkdir -p /tmp/blender && tar -xJf /tmp/b.tar.xz -C /tmp/blender --strip-components=1
+      - name: Render
+        run: |
+          start=$(date +%s)
+          /tmp/blender/blender -b -noaudio -P automation/build3d/island.py -- --stage ${{ matrix.stage }} --out out --samples ${{ github.event.inputs.samples }} > log.txt 2>&1 || { echo "::error::stage ${{ matrix.stage }}: $(grep -iE 'error|Traceback' -A4 log.txt | tail -8 | tr '\n' ' ')"; exit 1; }
+          echo "::notice::stage ${{ matrix.stage }} ok in $(( $(date +%s) - start ))s"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage${{ matrix.stage }}
+          path: out/stage${{ matrix.stage }}.png
+  assemble:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/download-artifact@v4
+        with:
+          path: st
+          merge-multiple: true
+      - name: Assemble
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji >/dev/null 2>&1 || true
+          npm i --no-save playwright@1.48.2 >/dev/null 2>&1 && npx playwright install --with-deps chromium >/dev/null 2>&1
+          node automation/build3d/assemble.mjs st out
+          cp st/stage*.png out/
+      - name: Upload
+        run: |
+          mkdir pub && cp out/reel3d.mp4 out/preview.jpg out/stage*.png pub/ && cd pub
+          git init -q -b b3d && git config user.name yavanet-bot && git config user.email bot@yavanet.gr
+          git add -A && git commit -qm "b3d [skip ci]" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" b3d
