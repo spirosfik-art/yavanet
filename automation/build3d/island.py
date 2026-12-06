@@ -243,20 +243,20 @@ box(W - .5, W, 9.3, 11, 0, .45, "white", bevel=.03)
 
 # ---------- τέλος σοκακιού: πεζούλι, εκκλησάκι με μπλε τρούλο, θάλασσα ----------
 box(-W - .2, W + .2, 12.0, 12.4, 0, .9, "white", bevel=.05)
-box(-.4, 4.6, 12.4, 16.5, -6, 0, "white", bevel=.05)          # πλατωματάκι
-cx, cy = 1.9, 14.4
-box(cx - 1.5, cx + 1.5, cy - 1.5, cy + 1.5, 0, 3.1, "white", bevel=.08, seg=4)
-box(cx - 1.6, cx + 1.6, cy - 1.6, cy + 1.6, 3.1, 3.3, "white", bevel=.05)
-cyl(1.25, .5, (cx, cy, 3.55), "white", verts=64)
-sphere(1.25, (cx, cy, 3.8), "blue", half=True)
-box(cx - .03, cx + .03, cy - .03, cy + .03, 5.05, 5.65, "white", bevel=.01)
-box(cx - .18, cx + .18, cy - .03, cy + .03, 5.38, 5.44, "white", bevel=.01)
+box(-.6, 2.4, 12.4, 16.8, -6, 0, "white", bevel=.05)          # πλατωματάκι
+cx, cy = .75, 15.2
+box(cx - 1.1, cx + 1.1, cy - 1.1, cy + 1.1, 0, 2.6, "white", bevel=.08, seg=4)
+box(cx - 1.2, cx + 1.2, cy - 1.2, cy + 1.2, 2.6, 2.8, "white", bevel=.05)
+cyl(.95, .45, (cx, cy, 3.02), "white", verts=64)
+sphere(.95, (cx, cy, 3.25), "blue", half=True)
+box(cx - .03, cx + .03, cy - .03, cy + .03, 4.15, 4.7, "white", bevel=.01)
+box(cx - .16, cx + .16, cy - .03, cy + .03, 4.45, 4.51, "white", bevel=.01)
 # καμπαναριό μπροστά
-bx = cx - .9
-box(bx - .45, bx + .45, cy - 1.75, cy - 1.45, 3.1, 4.4, "white", bevel=.04)
-box(bx - .25, bx + .25, cy - 1.8, cy - 1.4, 3.35, 4.0, "glass", bevel=.02)
-cyl(.14, .22, (bx, cy - 1.6, 3.75), "bronze", r2=.08, verts=32)
-box(cx - .45, cx + .45, cy - 1.56, cy - 1.48, 0, 1.9, "blue", bevel=.02)   # πόρτα εκκλησίας
+bx = cx - .55
+box(bx - .4, bx + .4, cy - 1.32, cy - 1.02, 2.6, 3.8, "white", bevel=.04)
+box(bx - .22, bx + .22, cy - 1.37, cy - .97, 2.85, 3.45, "glass", bevel=.02)
+cyl(.13, .2, (bx, cy - 1.17, 3.2), "bronze", r2=.07, verts=32)
+box(cx - .4, cx + .4, cy - 1.16, cy - 1.08, 0, 1.8, "blue", bevel=.02)   # πόρτα εκκλησίας
 # θάλασσα + νησάκια στον ορίζοντα
 bpy.ops.mesh.primitive_plane_add(size=4000, location=(0, 1900, -6)); sea = bpy.context.active_object; sea.data.materials.append(M("sea"))
 for (x, y, sx, sz) in [(-160, 900, 260, 28), (220, 1300, 380, 42), (-520, 1500, 300, 36)]:
@@ -290,16 +290,16 @@ if ST >= 5:
             leaves.append(((x + math.cos(a) * rr, y + math.sin(a) * rr, h + .08 + R.random() * .35), .06 + R.random() * .05))
     flowers, fleaves = [], []
     # βουκαμβίλια πάνω από την πόρτα του αριστερού σπιτιού και κατεβαίνει στο πλάι
-    for _ in range(900):
+    for _ in range(1900):
         y = 1.2 + R.random() * 3.2
         top = 3.35 - .6 * ((y - 2.6) / 1.6) ** 2
         z = top - (R.random() ** 1.8) * (1.5 if abs(y - 2.6) > .8 else .55)
         x = -W + .05 + R.random() ** 2 * .45
-        (flowers if R.random() < .62 else fleaves).append(((x, y, z), .045 + R.random() * .045))
+        (flowers if R.random() < .62 else fleaves).append(((x, y, z), .025 + R.random() * .03))
     # δεύτερη πάνω από το μπαλκόνι δεξιά
-    for _ in range(500):
+    for _ in range(1000):
         y = 4.4 + R.random() * 3.6; z = 4.55 - R.random() ** 1.6 * 1.1; x = W - .05 - R.random() ** 2 * .4
-        (flowers if R.random() < .6 else fleaves).append(((x, y, z), .04 + R.random() * .04))
+        (flowers if R.random() < .6 else fleaves).append(((x, y, z), .022 + R.random() * .028))
     blobs(leaves + fleaves, "plant", "leaves"); blobs(flowers, "flower", "flowers")
 
 # ---------- στάδιο 6: γιρλάντες με λαμπάκια ----------
@@ -338,7 +338,7 @@ if ST == 1:
 elif ST in (2, 3):
     sky("#DCEBF5", "#5C9BD1", strength=1.0); sun(55, -35, 4.2, "#FFF6EA", angle=1.5)
 elif ST in (4, 5):
-    sky("#FFC892", "#6D96C4", z2=.5, strength=.9, h0="#FFB073"); sun(11, -68, 4.6, "#FFB46A", angle=1.2)
+    sky("#FFBE85", "#5E8BC0", z2=.5, strength=.85, h0="#FF9F5E"); sun(24, -112, 6.5, "#FFA95C", angle=1.0)
 else:
     sky("#5A5F8E", "#0D1836", z2=.45, strength=.45, h0="#C9826A")
     for (x, y, z) in LANTERNS:
@@ -346,7 +346,7 @@ else:
         L.data.energy = 90; L.data.color = lin("#FFB766")[:3]; L.data.shadow_soft_size = .15
     for (x, y, z) in [(0, 1.8, 2.6), (0, 4.7, 3.0), (0, 7.7, 3.7), (0, 10.5, 3.9)]:
         bpy.ops.object.light_add(type="POINT", location=(x, y, z)); L = bpy.context.active_object
-        L.data.energy = 60; L.data.color = lin("#FFC27A")[:3]; L.data.shadow_soft_size = 1.2
+        L.data.energy = 32; L.data.color = lin("#FFC27A")[:3]; L.data.shadow_soft_size = 1.2
     # φεγγαράκι-φως από τη θάλασσα για περίγραμμα
     sun(14, 160, .25, "#9DB6FF", angle=2)
 
@@ -355,7 +355,7 @@ cd = bpy.data.cameras.new("cam"); cd.lens = 22; cd.sensor_fit = "VERTICAL"; cd.s
 cd.sensor_height = 32
 cam = bpy.data.objects.new("cam", cd); bpy.context.collection.objects.link(cam); S.camera = cam
 cam.location = (.1, -3.6, 1.55)
-tgt = bpy.data.objects.new("t", None); bpy.context.collection.objects.link(tgt); tgt.location = (.25, 12, 2.25)
+tgt = bpy.data.objects.new("t", None); bpy.context.collection.objects.link(tgt); tgt.location = (.3, 12, 2.0)
 c = cam.constraints.new("TRACK_TO"); c.target = tgt; c.track_axis = "TRACK_NEGATIVE_Z"; c.up_axis = "UP_Y"
 if ST == 6:
     cd.dof.use_dof = True; cd.dof.aperture_fstop = 4.0; cd.dof.focus_distance = 7.5
