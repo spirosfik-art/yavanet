@@ -222,7 +222,13 @@ run(["-i", base, ...inputs, "-filter_complex", fc.replace(/;$/, ""), "-map", cur
 // ήχος: φωνή + μουσικό χαλί (χαμηλά, ducking κάτω από τη φωνή)
 const bed = `aevalsrc='0.030*sin(2*PI*110*t)*(0.65+0.35*sin(2*PI*0.125*t))+0.022*sin(2*PI*164.81*t)*(0.6+0.4*sin(2*PI*0.09*t))+0.016*sin(2*PI*220*t)+0.010*sin(2*PI*329.63*t)*(0.5+0.5*sin(2*PI*0.5*t))':s=44100:d=${TOTAL.toFixed(2)},lowpass=f=1000,afade=t=in:d=1,afade=t=out:st=${(TOTAL - 1.5).toFixed(2)}:d=1.5`;
 const final = path.join(out, "reel.mp4");
-if (fs.existsSync(voice)) run(["-i", withGfx, "-i", voice, "-filter_complex", `${bed}[bed];[1:a]adelay=${LEAD * 1000}|${LEAD * 1000},volume=1.5,asplit[v1][v2];[bed][v2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[duck];[duck][v1]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]`, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", final]);
+const mpy = process.env.MUSIC_PY ? path.join(out, "music.wav") : null;
+if (mpy) { // μουσική με ρυθμό από το music.py, αλλαγές πάνω στις σκηνές
+  fs.writeFileSync(path.join(out, "cuts.json"), JSON.stringify({ bpm: Number(process.env.MUSIC_BPM || 116), cuts: scenes.slice(1).map((x) => +x.start.toFixed(3)), total: +TOTAL.toFixed(3), night: null, style: process.env.MUSIC_PY }));
+  { const r = require("node:child_process").spawnSync("python3", [path.resolve(path.dirname(new URL(import.meta.url).pathname), "../build3d/music.py"), path.join(out, "cuts.json"), mpy], { stdio: "inherit" }); if (r.status !== 0) log("music.py απέτυχε"); }
+}
+if (fs.existsSync(voice) && mpy && fs.existsSync(mpy)) run(["-i", withGfx, "-i", voice, "-i", mpy, "-filter_complex", `[2:a]volume=0.6[bed];[1:a]adelay=${LEAD * 1000}|${LEAD * 1000},volume=1.6,asplit[v1][v2];[bed][v2]sidechaincompress=threshold=0.04:ratio=4:attack=15:release=300[duck];[duck][v1]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]`, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", final]);
+else if (fs.existsSync(voice)) run(["-i", withGfx, "-i", voice, "-filter_complex", `${bed}[bed];[1:a]adelay=${LEAD * 1000}|${LEAD * 1000},volume=1.5,asplit[v1][v2];[bed][v2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[duck];[duck][v1]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]`, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", final]);
 else run(["-i", withGfx, "-filter_complex", `${bed}[a]`, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-shortest", final]);
 run(["-ss", "1.2", "-i", final, "-frames:v", "1", "-q:v", "3", path.join(out, "cover.jpg")]);
 fs.writeFileSync(path.join(out, "caption.txt"), EP.caption);

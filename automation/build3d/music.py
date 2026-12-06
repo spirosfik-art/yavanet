@@ -23,6 +23,10 @@ def onepole_lp(x, a):
 D, Bb, C, Am, A, Dmaj = [50, 53, 57, 62], [46, 50, 53, 58], [48, 52, 55, 60], [45, 52, 57, 60], [45, 49, 52, 57], [50, 54, 57, 62]
 BAR = 4 * BEAT
 prog = [D, Bb, C, A, D, Bb, C, A, Dmaj, Dmaj]
+POP = cfg.get("style") == "pop"
+if POP:
+    Cm_, G_, Am_, F_ = [48, 52, 55, 60], [43, 50, 55, 59], [45, 52, 57, 60], [41, 48, 53, 57]
+    prog = [Cm_, G_, Am_, F_] * 8; Dmaj = Cm_
 nbars = int(np.ceil(T / BAR)) + 1
 for b in range(nbars):
     ch = prog[min(b, len(prog) - 1)] if b < nbars - 1 else Dmaj
@@ -65,6 +69,26 @@ while t < T - 0.4:
     if k % 8 == 6: add(pl(m), t + BEAT / 4, .16, pan=-.25)   # tremolo
     k += 1; t += BEAT / 2
 
+# --- ρυθμός (μόνο στο pop): kick, clap, hi-hat ---
+if POP:
+    def kick():
+        t_ = np.arange(int(.35 * SR)) / SR; f = 45 + 95 * np.exp(-t_ * 30)
+        return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t_ * 9)
+    def hat():
+        n = int(.05 * SR); x = rng.normal(0, 1, n); x = x - np.concatenate([[0], x[:-1]])
+        return x * np.exp(-np.arange(n) / SR * 90) * .5
+    def clap():
+        n = int(.18 * SR); x = rng.normal(0, 1, n); x = x - np.concatenate([[0], x[:-1]]) * .6
+        env = np.exp(-np.arange(n) / SR * 22); return x * env * .6
+    K, H, CL = kick(), hat(), clap()
+    t = BAR  # μπαίνει μετά το πρώτο μέτρο
+    i = 0
+    while t < T - BAR * .5:
+        add(K, t, .55)
+        if i % 2 == 1: add(CL, t, .25, pan=.1)
+        add(H, t + BEAT / 2, .18, pan=.3); add(H, t, .1, pan=.3)
+        t += BEAT; i += 1
+
 # --- whoosh πριν από κάθε αλλαγή + «τικ» όταν βγαίνει η ετικέτα ---
 def whoosh(dur=0.45):
     n = int(dur * SR); x = rng.normal(0, 1, n); y = np.zeros(n); lp = bp = 0.0
@@ -86,8 +110,9 @@ add(tick(1250), 0.15, .2)
 def bell(f):
     t_ = np.arange(int(1.6 * SR)) / SR
     return sum(a * np.sin(2 * np.pi * f * r * t_) * np.exp(-t_ * d) for a, r, d in [(1, 1, 3), (.5, 2.76, 5), (.25, 5.4, 8)])
-for j, m in enumerate([86, 90, 93, 98, 93]):
-    add(bell(note(m)), cfg["night"] + 0.05 + j * BEAT / 2, .07, pan=(-.5 + j * .25))
+if cfg.get("night") is not None:
+    for j, m in enumerate([86, 90, 93, 98, 93]):
+        add(bell(note(m)), cfg["night"] + 0.05 + j * BEAT / 2, .07, pan=(-.5 + j * .25))
 
 # --- αντήχηση + τελικό σβήσιμο ---
 irn = int(1.1 * SR); ir = rng.normal(0, 1, irn) * np.exp(-np.arange(irn) / SR * 4.5); ir[0] = 0
