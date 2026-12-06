@@ -19,25 +19,6 @@
     "e4aa31c00218": 1798268738798,
     "c6b22e818571": 1799025881565,
     "d18f8b989441": 1799100415872,
-    "b6d6c8125b82": 1795308447629,
-    "19c9bd497157": 1795308447629,
-    "fd898cd0327f": 1795308447629,
-    "89ab287d3923": 1795308447629,
-    "0039e92252c3": 1795308447629,
-    "6e62f21ddd28": 1795308447629,
-    "c8f40a4e88bb": 1795308447629,
-    "7152ba1845e1": 1795308447629,
-    "5d4f173c560e": 1795308447629,
-    "bb50b785e806": 1795308447629,
-    "946fad0210d1": 1795308447629,
-    "ac83c3ad4e8f": 1795316649184,
-    "522d0b0b71bc": 1795316649184,
-    "7e8f1436a1e5": 1795316649184,
-    "0a1262c1d031": 1795316649184,
-    "2d3d4a58805c": 1795316649184,
-    "0d0ccafdfe7c": 1795316649184,
-    "dec9a3d53ebe": 1795316649184,
-    "ce4a3e2eedb4": 1795316649184,
     "ae2c9eed28c5": 1795332828402,
     "3dd0320d4e5d": 1795332828402,
     "2c0c6fd2ed4f": 1795332828402,
@@ -1484,39 +1465,46 @@
     "3e9e43cc2e61": 1796512287032,
     "baf474098f5c": 1796512287032,
     "a0e02fe87841": 1796513260667,
-    "2c5bf77655b2": 1796513260667
+    "2c5bf77655b2": 1796513260667,
+    "ac74cd67f9bd": 1796530080372,
+    "7ff77233d770": 1796530080372,
+    "05f104927828": 1796530080372,
+    "978559bf8d08": 1796530080372,
+    "9ad46f8b03f3": 1796530080372,
+    "1a71bef2bfd4": 1796530080372,
+    "c694d92a806d": 1796530080372
   },
   "pending": {
-    "a0f8db": {
-      "createdAt": 1796512302341,
+    "c7cf8c": {
+      "createdAt": 1796530096122,
       "item": {
-        "title": "Κλειστοί δρόμοι την Κυριακή στην Αθήνα για την επέτειο Γρηγορόπουλου – Πώς θα κινηθεί το Μετρό",
-        "url": "https://www.in.gr/2026/12/05/greece/kleistoi-dromoi-tin-kyriaki-stin-athina-gia-tin-epeteio-grigoropoulou-pos-tha-kinithei-to-metro/",
-        "summary": "Συγκεντρώσεις, κλειστοί δρόμοι και αλλαγές στις μετακινήσεις στο κέντρο της Αθήνας την Κυριακή 6 Δεκεμβρίου, που συμπληρώνονται 18 χρόνια από τη δολοφονία του Αλέξη Γρηγορόπουλου.\n The post Κλειστοί δρόμοι την Κυριακή στην Αθήνα για την επέτειο Γρηγορόπουλου – Πώς θα κινηθεί το Μετρό appeared first on in.gr .",
-        "published": "Sat, 05 Dec 2026 23:50:49 +0200",
-        "id": "28d9c86eb1f0",
-        "sourceId": "ingr",
-        "sourceName": "in.gr",
+        "title": "Greece Takes Tax Portal Offline as Cyber-Attack Inquiry Widens",
+        "url": "https://greekcitytimes.com/2026/12/06/greece-takes-tax-portal-offline-as-cyber-attack-inquiry-widens/",
+        "summary": "Greece pulled its tax portal offline for nearly three hours on Saturday as the investigation into the cyber-attack on the state's core digital systems widened, with officials playing down a reported North Korean link.\n The post Greece Takes Tax Portal Offline as Cyber-Attack Inquiry Widens appeared first on Greek City Times .",
+        "published": "Sun, 06 Dec 2026 01:01:45 +0000",
+        "id": "05f104927828",
+        "sourceId": "gct",
+        "sourceName": "Greek City Times",
         "official": false,
         "emergency": false,
         "sectionHint": "politics",
         "strike": false
       },
       "pick": {
-        "id": "28d9c86eb1f0",
-        "section": "travel",
-        "priority": 9,
+        "id": "05f104927828",
+        "section": "living",
+        "priority": 6,
         "sensitive": true,
-        "breaking": true,
-        "reason": "Road closures and metro changes in central Athens for the Grigoropoulos anniversary directly impact tourists and residents moving around the city.",
+        "breaking": false,
+        "reason": "Tax portal offline due to cyber-attack investigation; highly relevant to residents and investors with Greek tax obligations (AFM/taxisnet).",
         "item": {
-          "title": "Κλειστοί δρόμοι την Κυριακή στην Αθήνα για την επέτειο Γρηγορόπουλου – Πώς θα κινηθεί το Μετρό",
-          "url": "https://www.in.gr/2026/12/05/greece/kleistoi-dromoi-tin-kyriaki-stin-athina-gia-tin-epeteio-grigoropoulou-pos-tha-kinithei-to-metro/",
-          "summary": "Συγκεντρώσεις, κλειστοί δρόμοι και αλλαγές στις μετακινήσεις στο κέντρο της Αθήνας την Κυριακή 6 Δεκεμβρίου, που συμπληρώνονται 18 χρόνια από τη δολοφονία του Αλέξη Γρηγορόπουλου.\n The post Κλειστοί δρόμοι την Κυριακή στην Αθήνα για την επέτειο Γρηγορόπουλου – Πώς θα κινηθεί το Μετρό appeared first on in.gr .",
-          "published": "Sat, 05 Dec 2026 23:50:49 +0200",
-          "id": "28d9c86eb1f0",
-          "sourceId": "ingr",
-          "sourceName": "in.gr",
+          "title": "Greece Takes Tax Portal Offline as Cyber-Attack Inquiry Widens",
+          "url": "https://greekcitytimes.com/2026/12/06/greece-takes-tax-portal-offline-as-cyber-attack-inquiry-widens/",
+          "summary": "Greece pulled its tax portal offline for nearly three hours on Saturday as the investigation into the cyber-attack on the state's core digital systems widened, with officials playing down a reported North Korean link.\n The post Greece Takes Tax Portal Offline as Cyber-Attack Inquiry Widens appeared first on Greek City Times .",
+          "published": "Sun, 06 Dec 2026 01:01:45 +0000",
+          "id": "05f104927828",
+          "sourceId": "gct",
+          "sourceName": "Greek City Times",
           "official": false,
           "emergency": false,
           "sectionHint": "politics",
@@ -1524,71 +1512,71 @@
         }
       },
       "draft": {
-        "slug": "athens-protests-metro-closures-december-2026",
-        "section": "travel",
+        "slug": "greece-tax-portal-offline-cyber-attack",
+        "section": "living",
         "sensitive": true,
-        "breaking": true,
+        "breaking": false,
         "geo": {
           "lat": 37.9838,
           "lng": 23.7275
         },
         "strike": null,
         "alert": {
-          "he": "אזהרת מסע",
-          "en": "Travel Warning"
+          "he": "עדכון ביוון",
+          "en": "Greece Update"
         },
-        "imageKey": "strike",
-        "imageQuery": "Athens protest street empty",
+        "imageKey": "key",
+        "imageQuery": "servers data center cyber security",
         "he": {
-          "title": "סגירת רחובות ותחנת מטרו באתונה לרגל ציון יום השנה",
-          "seoTitle": "אתונה ביום ראשון: חסימות רחובות ושינויים במטרו היום",
-          "seoDesc": "עדכון לתיירים באתונה: ביום ראשון צפויות הפגיעות והפגנות במרכז העיר, תחנת פאניפיסטימיו תיסגר והתנועה תושפע.",
+          "title": "מתקפת סייבר ביוון: פורטל המס הוצא משירות לצורך בדיקות ושדרוג",
+          "seoTitle": "פורטל המס ביוון הושבת: מתקפת סייבר ועדכונים חשובים",
+          "seoDesc": "פורטל המס ביוון הושבת לשעות ספורות בעקבות מתקפת סייבר על מערכות המדינה. כל הפרטים החשובים לתושבים ולבעלי עסקים המנהלים את ענייניהם מול הרשויות.",
           "keywords": [
-            "אתונה",
-            "מטרו באתונה",
-            "חסימות כבישים באתונה",
-            "טיסות לאתונה",
-            "תחבורה באתונה"
+            "מיסים ביוון",
+            "בירוקרטיה ביוון",
+            "חדשות יוון",
+            "פורטל המס יוון",
+            "סייבר ביוון"
           ],
-          "dek": "רשויות האכיפה באתונה נערכות לציון יום השנה ה-18 לאירועי העבר עם הפגנות המוניות, שינויים בהסעה הציבורית וחסימות צירים מרכזיים במרכז הבירה.",
+          "dek": "רשויות המס ביוון השביתו את פורטל הדיגיטל למשך שעות ספורות בעקבות מתקפת סייבר. הממשלה מבהירה כי בשלב זה אין אינדיקציה לדליפת מידע אישי רגיש.",
           "tldr": [
-            "תחנת המטרו פאניפיסטימיו תיסגר ביום ראשון בשעה 9:00 בבוקר.",
-            "צפויות הפגנות רחבות בהיקפן באזור פרופילියා וקסרכיה.",
-            "המשטרה ממליצה להימנע מנסיעה וחנייה באזורי ההתכנסויות."
+            "פורטל המס הממשלתי ביוון הושבת לשעות ספורות לצורך בדיקות ושדרוג.",
+            "הרשויות מאשרות כי עד כה אין ממצאים על פגיעה במידע אישי רגיש.",
+            "מתקפה זו מצטרפת לאירועים נוספים שפקדו משרדי ממשלה בשבוע שעבר."
           ],
-          "means": "אם אתם מתכננים ביקור באתונה בסוף השבוע, הימנעו מהגעה לאזור מרכז העיר ברכב פרטי ופקחו עין על עדכונים לגבי התחבורה הציבורית. מומלץ לוודא את מסלולי ההליכה שלכם מראש ולהשתמש בדרכים חלופיות עקב סגירת התחנה המרכזית.",
-          "body": "## מה צפוי במרכז אתונה\n\nלקראת ציון יום השנה ה-18 לאירועי העבר שפקדו את שכונת קסרכיה, נערכו בשבת רשויות הביטחון באתונה לקראת סדרת התכנסויות מחאה מתוכננות שיתקיימו ביום ראשון הקרוב. האירועים צפויים למשוך קהל רב ולהשפיע ישירות על שגרת התנועה במרכז הבירה היוונית.\n\nמוקדי המרכזיים של ההפגנות צפויים להיות באזור פרופילියා ובשכונת קסרכיה, שם יתקיימו עצרות של תלמידים, סטודנטים וארגונים שונים בשעות הבוקר ואחר הצהריים.\n\n## שינויים בפעילות המטרו ובדרכים\n\nחברת ההפעלה של המטרו באתונה הודיעה כי תחנת פאניפיסטימיו בקו 2 תיסגר למבקרים החל מהשעה 9:00 בבוקר ביום ראשון. הרכבות ימשיכו לעבור בתחנה אך לא יעצרו בה. נכון לעכשיו, לא נמסר מידע רשמי על סגירת תחנות נוספות או על מועד פתיחת התחנה מחדש.\n\nהמשטרה המקומית תיישם הסדרי תנועה הדרגתיים בהתאם להתפתחות האירועים בשטח. עד כה לא פורסם לוח זמנים מדויק או רשימה מלאה של הרחובות ייסגרו לתנועה, ולכן הנהגים מתבקשים שלא להיכנס או לחנות במרחב ההתכנסויות כדי למנוע עומסים נוספים.\n\n## הנחיות למטיילים ולשוהים בעיר\n\nהמשטרה קוראת לציבור המקומי והתיירים להתרחק מהאזורים המרכזיים שבהם יתקיימו הצעדות והעצרות. מבקרים הנמצאים באתונה מתבקשים לתכנן מראש את המסלולים שלהם, לקחת בחשבון עיכובים בתנועת הרחובות ולהסתמך על מידע רשמי בלבד המעודכן על ידי הרשויות.\n\n## שאלות נפוצות\n\n**האם כל תחנות המטרו באתונה פתוחות ביום ראשון?**\nלא, תחנת פאניפיסטימיו בקו 2 תהיה סגורה לעצירת רכבות החל מהשעה 9:00 בבוקר, כאשר שאר התחנות פתוחות כרגיל נכון לעכשיו.\n\n**האילו רחובות צפויים להיחסם במרכז העיר?**\nהרשויות לא פרסמו רשימה סופית של רחובות חסומים, אך התנועה תוגבל באופן הדרגתי סביב אזור פרופילියා וקסרכיה לפי התפתחות ההפגנות.\n\n**כיצד כדאי להתנייד בעיר במהלך ההפגנות?**\nמומלץ להימנע מהגעה למרכז העיר ברכב פרטי, להתרחק מאזור ההתכנסויות ולהתעדכן בהודעות חברת התחבורה הציבורית.\n"
+          "means": "עבור ישראלים החיים ביוון או מחזיקים בנכסים וניהול חשבונות מול הרשויות המקומיות, מומלץ לעקוב אחר הודעות מזכירות המדינה לעניינים דיגיטליים. אם אתם נדרשים להגיש מסמכים או לבצע פעולות מול רשות המס, כדאי להמתין לעדכונים רשמיים ולוודא שהמערכות פועלות כרגיל לפני ביצוע פעולות רגישות.",
+          "body": "## השבתת פורטל המס ביוון\n\nרשויות המס ביוון הפסיקו את פעילותו של פורטל הדיגיטל המרכזי למשך קרוב לשלוש שעות. ההשבתה בוצעה יום לאחר שמזכירות המדינה לעניינים דיגיטליים אישרה כי מערכות ממשלתיות נפגעו במסגרת מתקפת סייבר. הפורטל משמש תושבים ועסקים לניהול תשלומי חובה ודיווחים שוטפים.\n\nלפי גורמי מקצוע, המערכת הממשלתית מקושרת לשירותים ציבוריים נוספים, דבר המעלה את רגישות האירוע. חוקרי סייבר מציינים כי התוקפים שהו בתוך מערכות המדינה במשך מספר ימים טרם גילוי הפריצה, מה שמחייב בדיקה מעמיקה של היקף החשיפה האפשרי.\n\n## חקירת האירוע וההשלכות\n\nגורמים רשמיים הבהירו כי אין עדיין ראיות לכך שמידע אישי רגיש נחשף או הועתק. במקביל, נבדקות טענות שונות לגבי מקור הפריצה, לאחר שדיווחים ראשוניים בחנו קשר אפשרי לגורמים זרים, אך השערות אלו נדחו בשלב זה מחוסר ראיות מוצקות.\n\nאירוע זה אינו מבודד, שכן בימים שקדמו לו נפגעו גם משרדי החוץ והמשפטים במדינה. מומחים לאבטחת מידע מציינים כי מתקפות מסוג זה מהוות חלק ממהלכים רחבים המכונים לוחמה היברידית, המשמשים גורמים מדיניים להפעלת לחץ ויצירת חוסר יציבות.\n\n## צעדי ההגנה והמשך הטיפול\n\nסוכנויות אבטחת הסייבר הממשלתיות ממשיכות לפעול במרץ כדי למנוע גישה נוספת של גורמים עוינים למערכות. ממשלות נוספות בעולם חוו לאחרונה אירועים דומים, המיוחסים בין היתר לשימוש בכלים טכנולוגיים מתקדמים המבוססים על בינה מלאכותית לאיתור פרצות אבטחת מידע.\n\nהציבור ביוון מוזמן להתעדכן בהודעות הרשמיות של משרד הממשל הדיגיטלי לגבי חזרה מלאה לשגרה של כלל השירותים המקוונים.\n\n## שאלות נפוצות\n\n**האם פורטל המס ביוון פועל כרגיל כעת?**\nהפורטל חזר לפעילות לאחר השבתה קצרה לצורך בדיקות ושדרוג בעקבות מתקפת הסייבר.\n\n**האם נחשף מידע אישי של אזרחים ועסקים?**\nהרשויות המוסמכות מדווח כי נכון לעכשיו אין כל אינדיקציה לכך שמידע אישי רגיש דלף.\n\n**למי יש לפנות במקרה של בעיות בגישה למערכות הממשלתיות?**\nיש לעקוב אחר ההודעות הרשמיות של משרד הממשל הדיגיטלי ביוון ולפנות לתמיכה הטכנית הממשלתית."
         },
         "en": {
-          "title": "Athens Streets and Metro Station Closures for Anniversary",
-          "seoTitle": "Athens Sunday Protests: Metro Station Closure and Traffic",
-          "seoDesc": "Athens travel update: Protests on Sunday will close central streets and Panepistimio metro station. Check traffic and transport changes.",
+          "title": "Greece Takes Tax Portal Offline Following Cyber Attack Inquiry",
+          "seoTitle": "Greece Tax Portal Offline: Cyber Attack and Updates",
+          "seoDesc": "Greece temporarily took its tax portal offline following a cyber attack on government systems. Read the latest updates and what it means for residents.",
           "keywords": [
-            "Athens",
-            "Athens metro",
-            "Athens traffic",
-            "Greece travel",
-            "Athens protests"
+            "greece tax portal",
+            "greece cyber attack",
+            "greek digital governance",
+            "greece news",
+            "greek tax office"
           ],
-          "dek": "Authorities in Athens are preparing for major demonstrations marking the anniversary, bringing central street closures and modifications to metro services.",
+          "dek": "Greek authorities took the digital tax portal offline for several hours following a cyber-attack. Officials state there is no current evidence of exposed personal data.",
           "tldr": [
-            "The Panepistimio metro station will close on Sunday at 9:00 AM.",
-            "Protests and student gatherings are scheduled near Propylaea and Exarchia.",
-            "Police advise drivers to avoid driving and parking in the wider demonstration areas."
+            "The Greek state tax portal was temporarily taken offline for upgrades following a cyber-attack.",
+            "Authorities report no indication that sensitive personal information was exposed during the incident.",
+            "Cyber-security agencies continue investigating system vulnerabilities following a series of government breaches."
           ],
-          "means": "If you are visiting Athens this weekend, avoid driving into the city center and monitor local public transport updates. Plan alternative walking routes and allow extra time for travel due to the closure of the central metro station.",
-          "body": "## What to Expect in Central Athens\n\nAhead of the 18th anniversary of past events in Exarchia, security authorities in Athens are preparing for a series of planned protest gatherings scheduled for Sunday. These events are expected to draw crowds and directly impact regular traffic flow in the Greek capital.\n\nThe main focal points for the mobilizations are expected to be around Propylaea and the Exarchia neighborhood, where student groups and organizations will hold rallies during the morning and evening hours.\n\n## Metro and Traffic Changes\n\n Athens metro operators announced that the Panepistimio station on Line 2 will close to the public starting at 9:00 AM on Sunday. Trains will pass through the station without stopping. At this time, no official information has been released regarding the closure of other stations or the exact reopening time.\n\nLocal police will implement gradual traffic arrangements based on developments in the field. Since a detailed schedule or complete list of closed roads has not been published, drivers are urged not to enter or park in the wider gathering zones to prevent additional congestion.\n\n## Guidelines for Travelers and Residents\n\nPolice are advising locals and tourists to stay away from the central areas where marches and rallies will take place. Visitors in Athens should plan their routes in advance, expect delays on surrounding streets, and rely only on official updates provided by authorities.\n\n## FAQ\n\n**Are all Athens metro stations open on Sunday?**\nNo, the Panepistimio station on Line 2 will be closed for train stops starting at 9:00 AM, while other stations remain operational for now.\n\n**Which streets are expected to close in the city center?**\nAuthorities have not published a final list of closed roads, but traffic will be restricted gradually around Propylaea and Exarchia according to the protests' progression.\n\n**How should travelers get around during the demonstrations?**\nIt is recommended to avoid driving private vehicles into the city center, stay away from gathering areas, and check updates from public transport authorities.\n"
+          "means": "For Israelis living in Greece or managing property and business affairs with local authorities, it is advised to monitor official announcements from the Ministry of Digital Governance. If you need to submit tax reports or use state digital services, check platform status updates before proceeding.",
+          "body": "## Greece Tax Portal Taken Offline\n\nGreece temporarily suspended its main tax portal for nearly three hours. The shutdown occurred a day after the state's digital secretariat confirmed that government systems had been targeted in a cyber-attack. The portal is utilized by residents and business owners to manage tax payments and official filings.\n\nSecurity experts note that the portal handles sensitive data and connects to various state services, making system security a high priority. Investigators found that unauthorized actors had access to government networks for several days prior to detection, prompting detailed reviews of data access logs.\n\n## Investigation and Security Context\n\nOfficial sources have stated that there is currently no indication that sensitive personal data has been exposed. Initial inquiries examining potential links to foreign hacking groups were downplayed due to a lack of concrete evidence.\n\nThis incident follows prior attacks affecting the foreign and justice ministries. Cybersecurity researchers frame these events within the broader context of hybrid warfare, as state-backed actors increasingly target critical digital infrastructure across Europe.\n\n## Defense and Government Response\n\nDigital governance agencies are working to secure networks against further unauthorized access. Similar government systems in other countries have experienced recent disruptions, highlighting widespread vulnerabilities in public sector IT infrastructure.\n\nThe Ministry of Digital Governance continues to investigate the full extent of the incident while reinforcing national cyber defenses.\n\n## FAQ\n\n**Is the Greek tax portal working normally now?**\nThe portal was restored following a brief offline maintenance window conducted after the cyber-attack.\n\n**Has personal data been exposed in the attack?**\nAuthorities have confirmed that there is still no indication of any sensitive personal information being exposed.\n\n**Where can I check for official updates regarding government portals?**\nUpdates are provided directly through the official channels of the Ministry of Digital Governance in Greece."
         }
       },
-      "text": "Vita.gr \n «Και αν με ψάχνει κάποιος;» – Πώς να σταματήσουμε να κοιμόμαστε δίπλα στο κινητό\n Spotlight Τροχαίο με παράσυρση πεζής από μοτοσυκλέτα στο Μοσχάτο \n «Η Ευρώπη μιλά τη γλώσσα μας στο μεταναστευτικό, διότι είχαμε δίκιο», λέει η Μελόνι \n Οι οικονομολόγοι μελετούν τις επιπτώσεις της AI στην αγορά εργασίας. Τώρα, όμως, απειλεί τη δική τους δουλειά \n Γιορτή σήμερα 6 Δεκεμβρίου - Ποιοι γιορτάζουν | Εορτολόγιο \n Ανακαλύψτε περισσότερα άρθρα στα αποτελέσματα αναζήτησης\n Προσθήκη του in.gr στην Google \n Δεκαοκτώ χρόνια έχουν περάσει από τη δολοφονία του Αλέξανδρου Γρηγορόπουλου, ο οποίος έπεσε νεκρός από τις σφαίρες του ειδικού φρουρού της Ελληνικής Αστυνομίας, Επαμεινώνδα Κορκονέα, στα Εξάρχεια, στα 15 του χρόνια. Συγκεντρώσεις διαμαρτυρίας ενάντια στην αστυνομική βία και πορείες έχουν προγραμματιστεί για αύριο, Κυριακή, στην Αθήνα, ενώ θα κλείσουν δρόμοι στο κέντρο και θα υπάρξουν αλλαγές στη λειτουργία του Μετρό.\n Οι κυκλοφοριακές ρυθμίσεις θα εφαρμόζονται σταδιακά στους κεντρικούς οδικούς άξονες της πρωτεύουσας, ανάλογα με την εξέλιξη των συγκεντρώσεων και τις συνθήκες που θα επικρατούν στο οδικό δίκτυο.\n Στο επίκεντρο των κινητοποιήσεων θα βρεθούν τα Προπύλαια και τα Εξάρχεια, ενώ προβλήματα στην κυκλοφορία αναμένονται και στους γύρω δρόμους.\n Η Αστυνομία δεν έχει δημοσιοποιήσει αναλυτικό κατάλογο των δρόμων που θα κλείσουν ούτε συγκεκριμένο χρονοδιάγραμμα για την αποκατάσταση της κυκλοφορίας.\n Η Τροχαία, πάντως, καλεί τους οδηγούς να αποφύγουν τόσο τη διέλευση όσο και τη στάθμευση των οχημάτων τους στην ευρύτερη περιοχή των συγκεντρώσεων, προκειμένου να μην προκληθούν πρόσθετα κυκλοφοριακά προβλήματα.\n Ποιος σταθμός του Μετρό κλείνει\n Σύμφωνα με ενημέρωση της ΣΤΑΣΥ, ο σταθμός του Μετρό «Πανεπιστήμιο» θα κλείσει στις 9:00 το πρωί της Κυριακής.\n Οι συρμοί της Γραμμής 2 θα διέρχονται από τον συγκεκριμένο σταθμό χωρίς να πραγματοποιούν στάση.\n Μέχρι στιγμής, δεν έχει γίνει γνωστή η ώρα επαναλειτουργίας του σταθμού ούτε έχει επιβεβαιωθεί το κλείσιμο άλλων σταθμών του Μετρό της Αθήνας.\n Τι ώρα είναι η πορεία στη μνήμη του Γρηγορόπουλου\n Για την Κυριακή 6 Δεκεμβρίου έχουν προγραμματιστεί δύο συγκεντρώσεις στα Προπύλαια:\n Στις 12:00 μαθητική συγκέντρωση.\n Στις 18:00, συγκέντρωση και πορεία με τη συμμετοχή φοιτητών, οργανώσεων και συλλογικοτήτων.\n Κατά τη διάρκεια της ημέρας αναμένονται, επίσης, εκδηλώσεις μνήμης στο σημείο όπου δολοφονήθηκε ο Αλέξανδρος Γρηγορόπουλος, στη συμβολή των οδών Τζαβέλλα και Μεσολογγίου, στα Εξάρχεια.\n Σχόλια\n Περισσότερα σχόλια ( ) \n Headlines: Ο Αλ Κελαϊφί έβαλε πλώρη για παγκόσμια ένωση ποδοσφαιρικών συλλόγων με φόντο τη FIFA (pic) \n Ολοκληρώθηκαν οι επισκευές στον πυρηνικό σταθμό της Ζαπορίζια – Συνδέθηκε στο ηλεκτρικό δίκτυο \n «Πράξη δικαιοσύνης» για τον Τραμπ η εκτέλεση του δράστη επίθεσης εναντίον Αμερικανών στρατιωτών \n Μπαρτσελόνα – Θέλτα 4-1: «Τεσσάρα» παρά την απουσία του Γιαμάλ \n Μπρέντφορντ-Μάντσεστερ Σίτι 1-1: Οι «Μέλισσες» τσίμπησαν βαθμό με γκολ-δώρο στο 88’ \n Άκρως Ζωδιακό: Τα Do’s και Don’ts στα ζώδια σήμερα [Κυριακή 06.12.2026] \n Γιορτή σήμερα 6 Δεκεμβρίου – Ποιοι γιορτάζουν | Εορτολόγιο \n Κλειστοί δρόμοι την Κυριακή στην Αθήνα για την επέτειο Γρηγορόπουλου – Πώς θα κινηθεί το Μετρό \n Δείτε όλες τις Τελευταίες Ειδήσεις από την Ελλάδα και τον Κόσμο, στο in.gr \n Ακολουθήστε το in.gr στο Google News και μάθετε πρώτοι όλες τις ειδήσεις\n Προσθήκη του in.gr στην Google",
+      "text": "File photo: Servers in a data centre in 2013. Photo: BalticServers.com via Wikimedia Commons (CC BY-SA 3.0) \n 0 \n 0 \n 0 \n Greece took its tax portal offline for nearly three hours on Saturday afternoon, a day after the state’s digital secretariat confirmed its systems had been targeted by a cyber-attack. \n The portal, used by Greek residents and businesses to manage tax payments, was taken down officially to allow for an upgrade. The timing, the day after the attack was made public, has done little to quiet questions about what the hackers reached.\n Why the tax portal matters\n Christos Xenakis, a cyber-security professor at the University of Piraeus, told state broadcaster ERT that the portal handles a large volume of sensitive data and is connected to a number of other state services. That connectivity is the concern: a system that touches many others is a useful door.\n Authorities say there is still no indication that sensitive personal information has been exposed.\n Read more: Chinese Hacking Group VAPOR PANDA Linked to Cyberattacks on Greek Government Systems \n One detail sharpens the question. While the breach was detected on Thursday or Friday, the attackers are reported to have been inside government systems for several days beforehand — a window in which what they saw, and what they took, remains unestablished.\n The North Korea claim has been played down\n Greek media reported that investigators were examining whether the attack was linked to North Korea. Several outlets now report that officials have dismissed that line for the moment, citing a lack of evidence.\n Greek City Times reported on Friday that investigators were examining signs pointing to North Korean hackers , including traces of tools used to copy data. No official has publicly confirmed that attribution, and readers should treat the question as open.\n It is a separate question from the earlier incident. Days before this attack, the foreign and justice ministries were also hit , and a source told Reuters that Chinese hackers were suspected in that case.\n Hybrid warfare, not just crime\n Sofia Clement Mavroudi, a security researcher at the Hellenic Foundation for European and Foreign Policy, told ERT that cyber-attacks are increasingly becoming part of hybrid warfare — the use of non-military methods by state actors to pressure and destabilise an adversary.\n That framing matters for Greece, which sits on a sensitive edge of Europe and has spent the past year strengthening its cyber defences.\n Greece is not alone\n Governments elsewhere have been hit in quick succession. Canada warned this week that some public-facing pages might be taken offline after hackers accessed hundreds of thousands of documents on an export control system. In Britain, the Department for Work and Pensions took several sites down after an attack of its own. Ukraine’s air raid alert app and FBI databases in the United States have also been breached recently.\n The pattern is widely linked to the spread of artificial intelligence tools capable of finding and exploiting weaknesses in IT systems at speed, though officials have not said whether AI played any part in the Greek attack.\n The Ministry of Digital Governance said on Friday that the extent of the incident was still being investigated, with cyber-security agencies working to stop the hackers gaining further access.\n Sources: ERT \n Stay updated with the latest news from Greece and around the world on greekcitytimes.com .\nContact our newsroom to share your updates, stories, photos, or videos. Follow GCT on WhatsApp , Google News and Apple News .\n Related coverage\n Chinese Hacking Group Suspected Behind Cyberattacks Targeting Greece as Incidents Surge 85% \n Cyberattack Hits European Commission, Potentially Exposing Staff Data \n Greece Reports Supermarket Refrigeration Hack as 300 Systems Face Cybersecurity Risk \n Hackers Hit Supermarket Freezers Across Europe as Greece Warns of Exposed Systems \n Advertising\n Bill Giannopoulos \n Junior Editor\n Bill Giannopoulos is a Junior Editor at Greek City Times, covering Greek and international news, sport, and history.\n Previous Article \n Greece to Restore One of Its Most Important Archaeological Sites\n Next Article \n The Battle of Makrygiannis: 82 Years Since the Siege Beneath the Acropolis\n 0 \n 0 \n 0",
       "issues": [],
       "el": {
-        "title": "Κλείνουν δρόμοι και σταθμός του Μετρό στην Αθήνα για την επέτειο",
-        "dek": "Οι αρχές στην Αθήνα προετοιμάζονται για μεγάλες διαδηλώσεις με αφορμή την επέτειο, οι οποίες θα φέρουν κλειστούς κεντρικούς δρόμους και τροποποιήσεις στα δρομολόγια του μετρό.",
+        "title": "Η Ελλάδα κατεβάζει την πύλη φορολογίας μετά από έρευνα για κυβερνοεπίθεση",
+        "dek": "Οι ελληνικές αρχές έθεσαν εκτός λειτουργίας την ψηφιακή φορολογική πύλη για αρκετές ώρες μετά από κυβερνοεπίθεση. Αξιωματούχοι δηλώνουν ότι προς το παρόν δεν υπάρχουν στοιχεία για διαρροή προσωπικών δεδομένων.",
         "tldr": [
-          "Ο σταθμός του μετρό Πανεπιστήμιο θα κλείσει την Κυριακή στις 9:00 π.μ.",
-          "Διαδηλώσεις και φοιτητικές συγκεντρώσεις είναι προγραμματισμένες κοντά στα Προπύλαια και τα Εξάρχεια.",
-          "Η αστυνομία συνιστά στους οδηγούς να αποφεύγουν την οδήγηση και τη στάθμευση στις ευρύτερες περιοχές των διαδηλώσεων."
+          "Η κρατική φορολογική πύλη της Ελλάδας τέθηκε προσωρινά εκτός λειτουργίας για αναβαθμίσεις μετά από κυβερνοεπίθεση.",
+          "Οι αρχές αναφέρουν ότι δεν υπάρχει καμία ένδειξη πως ευαίσθητες προσωπικές πληροφορίες διέρρευσαν κατά τη διάρκεια του συμβάντος.",
+          "Οι υπηρεσίες κυβερνοασφάλειας συνεχίζουν να ερευνούν τις ευπάθειες του συστήματος μετά από μια σειρά κυβερνητικών παραβιάσεων."
         ]
       },
       "notified": true
@@ -1603,12 +1591,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-05T23:27:31.766Z",
+      "at": "2026-12-06T04:07:48.603Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-05T23:27:32.282Z",
+      "at": "2026-12-06T04:07:49.223Z",
       "items": 5
     },
     "civilprotection": {
@@ -1619,27 +1607,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-05T23:27:33.563Z",
+      "at": "2026-12-06T04:07:51.008Z",
       "items": 1
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-05T23:27:33.756Z",
+      "at": "2026-12-06T04:07:51.455Z",
       "items": 4
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-05T23:27:34.364Z",
+      "at": "2026-12-06T04:07:52.412Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-05T23:27:35.000Z",
+      "at": "2026-12-06T04:07:53.886Z",
       "items": 4
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-05T23:27:35.345Z",
+      "at": "2026-12-06T04:07:54.444Z",
       "items": 10
     },
     "toi-greece": {
@@ -1650,22 +1638,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-05T23:27:35.749Z",
+      "at": "2026-12-06T04:07:54.985Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-05T23:27:35.829Z",
+      "at": "2026-12-06T04:07:55.317Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-05T23:27:36.197Z",
+      "at": "2026-12-06T04:07:55.391Z",
       "items": 7
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-05T23:27:36.310Z",
+      "at": "2026-12-06T04:07:55.850Z",
       "items": 4
     },
     "ynet-greece": {
@@ -1675,12 +1663,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-05T23:27:32.779Z",
+      "at": "2026-12-06T04:07:50.125Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-05T23:27:37.125Z",
+      "at": "2026-12-06T04:07:56.545Z",
       "items": 0
     },
     "hcg": {
@@ -1691,39 +1679,39 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-05T23:27:38.515Z",
+      "at": "2026-12-06T04:07:58.083Z",
       "items": 2
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-05T23:27:38.697Z",
+      "at": "2026-12-06T04:07:58.315Z",
       "items": 8
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-05T23:27:38.887Z",
+      "at": "2026-12-06T04:07:58.453Z",
       "items": 6
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-05T23:27:39.153Z",
+      "at": "2026-12-06T04:07:58.695Z",
       "items": 3
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-05T23:27:39.476Z",
-      "items": 5
+      "at": "2026-12-06T04:07:58.955Z",
+      "items": 4
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-05T23:27:39.850Z",
-      "items": 9
+      "at": "2026-12-06T04:07:59.339Z",
+      "items": 11
     }
   },
   "tgOffset": 829774786,
   "today": {
     "date": "2026-12-06",
-    "count": 2,
+    "count": 3,
     "published": [
       {
         "slug": "greece-gulf-diplomacy-israel",
@@ -1736,6 +1724,12 @@
         "title": "Ferry Collision in Greece Damages Vessels on Paloukia-Perama Route",
         "at": "2026-12-06T01:12:01+02:00",
         "section": "travel"
+      },
+      {
+        "slug": "athens-protests-december-2026",
+        "title": "Athens: Road closures and metro changes for Sunday",
+        "at": "2026-12-06T06:07:45+02:00",
+        "section": "israelis"
       }
     ],
     "rejected": [
@@ -2057,12 +2051,17 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-05T23:27:40.668Z",
-    "considered": 2,
+    "at": "2026-12-06T04:08:00.372Z",
+    "considered": 7,
     "picked": 1,
     "items": [
-      "· ingr | Με το σταγονόμετρο η θέρμανση στα σπίτια – Στα καυσόξυλα στρέφονται οι καταναλωτές",
-      "✓ gn-kathimerini | Κακοκαιρία: Χιόνια και στα ημιορεινά της Αττικής – Ποιες περιοχές θα επηρεαστούν - Kathime"
+      "· gct | €50 Million Donation Begins Rebuilding KAT, the Balkans’ Busiest Trauma Hospital",
+      "· gct | The Battle of Makrygiannis: 82 Years Since the Siege Beneath the Acropolis",
+      "✓ gct | Greece Takes Tax Portal Offline as Cyber-Attack Inquiry Widens",
+      "· gct | Greece to Restore One of Its Most Important Archaeological Sites",
+      "· ingr | Παλαιστίνιος κρατούμενος πέθανε λίγες μέρες πριν από την αποφυλάκισή του από τις ισραηλινέ",
+      "· gn-iefimerida | Απίστευτο βίντεο από το Καζακστάν: 28χρονος πυροσβέστης επιχειρεί σε φλεγόμενο κτίριο ενώ ",
+      "· gn-iefimerida | Akylas: «Ήμουν σε φάση να φύγω στην Ισλανδία για να γίνω σεφ -Πλέον δεν έχω τον φόβο πώς θ"
     ]
   },
   "evergreenDone": [

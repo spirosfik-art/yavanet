@@ -1,0 +1,56 @@
+{
+  "slug": "athens-protests-december-2026",
+  "section": "israelis",
+  "publishedAt": "2026-12-06T06:07:45+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": "אתונה",
+  "sources": [
+    {
+      "name": "in.gr",
+      "url": "https://www.in.gr/2026/12/05/greece/kleistoi-dromoi-tin-kyriaki-stin-athina-gia-tin-epeteio-grigoropoulou-pos-tha-kinithei-to-metro/"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/14754005/pexels-photo-14754005.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "A serene street in Athens featuring lush greenery and a distant mountain range.",
+    "credit": "Photo: Alex Does Pictures / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/pedestrian-walkway-and-railway-tracks-in-an-urban-area-14754005/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "אתונה: שינויים בתחבורה הציבורית וחסימות רחובות",
+    "dek": "לקראת צעדות המחאה המתוכננות ליום ראשון במרכז העיר, הרשויות מדווחות על סגירת תחנת מטרו והגבלות תנועה.",
+    "tldr": [
+      "תחנת המטרו 'פאניפיסטימיו' תיסגר החל מהשעה 09:00 ביום ראשון.",
+      "הפגנות וצעדות צפויות באזור פרופילאיה ורובע אקסארחיה.",
+      "המשטרה ממליצה לנהגים להימנע מכניסה למרכז העיר ומחנייה באזורי ההתכנסות."
+    ],
+    "means": "אם אתם נמצאים באתונה או מתכננים הגעה למרכז העיר ביום ראשון, קחו בחשבון שיבושים בתחבורה הציבורית, חסימות צירים והגבלות חנייה בהתאם להנחיות המשטרה.",
+    "body": "לקראת ציון יום השנה לאירועים במרכז אתונה, המשטרה המקומית וחברת ההפעלה של התחבורה הציבורית נערכות עם שינויים בהסדרי התנועה. ביום ראשון, 6 בדצמבר, צפויות התכנסויות וצעדות מחאה באזור פרופילאיה החל מהשעה 12:00 ומהשעה 18:00, לצד אירועים נוספים ברובע אקסארחיה.\n\nמטעם חברת ההפעלה נמסר כי תחנת המטרו 'פאניפיסטימיו' (Panepistimio) בקו 2 תיסגר החל מהשעה 09:00 בבוקר, כאשר הרכבות יעברו בתחנה מבלי לעצור בה. עד כה לא פורסם מועד מדויק לפתיחת התחנה מחדש, ולא אושר סגירת תחנות נוספות.\n\nרשויות האכיפה לא פרסמו רשימה מלאה של הרחובות שייסגרו או לוח זמנים מדויק להחזרת הפעילות לסדרה, אך קוראות לציבור הנהגים להימנע ממעבר ומחנייה באזורי ההתכנסות כדי למנוע עומסים נוספים במערך התעבורה העירוני."
+  },
+  "en": {
+    "title": "Athens: Road closures and metro changes for Sunday",
+    "dek": "Authorities announce transport disruptions and street closures in central Athens ahead of planned Sunday demonstrations.",
+    "tldr": [
+      "Panepistimio metro station closes at 09:00 on Sunday.",
+      "Protests and marches are scheduled near Propylaea and Exarchia.",
+      "Police advise drivers to avoid the wider gathering areas."
+    ],
+    "means": "Visitors and residents in Athens on Sunday should expect traffic restrictions, street closures, and metro modifications in the city center.",
+    "body": "Ahead of memorial events and gatherings in central Athens on Sunday, December 6, local authorities and transit operators have announced operational adjustments.\n\nStudent and public gatherings are planned at Propylaea starting at 12:00 and 18:00, alongside events in the Exarchia neighborhood. Traffic regulations will be applied gradually by police based on conditions.\n\nThe public transport operator STASY announced that the Panepistimio metro station on Line 2 will close at 09:00 on Sunday, with trains passing through without stopping. Reopening times have not yet been specified, and no other station closures have been confirmed.\n\nTraffic police have urged drivers to avoid transit and parking in the designated gathering zones to prevent further congestion."
+  },
+  "meta": {
+    "itemId": "28d9c86eb1f0",
+    "imageQuery": "Athens streets metro",
+    "sourceHash": "84ebc6bb99bf",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-06T04:07:46.189Z",
+    "official": false
+  }
+}
