@@ -13,7 +13,7 @@ def bf_world(dark="#0A1A2C"):
     bg = nt.nodes.new("ShaderNodeBackground"); bg.inputs[0].default_value = hexc(dark); bg.inputs[1].default_value = .35
     nt.links.new(bg.outputs[0], nt.nodes["World Output"].inputs[0])
     bpy.ops.object.light_add(type="AREA", location=(-6, -10, 14), rotation=(math.radians(40), 0, math.radians(-30)))
-    L = bpy.context.active_object; L.data.energy = 900; L.data.size = 10; L.data.color = hexc("#8FB4FF")[:3]
+    L = bpy.context.active_object; L.data.energy = 420; L.data.size = 12; L.data.color = hexc("#B9CCFF")[:3]
     bpy.ops.mesh.primitive_plane_add(size=200, location=(0, 0, -.95)); f = bpy.context.active_object
     f.data.materials.append(mat("void", "#07121F", rough=.9))
 
@@ -147,7 +147,7 @@ def s_bf_aerial():
     rng = _rnd.Random(5)
     bf_street(rng, signs={(-1, 2): "sign_zara.png", (1, 3): "sign_pb.png"})
     bf_crowd(rng, 170, -13, 13)
-    camera((9, -22, 19), (5.5, -15, 9.5), (0, 0, 1.0), lens=45, fstop=1.6)
+    camera((.4, -19, 8.5), (.2, -13.5, 5.0), (0, 3, .9), lens=30, fstop=2.4)
 
 def s_bf_queue():
     bf_world()
@@ -161,7 +161,7 @@ def s_bf_queue():
         p = bf_person((-1.5 + (k % 2) * .25, 5.0 + k * .42, 0), rng, h=.5, bags=0, suitcase=rng.random() < .4, rot_z=math.pi + math.radians(rng.uniform(-20, 20)))
         bob(p, .01)
     bf_crowd(rng, 60, -10, 12, xs=(-.6, 1.9))
-    camera((4.2, -11.5, 2.6), (3.4, -6.5, 2.1), (-1.6, 0, 1.2), lens=30, fstop=2.2)
+    camera((1.5, -12, 1.8), (1.3, -8.0, 1.5), (-1.7, -2.5, .9), lens=28, fstop=2.4)
 
 def s_bf_israelis():
     bf_world()
@@ -173,7 +173,7 @@ def s_bf_israelis():
         p = bf_person((x, y, 0), rng, h=.5 if k % 4 else .36, bags=2 if k % 2 else 1, suitcase=k % 3 == 0, rot_z=math.radians(rng.uniform(-25, 25)))
         bob(p, .015); grp.append(p)
     for i, p in enumerate(grp[:6]):
-        bb = plane_img(T("bubble_il.png"), .55, .48, (p.location.x, p.location.y - .1, p.location.z + 1.25), emit=1.0)
+        bb = plane_img(T(["bubble_yalla.png", "bubble_bags.png", "bubble_sababa.png"][i % 3]), .55, .48, (p.location.x, p.location.y - .1, p.location.z + 1.25), emit=1.0)
         pop(bb, F(.35 + .18 * i), 10)
     bf_crowd(rng, 50, -8, 10)
     camera((2.6, -7.5, 2.4), (1.6, -6.0, 2.0), (-.3, -.4, .75), lens=38, fstop=2.0)
@@ -200,11 +200,6 @@ def s_bf_suitcase():
             c = box((1.0, 1.25, .14), (cx, 0, .65 + layer * .15), mat("cl" + col, col, rough=.85), bevel=.05)
             fall(c, F(.15 + .17 * k), 4.0 + layer, 12)
             k += 1
-    # άδεια κρεμάστρα πίσω
-    for x in (-2.0, 2.0): cyl(.04, 2.6, (x, 2.6, 1.3), mat("pole", "#C9CED6", rough=.25, metal=1))
-    cyl(.04, 4.0, (0, 2.6, 2.6), mat("pole", "#C9CED6", rough=.25, metal=1), rot=(0, math.radians(90), 0))
-    for i in range(7):
-        hg = cone(.25, .0, .2, (-1.5 + i * .5, 2.6, 2.35), mat("hang", "#C9CED6", rough=.3, metal=.8), verts=3)
     camera((3.2, -6.8, 4.6), (2.4, -5.8, 4.0), (0, .2, .9), lens=40, fstop=3.2)
 
 def s_bf_scale():
@@ -229,28 +224,28 @@ def s_bf_scale():
         key(pe, "rotation_euler", F(1.4), (0, math.radians(14), 0), "ELASTIC", "EASE_OUT")
     for i in range(6):
         c = coin((-2.2 + (i % 3 - 1) * .3, 0, 2.15 + (i // 3) * .09)); c.rotation_euler = (0, 0, 0); parent(c, pans[0]); pop(c, F(.2 + .08 * i), 8)
-    camera((0, -10.5, 3.2), (.6, -9.4, 3.0), (0, 0, 2.6), lens=50, fstop=2.8)
+    camera((0, -14.5, 3.0), (.4, -13.2, 2.9), (0, 0, 2.5), lens=42, fstop=4)
 
 def s_bf_taxfree():
     stage("#0D3350")
     box((5.0, 1.4, 1.2), (0, 0, .6), mat("desk", "#E8E1D3", rough=.6), bevel=.06)
     box((5.2, 1.6, .1), (0, 0, 1.25), mat("deskt", NAVY, rough=.3, coat=.6), bevel=.03)
-    plane_img(T("taxfree.png"), 3.2, .96, (0, 1.4, 3.1), emit=1.6)
-    for x in (-1.7, 1.7): cyl(.03, 1.6, (x, 1.42, 3.9), mat("pole", "#C9CED6", rough=.25, metal=1), verts=8)
+    plane_img(T("taxfree.png"), 3.2, .96, (0, 1.4, 3.6), emit=1.6)
+    for x in (-1.7, 1.7): cyl(.03, 1.6, (x, 1.42, 4.4), mat("pole", "#C9CED6", rough=.25, metal=1), verts=8)
     rc = plane_img(T("receipt.png"), .7, 1.17, (-.3, -.2, 1.32), rot=(0, 0, math.radians(8)), emit=.3)
     pop(rc, 2, 10)
     # σφραγίδα
-    st = empty((.9, -.1, 2.6))
-    parent(cyl(.28, .14, (.9, -.1, 2.6), mat("stamp", "#C0102A", rough=.5)), st)
-    parent(cyl(.08, .7, (.9, -.1, 3.0), mat("wood", "#8A5A34", rough=.6)), st)
-    parent(sphere(.18, (.9, -.1, 3.4), mat("wood", "#8A5A34", rough=.6)), st)
+    st = empty((0, 0, 0))
+    parent(cyl(.28, .14, (-.3, -.2, 1.42), mat("stamp", "#C0102A", rough=.5)), st)
+    parent(cyl(.08, .7, (-.3, -.2, 1.82), mat("wood", "#8A5A34", rough=.6)), st)
+    parent(sphere(.18, (-.3, -.2, 2.22), mat("wood", "#8A5A34", rough=.6)), st)
     hit = F(1.0)
-    key(st, "location", 1, (.9, -.1, 2.6), "SINE"); key(st, "location", hit - 6, (.9, -.1, 2.6), "SINE")
-    key(st, "location", hit, (-.25, -.15, 1.5), "SINE", "EASE_IN"); key(st, "location", hit + 8, (.9, -.1, 2.6), "BACK", "EASE_OUT")
+    key(st, "location", 1, (0, 0, 1.2), "SINE"); key(st, "location", hit - 6, (0, 0, 1.2), "SINE")
+    key(st, "location", hit, (0, 0, 0), "SINE", "EASE_IN"); key(st, "location", hit + 10, (0, 0, 1.2), "BACK", "EASE_OUT")
     for i in range(7):
-        c = coin((-.3 + (i - 3) * .35, -1.2, 1.8 + (i % 2) * .4)); c.rotation_euler = (math.radians(70), 0, math.radians(15 * i))
+        c = coin((1.0 + (i % 3) * .45, -.9 - (i // 3) * .3, 1.75 + (i % 2) * .35)); c.rotation_euler = (math.radians(70), 0, math.radians(15 * i))
         pop(c, hit + 4 + i * 2, 10); spin(c, 1, .6)
-    camera((2.4, -7.6, 3.6), (1.6, -6.6, 3.2), (0, 0, 1.6), lens=42, fstop=3.0)
+    camera((2.0, -8.6, 3.4), (1.3, -7.6, 3.1), (.2, 0, 2.0), lens=40, fstop=3.5)
 
 def s_bf_plane():
     bf_world("#10294A")
@@ -263,7 +258,9 @@ def s_bf_plane():
     box((3.0, 1.4, .16), (0, 3, 2.32), stn, bevel=.03)
     cone(1.65, .0, .38, (0, 3, 2.6), stn, verts=4).rotation_euler = (0, 0, math.radians(45))
     # αεροπλάνο που απογειώνεται
-    pl = empty((-9, -2, 1.5))
+    bpy.ops.object.light_add(type="AREA", location=(0, -6, 6), rotation=(math.radians(50), 0, 0))
+    La = bpy.context.active_object; La.data.energy = 1500; La.data.size = 6; La.data.color = hexc("#FFD9A8")[:3]
+    pl = empty((0, 0, 0))
     wm = mat("plane", "#F4F6F8", rough=.25, coat=.7)
     parent(cyl(.35, 4.2, (-9, -2, 1.5), wm, rot=(0, math.radians(90), 0)), pl)
     parent(sphere(.35, (-6.9, -2, 1.5), wm), pl)
@@ -272,8 +269,8 @@ def s_bf_plane():
     parent(box((.6, 1.6, .05), (-10.9, -2, 1.55), wm, bevel=.02), pl)
     for x in (-8.6, -9.4, -8.0, -7.4):
         parent(box((.22, .02, .14), (x, -2.36, 1.62), mat("win", "#1A2533", rough=.2), bevel=.01), pl)
-    key(pl, "location", 1, (0, 0, 0), "SINE")
-    key(pl, "location", N, (14, 0, 4.2), "SINE", "EASE_IN")
+    key(pl, "location", 1, (4.5, -2.5, 0), "SINE")
+    key(pl, "location", N, (16, -2.5, 3.6), "SINE", "EASE_IN")
     key(pl, "rotation_euler", 1, (0, 0, 0)); key(pl, "rotation_euler", N, (0, math.radians(-12), 0))
     mesh_obj("city", [("ico", (_rnd.uniform(-14, 14), _rnd.uniform(6, 14), _rnd.uniform(-.8, .2)), (.04, .04, .04), 0) for i in range(40)], [mat("cityl", "#FFE0A0", emit="#FFC77A", estr=10)])
     camera((2.5, -14, 3.0), (1.5, -12.5, 3.4), (0, 1.5, 2.0), lens=34, fstop=4.5)
