@@ -265,3 +265,4 @@ h1,h2,h3{font-family:var(--serif);font-weight:300;margin:0;text-wrap:balance;let
 .tst figure{display:flex;flex-direction:column}
 .tst blockquote{flex:1}
 .tst:not(:has(>:only-child)) blockquote{font-size:clamp(19px,1.65vw,23px)}
+.tst>figure:last-child:nth-child(odd):not(:only-child){grid-column:1/-1}
