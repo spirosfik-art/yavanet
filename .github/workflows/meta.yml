@@ -59,10 +59,15 @@ jobs:
         run: |
           node -e "let t={};try{t=JSON.parse(require('fs').readFileSync(process.env.REEL_MODE==='guide'?'content/ig/guide-reel-last.json':'content/ig/reel-last.json','utf8'))}catch{};const d=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Athens'});const g=process.env.REEL_MODE==='guide';if(g?(t.at&&Date.now()-Date.parse(t.at)<3*3600e3):t.date===d)console.log('SKIP=1')" >> $GITHUB_ENV
       - name: Publish last ready reel
-        if: env.TASK == 'publish-last' || env.TASK == 'publish-explainer' || env.TASK == 'publish-explainer3d'
+        if: env.TASK == 'publish-last' || env.TASK == 'publish-explainer' || env.TASK == 'publish-explainer3d' || env.TASK == 'publish-b3d'
         run: |
-          B=reels; [ "$TASK" = "publish-explainer" ] && B=explainer; [ "$TASK" = "publish-explainer3d" ] && B=explainer3d
-          mkdir -p out && for f in reel.mp4 caption.txt; do curl -sfL -o out/$f "https://raw.githubusercontent.com/${{ github.repository }}/$B/$f"; done
+          B=reels; [ "$TASK" = "publish-explainer" ] && B=explainer; [ "$TASK" = "publish-explainer3d" ] && B=explainer3d; [ "$TASK" = "publish-b3d" ] && B=b3d
+          mkdir -p out && for f in reel.mp4 caption.txt id.txt; do curl -sfL -o out/$f "https://raw.githubusercontent.com/${{ github.repository }}/$B/$f" || true; done
+          if [ "$TASK" = "publish-b3d" ]; then
+            ID=$(cat out/id.txt); touch content/ig/b3d-published.txt
+            if grep -qx "$ID" content/ig/b3d-published.txt; then echo "::notice::3D reel $ID έχει ήδη ανέβει"; exit 0; fi
+            echo "$ID" >> content/ig/b3d-published.txt
+          fi
           ls -la out && REEL_TRIAL="${{ github.event.inputs.mode == 'trial' && '1' || '' }}" REEL_URL="https://raw.githubusercontent.com/${{ github.repository }}/$B/reel.mp4" REEL_ONLY="${{ github.event.inputs.only }}" node automation/meta.mjs reel-publish out/reel.mp4 2>&1 | tee pub.log
           echo "::notice::$(tail -c 700 pub.log | tr '\n' ' ')"
       - name: Stock reel (πραγματικά πλάνα Pexels)
@@ -111,10 +116,10 @@ jobs:
         if: env.TASK == 'reel' && env.SKIP != '1' && (env.REEL_MODE != 'guide' || env.STOCK == '1')
         run: node automation/meta.mjs reel-publish out/reel.mp4
       - name: Save reel state
-        if: always() && (env.TASK == 'reel' || env.TASK == 'publish-last' || env.TASK == 'publish-explainer' || env.TASK == 'publish-explainer3d')
+        if: always() && (env.TASK == 'reel' || env.TASK == 'publish-last' || env.TASK == 'publish-explainer' || env.TASK == 'publish-explainer3d' || env.TASK == 'publish-b3d')
         run: |
           git config user.name yavanet-bot && git config user.email bot@yavanet.gr
-          for f in content/ig/reel-last.json content/ig/guide-reel-last.json content/ig/guide-reels.json; do [ -f $f ] && git add $f; done; true
+          for f in content/ig/reel-last.json content/ig/guide-reel-last.json content/ig/guide-reels.json content/ig/b3d-published.txt; do [ -f $f ] && git add $f; done; true
           git diff --cached --quiet || (git commit -qm "auto: reel state [skip ci]" && (git push || (git pull --rebase -X theirs && git push))) || true
       - name: Keep copy (branch reels)
         if: (env.TASK == 'reel' || env.TASK == 'scenes' || env.TASK == 'stock') && env.SKIP != '1' && (env.REEL_MODE != 'guide' || env.STOCK == '1')

@@ -1,20 +1,38 @@
-# «בונים את יוון ב-3D»: reel με σκηνή Blender σε 6 στάδια (δοκιμαστικό, χωρίς δημοσίευση). Αποτέλεσμα στο branch b3d.
+# «בונים את יוון ב-3D»: reel με σκηνή Blender σε 6 στάδια + μουσική. Δεν ανεβαίνει μόνο του:
+# στέλνεται στο Telegram με σύνδεσμο έγκρισης (yavanet-cron /ok) και ανεβαίνει μόνο αν πατηθεί.
 name: Build 3D reel
 on:
   workflow_dispatch:
     inputs:
+      variant:
+        description: "santorini | mykonos | paros | cyclades — κενό = η επόμενη στη σειρά"
+        default: ""
       samples:
         default: "0"
-      stages:
-        description: "κενό = όλα"
-        default: ""
+      notify:
+        description: "yes = στείλε στο Telegram για έγκριση"
+        default: "yes"
 permissions:
   contents: write
 concurrency:
   group: yavanet-b3d
   cancel-in-progress: false
 jobs:
+  pick:
+    runs-on: ubuntu-latest
+    outputs:
+      variant: ${{ steps.p.outputs.variant }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          V="${{ github.event.inputs.variant }}"
+          if [ -z "$V" ]; then
+            V=$(node -e "const s=require('./automation/build3d/scenes.json');let u=[];try{u=require('fs').readFileSync('content/ig/b3d-made.txt','utf8').split('\n').filter(Boolean)}catch{};const f=s.find(x=>!u.includes(x.id))||s[u.length%s.length];console.log(f.id)")
+          fi
+          echo "variant=$V" >> $GITHUB_OUTPUT; echo "::notice::σκηνή: $V"
   render:
+    needs: pick
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
@@ -31,16 +49,18 @@ jobs:
       - name: Render
         run: |
           start=$(date +%s)
-          /tmp/blender/blender -b -noaudio -P automation/build3d/island.py -- --stage ${{ matrix.stage }} --out out --samples ${{ github.event.inputs.samples }} > log.txt 2>&1 || { echo "::error::stage ${{ matrix.stage }}: $(grep -iE 'error|Traceback' -A4 log.txt | tail -8 | tr '\n' ' ')"; exit 1; }
+          /tmp/blender/blender -b -noaudio -P automation/build3d/island.py -- --stage ${{ matrix.stage }} --variant ${{ needs.pick.outputs.variant }} --out out --samples ${{ github.event.inputs.samples || '0' }} > log.txt 2>&1 || { echo "::error::stage ${{ matrix.stage }}: $(grep -iE 'error|Traceback' -A4 log.txt | tail -8 | tr '\n' ' ')"; exit 1; }
           echo "::notice::stage ${{ matrix.stage }} ok in $(( $(date +%s) - start ))s"
       - uses: actions/upload-artifact@v4
         with:
           name: stage${{ matrix.stage }}
           path: out/stage${{ matrix.stage }}.png
   assemble:
-    needs: render
+    needs: [pick, render]
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      VARIANT: ${{ needs.pick.outputs.variant }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -53,11 +73,31 @@ jobs:
       - name: Assemble
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji >/dev/null 2>&1 || true
+          pip install -q numpy >/dev/null 2>&1 || true
           npm i --no-save playwright@1.48.2 >/dev/null 2>&1 && npx playwright install --with-deps chromium >/dev/null 2>&1
           node automation/build3d/assemble.mjs st out
-          cp st/stage*.png out/
-      - name: Upload
+      - name: Upload (branch b3d)
         run: |
-          mkdir pub && cp out/reel3d.mp4 out/preview.jpg out/stage*.png pub/ && cd pub
+          mkdir pub && cp out/reel.mp4 out/preview.jpg out/caption.txt st/stage*.png pub/ && echo "${{ github.run_id }}" > pub/id.txt && echo "$VARIANT" > pub/variant.txt && cd pub
           git init -q -b b3d && git config user.name yavanet-bot && git config user.email bot@yavanet.gr
-          git add -A && git commit -qm "b3d [skip ci]" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" b3d
+          git add -A && git commit -qm "b3d $VARIANT [skip ci]" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" b3d
+      - name: Remember variant
+        run: |
+          git config user.name yavanet-bot && git config user.email bot@yavanet.gr
+          git pull -q --rebase || true
+          echo "$VARIANT" >> content/ig/b3d-made.txt && git add content/ig/b3d-made.txt
+          git commit -qm "auto: 3D reel $VARIANT [skip ci]" && (git push -q || (git pull -q --rebase -X theirs && git push -q)) || true
+      - name: Telegram για έγκριση
+        if: github.event.inputs.notify != 'no'
+        env:
+          TG: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_OWNER_CHAT_ID }}
+          GHT: ${{ secrets.GH_DISPATCH_TOKEN }}
+        run: |
+          R="${{ github.run_id }}"; GHT="$(printf '%s' "$GHT" | tr -d '[:space:]')"
+          K=$(printf '%s' "$GHT:b3d:$R" | sha256sum | cut -c1-20)
+          LINK="https://yavanet-cron.spirosfik.workers.dev/ok?r=$R&k=$K"
+          TXT=$(printf '🎬 Νέο 3D reel (%s) έτοιμο για @yavanet.\n\n✅ Για να ανέβει σε Instagram + Facebook πάτα εδώ:\n%s\n\nΑν δεν σου αρέσει, απλώς αγνόησέ το — δεν ανεβαίνει τίποτα χωρίς έγκριση.' "$VARIANT" "$LINK")
+          curl -sf -F chat_id="$CHAT" -F video=@out/reel.mp4 -F supports_streaming=true --form-string caption="$TXT" "https://api.telegram.org/bot$TG/sendVideo" >/dev/null \
+            || curl -sf --form-string chat_id="$CHAT" --form-string text="$TXT" "https://api.telegram.org/bot$TG/sendMessage" >/dev/null
+          echo "::notice::στάλθηκε στο Telegram"

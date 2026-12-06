@@ -8,8 +8,11 @@ argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 ap = argparse.ArgumentParser()
 ap.add_argument("--stage", type=int, default=6); ap.add_argument("--out", default="out")
 ap.add_argument("--samples", type=int, default=0); ap.add_argument("--res", type=float, default=1.0)
+ap.add_argument("--variant", default="santorini")
 A = ap.parse_args(argv)
 ST = A.stage
+import json
+VAR = next(v for v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "scenes.json"))) if v["id"] == A.variant)
 
 def lin(h):
     h = h.lstrip("#"); c = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
@@ -32,7 +35,8 @@ S.render.image_settings.file_format = "PNG"
 # ---------- υλικά ανά ρόλο και στάδιο ----------
 FLAT = {"white": "#F4F1EA", "blue": "#1F5FA8", "wood": "#8A5A34", "stone": "#8E8B84", "mortar": "#F3F0E9",
         "terra": "#C2653A", "plant": "#3F7A3A", "flower": "#D61C7B", "glass": "#22313F", "bronze": "#8C6A3C",
-        "sea": "#1E6FA8", "island": "#7B8C9B", "bulb": "#FFE2A8", "lamp": "#2B2B2B", "wire": "#2B2B2B", "cream": "#EADFC8"}
+        "sea": "#1E6FA8", "island": "#7B8C9B", "bulb": "#FFE2A8", "lamp": "#2B2B2B", "wire": "#2B2B2B", "cream": "#EADFC8", "dome": "#1F5FA8", "thatch": "#7A5A3A", "sail": "#F1EBDD"}
+FLAT["blue"] = VAR["door"]; FLAT["flower"] = VAR["flower"]
 CLAY = "#D9D6D0"
 MAT = {}
 
@@ -84,7 +88,7 @@ def M(role):
             sep = nt.nodes.new("ShaderNodeSeparateColor"); nt.links.new(vo.outputs["Color"], sep.inputs[0])
             mix_color(nt, b, sep.outputs[0], "#6F6C66", "#A9A499")
             b.inputs["Roughness"].default_value = .7; bump(nt, b, 18, .35)
-        elif role in ("blue",):
+        elif role in ("blue", "dome"):
             b.inputs["Roughness"].default_value = .32
             try: b.inputs["Coat Weight"].default_value = .25
             except Exception: pass
@@ -171,7 +175,7 @@ def curve(pts, r, role, name="wire"):
     for i, p in enumerate(pts): sp.points[i].co = (p[0], p[1], p[2], 1)
     o = bpy.data.objects.new(name, cu); bpy.context.collection.objects.link(o); o.data.materials.append(M(role)); return o
 
-R = random.Random(7)
+R = random.Random(VAR.get("seed", 7))
 
 # ---------- έδαφος: πέτρες με άσπρους αρμούς (το κλασικό νησιώτικο καλντερίμι) ----------
 W = 1.6  # μισό πλάτος σοκακιού
@@ -244,19 +248,44 @@ box(W - .5, W, 9.3, 11, 0, .45, "white", bevel=.03)
 # ---------- τέλος σοκακιού: πεζούλι, εκκλησάκι με μπλε τρούλο, θάλασσα ----------
 box(-W - .2, W + .2, 12.0, 12.4, 0, .9, "white", bevel=.05)
 box(-.6, 2.4, 12.4, 16.8, -6, 0, "white", bevel=.05)          # πλατωματάκι
-cx, cy = .75, 15.2
-box(cx - 1.1, cx + 1.1, cy - 1.1, cy + 1.1, 0, 2.6, "white", bevel=.08, seg=4)
-box(cx - 1.2, cx + 1.2, cy - 1.2, cy + 1.2, 2.6, 2.8, "white", bevel=.05)
-cyl(.95, .45, (cx, cy, 3.02), "white", verts=64)
-sphere(.95, (cx, cy, 3.25), "blue", half=True)
-box(cx - .03, cx + .03, cy - .03, cy + .03, 4.15, 4.7, "white", bevel=.01)
-box(cx - .16, cx + .16, cy - .03, cy + .03, 4.45, 4.51, "white", bevel=.01)
-# καμπαναριό μπροστά
-bx = cx - .55
-box(bx - .4, bx + .4, cy - 1.32, cy - 1.02, 2.6, 3.8, "white", bevel=.04)
-box(bx - .22, bx + .22, cy - 1.37, cy - .97, 2.85, 3.45, "glass", bevel=.02)
-cyl(.13, .2, (bx, cy - 1.17, 3.2), "bronze", r2=.07, verts=32)
-box(cx - .4, cx + .4, cy - 1.16, cy - 1.08, 0, 1.8, "blue", bevel=.02)   # πόρτα εκκλησίας
+if VAR["end"] == "windmill":
+    # ανεμόμυλος (Μύκονος)
+    cx, cy = .7, 15.4
+    cyl(1.05, 4.2, (cx, cy, 2.1), "white", verts=64, r2=.92, bevel=.04)
+    cyl(.98, .18, (cx, cy, 4.25), "white", verts=64)
+    cyl(1.0, 1.1, (cx, cy, 4.85), "thatch", verts=48, r2=.05, bevel=.02)
+    box(cx - .38, cx + .38, cy - 1.0, cy - .93, 0, 1.7, "blue", bevel=.02)
+    box(cx - .25, cx + .25, cy - 1.0, cy - .9, 2.6, 3.1, "glass", bevel=.01)
+    hub = (cx, cy - 1.15, 4.1)
+    cyl(.12, .5, (cx, cy - .95, 4.1), "wood", verts=24)
+    bpy.context.active_object.rotation_euler = (math.radians(90), 0, 0)
+    for k in range(8):
+        ang = k * math.pi / 4 + .2
+        dx, dz = math.cos(ang), math.sin(ang)
+        L = 2.3
+        bpy.ops.mesh.primitive_cube_add(size=1, location=(hub[0] + dx * L / 2, hub[1], hub[2] + dz * L / 2), rotation=(0, -ang, 0))
+        o = bpy.context.active_object; o.scale = (L, .05, .05); bpy.ops.object.transform_apply(scale=True, rotation=False, location=False)
+        o.data.materials.append(M("wood"))
+        # τριγωνικό πανί
+        me = bpy.data.meshes.new("sail"); px, pz = -dz, dx
+        v = [(hub[0] + dx * .35, hub[1] - .02, hub[2] + dz * .35), (hub[0] + dx * L, hub[1] - .02, hub[2] + dz * L),
+             (hub[0] + dx * (L * .9) + px * .55, hub[1] - .02, hub[2] + dz * (L * .9) + pz * .55)]
+        me.from_pydata(v, [], [(0, 1, 2)]); so = bpy.data.objects.new("sail", me); bpy.context.collection.objects.link(so)
+        sol = so.modifiers.new("s", "SOLIDIFY"); sol.thickness = .015; so.data.materials.append(M("sail"))
+else:
+    cx, cy = .75, 15.2
+    box(cx - 1.1, cx + 1.1, cy - 1.1, cy + 1.1, 0, 2.6, "white", bevel=.08, seg=4)
+    box(cx - 1.2, cx + 1.2, cy - 1.2, cy + 1.2, 2.6, 2.8, "white", bevel=.05)
+    cyl(.95, .45, (cx, cy, 3.02), "white", verts=64)
+    sphere(.95, (cx, cy, 3.25), "dome", half=True)
+    box(cx - .03, cx + .03, cy - .03, cy + .03, 4.15, 4.7, "white", bevel=.01)
+    box(cx - .16, cx + .16, cy - .03, cy + .03, 4.45, 4.51, "white", bevel=.01)
+    # καμπαναριό μπροστά
+    bx = cx - .55
+    box(bx - .4, bx + .4, cy - 1.32, cy - 1.02, 2.6, 3.8, "white", bevel=.04)
+    box(bx - .22, bx + .22, cy - 1.37, cy - .97, 2.85, 3.45, "glass", bevel=.02)
+    cyl(.13, .2, (bx, cy - 1.17, 3.2), "bronze", r2=.07, verts=32)
+    box(cx - .4, cx + .4, cy - 1.16, cy - 1.08, 0, 1.8, "dome", bevel=.02)   # πόρτα εκκλησίας
 # θάλασσα + νησάκια στον ορίζοντα
 bpy.ops.mesh.primitive_plane_add(size=4000, location=(0, 1900, -6)); sea = bpy.context.active_object; sea.data.materials.append(M("sea"))
 for (x, y, sx, sz) in [(-160, 900, 260, 28), (220, 1300, 380, 42), (-520, 1500, 300, 36)]:
