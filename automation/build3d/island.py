@@ -319,16 +319,16 @@ if ST >= 5:
             leaves.append(((x + math.cos(a) * rr, y + math.sin(a) * rr, h + .08 + R.random() * .35), .06 + R.random() * .05))
     flowers, fleaves = [], []
     # βουκαμβίλια πάνω από την πόρτα του αριστερού σπιτιού και κατεβαίνει στο πλάι
-    for _ in range(1900):
+    for _ in range(2600):
         y = 1.2 + R.random() * 3.2
         top = 3.35 - .6 * ((y - 2.6) / 1.6) ** 2
         z = top - (R.random() ** 1.8) * (1.5 if abs(y - 2.6) > .8 else .55)
         x = -W + .05 + R.random() ** 2 * .45
-        (flowers if R.random() < .62 else fleaves).append(((x, y, z), .025 + R.random() * .03))
+        (flowers if R.random() < .62 else fleaves).append(((x, y, z), .014 + R.random() * .018))
     # δεύτερη πάνω από το μπαλκόνι δεξιά
-    for _ in range(1000):
+    for _ in range(1400):
         y = 4.4 + R.random() * 3.6; z = 4.55 - R.random() ** 1.6 * 1.1; x = W - .05 - R.random() ** 2 * .4
-        (flowers if R.random() < .6 else fleaves).append(((x, y, z), .022 + R.random() * .028))
+        (flowers if R.random() < .6 else fleaves).append(((x, y, z), .013 + R.random() * .016))
     blobs(leaves + fleaves, "plant", "leaves"); blobs(flowers, "flower", "flowers")
 
 # ---------- στάδιο 6: γιρλάντες με λαμπάκια ----------
