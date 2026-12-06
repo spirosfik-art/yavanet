@@ -5,6 +5,10 @@ on:
   schedule:
     - cron: "40 7 * * *"
   workflow_dispatch:
+    inputs:
+      slugs:
+        description: "συγκεκριμένα θέματα, χωρισμένα με κόμμα (κενό = το επόμενο)"
+        default: ""
   push:
     branches: [main]
     paths: ["automation/sf-articles.mjs", "automation/sf-topics.json", "automation/sf-articles-manual.json", ".github/workflows/sf-articles.yml"]
@@ -45,7 +49,7 @@ jobs:
         shell: bash
         run: |
           set -o pipefail
-          node automation/sf-articles.mjs 2>&1 | tee sf-data/log-articles.txt
+          S="${{ github.event.inputs.slugs }}"; node automation/sf-articles.mjs ${S:+--slug=$S,} 2>&1 | tee sf-data/log-articles.txt
       - name: Push to sf-data branch
         if: always()
         run: |
