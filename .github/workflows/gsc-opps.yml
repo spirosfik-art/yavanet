@@ -1,0 +1,22 @@
+# Search Console: σελίδες κοντά στην 1η σελίδα της Google (ευκαιρίες βελτίωσης) → content/gsc/opps.json
+name: Search Console opportunities
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  gsc:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node automation/gsc-opps.mjs
+        env:
+          GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_CHAT_ID: ${{ secrets.TELEGRAM_OWNER_CHAT_ID }}
+      - run: |
+          git config user.name "yavanet-bot"; git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add content/gsc 2>/dev/null && git commit -qm "Search Console: ευκαιρίες" && git pull -q --rebase && git push -q || true
