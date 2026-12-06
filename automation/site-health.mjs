@@ -19,7 +19,8 @@ async function psi(url) {
     } catch (e) { await new Promise((r) => setTimeout(r, 8000)); if (i === 2) return { err: String(e.message).slice(0, 80) }; }
   }
 }
-const status = async (u) => { try { const r = await fetch(u, { headers: UA, redirect: "follow" }); return r.status; } catch { return 0; } };
+// Το yavanet.gr κάνει challenge σε επισκέπτες εκτός IL/GR/CY (κανόνας Cloudflare) → 403 με cf-mitigated δεν είναι σφάλμα της σελίδας
+const status = async (u) => { try { const r = await fetch(u, { headers: UA, redirect: "follow" }); return r.headers.get("cf-mitigated") ? 200 : r.status; } catch { return 0; } };
 function sslDays(host) {
   return new Promise((res) => { const s = tls.connect(443, host, { servername: host, timeout: 10000 }, () => { const c = s.getPeerCertificate(); s.end(); res(Math.round((Date.parse(c.valid_to) - Date.now()) / 864e5)); }); s.on("error", () => res(-1)); s.on("timeout", () => { s.destroy(); res(-1); }); });
 }
