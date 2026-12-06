@@ -383,6 +383,8 @@ def s_logo():
 SCENES = {"phone_bank": s_phone_bank, "bank_card": s_bank_card, "id_card": s_id_card, "ballot": s_ballot, "home": s_home, "tallinn": s_tallinn,
           "laptop": s_laptop, "bars": s_bars, "parliament": s_parliament, "recount": s_recount, "greek_mail": s_greek_mail, "logo": s_logo}
 
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "bf_scenes.py"), encoding="utf-8").read())
+
 s = reset()
 SCENES[SC["s3d"]]()
 os.makedirs(A.out, exist_ok=True)
