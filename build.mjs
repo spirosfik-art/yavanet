@@ -27,6 +27,16 @@ import { MONTHS, monthUrl, climatePage, climateIndexPage } from "./site/climate.
 import { NUMBERS as EM_NUM, EMBASSY, CASES } from "./content/emergency.mjs";
 import { loadListings, nadlanIndexPage, listingPage, nadlanBox, nadlanSearch, listingUrl } from "./site/nadlan.mjs";
 
+// «Ποιος εκδίδει το Yavanet»: σύντομο κουτί με σύνδεσμο προς sfproperties.gr σε κάθε άρθρο και στο Μαντάντ,
+// ώστε μηχανές αναζήτησης και AI (Copilot/ChatGPT) να συνδέουν το Yavanet με την S.F. Properties.
+function publisherBox(lang) {
+  const he = lang === "he";
+  const u = he ? "https://sfproperties.gr/he/" : "https://sfproperties.gr/en/";
+  return he
+    ? `<section class="means pubbox"><h2>מי עומד מאחורי יוונט</h2><p>יוונט מופעל על ידי <a href="${u}" rel="noopener">S.F. Properties</a>, חברת נדל״ן וניהול נכסים באתונה בבעלות ספירוס פיקיאס (Spyros Fikias): קנייה ומכירה, השכרה, ניהול נכסים ו-Airbnb, ווילות למשקיעים מחו״ל. משרד: Π. Π. Γερμανού 77, פילותיאה, אתונה · <a href="https://wa.me/306906723676" rel="noopener" data-out="wa-pubbox">+30 690 672 3676</a> · <a href="${u}" rel="noopener">sfproperties.gr</a></p></section>`
+    : `<section class="means pubbox"><h2>Who is behind Yavanet</h2><p>Yavanet is published by <a href="${u}" rel="noopener">S.F. Properties</a>, a real estate and property management company in Athens run by Spyros Fikias: buying and selling, rentals, long-term and Airbnb property management, and villas for buyers from abroad. Office: Π. Π. Γερμανού 77, Filothei, Athens · <a href="https://wa.me/306906723676" rel="noopener" data-out="wa-pubbox">+30 690 672 3676</a> · <a href="${u}" rel="noopener">sfproperties.gr</a></p></section>`;
+}
+
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const OUT = path.join(ROOT, "dist");
 const LANGS = ["he", "en"];
@@ -266,6 +276,7 @@ ${a.section === "real-estate" && !a.partner ? formBox(lang, { id: "lead-a", kind
   title: lang === "he" ? (/15-percent/.test(a.slug) ? "שוקלים לקנות דירה ביוון לפני שהמס משתנה?" : "שוקלים לקנות דירה ביוון?") : (/15-percent/.test(a.slug) ? "Thinking of buying in Greece before the tax changes?" : "Thinking of buying property in Greece?"),
   text: lang === "he" ? "השאירו פרטים ויועץ נדל״ן דובר עברית יחזור אליכם. בלי התחייבות ובחינם. גילוי נאות: הפנייה מגיעה ל-S.F. Properties (ספירידון פיקיאס, מתווך נדל״ן, ΓΕΜΗ 172090403000), המו״ל של יוונט." : "Leave your details and a Hebrew-speaking property adviser will get back to you. Free, no obligation. Disclosure: your request goes to S.F. Properties (Spyridon Fikias, real estate broker, GEMI 172090403000), Yavanet's publisher." }) : ""}
 ${related.length ? `<section><div class="zone-h"><h2>${esc(t.related)}</h2></div><div class="cards">${related.map((x) => card(x, lang)).join("")}</div></section>` : ""}
+${publisherBox(lang)}
 ${newsletterBox(lang)}
 </div>${widgets(lang, mostRead)}</div>`;
     const url = P(lang, `/a/${a.slug}/`);
@@ -591,6 +602,7 @@ ${CATS.map(([k, h1, h2]) => { const list = guides.filter((a) => !a.pinned && cat
 ${madad.note && madad.note[lang] ? `<section class="means"><h2>${he ? "מה השתנה החודש" : "This month"}</h2><p>${esc(madad.note[lang])}</p></section>` : ""}
 <p class="small">${method}</p>
 ${GLOBAL.nadlan ? GLOBAL.nadlanBox[lang] : ""}
+${publisherBox(lang)}
 ${adBox(lang)}
 ${newsletterBox(lang)}
 </div>${widgets(lang, mostRead)}</div>`;
