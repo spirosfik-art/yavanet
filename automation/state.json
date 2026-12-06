@@ -1452,7 +1452,24 @@
     "edd70ab95ac4": 1796592213117,
     "62d7e6c68734": 1796592213117,
     "38c011f1c6c5": 1796592213117,
-    "901dd495fb0c": 1796592213117
+    "901dd495fb0c": 1796592213117,
+    "0a2da3fa56ef": 1796598946321,
+    "1b6c5332aac8": 1796598946321,
+    "88a44d5a1bad": 1796598946321,
+    "5ca9ef3821a2": 1796598946321,
+    "e72152aa44a7": 1796598946321,
+    "a39348e3c5d6": 1796598946321,
+    "f429087163b3": 1796598946321,
+    "f3667b63f1a6": 1796598946321,
+    "3f7edcb081e9": 1796598946321,
+    "dc617ed2da6b": 1796598946321,
+    "be8d83d682b5": 1796598946321,
+    "3a5f69dce91c": 1796598946321,
+    "9c641087cb4a": 1796598946321,
+    "b198ba3713fd": 1796598946321,
+    "6bac028dc842": 1796598946321,
+    "c3d64360f3b0": 1796598946321,
+    "f13fb00a3e15": 1796598946321
   },
   "pending": {},
   "sourceStatus": {
@@ -1464,12 +1481,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-06T21:23:20.670Z",
-      "items": 10
+      "at": "2026-12-06T23:15:35.363Z",
+      "items": 0
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-06T21:23:21.451Z",
+      "at": "2026-12-06T23:15:36.085Z",
       "items": 5
     },
     "civilprotection": {
@@ -1480,27 +1497,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-06T21:23:23.121Z",
+      "at": "2026-12-06T23:15:37.583Z",
       "items": 1
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-06T21:23:23.517Z",
+      "at": "2026-12-06T23:15:37.938Z",
       "items": 3
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-06T21:23:24.660Z",
+      "at": "2026-12-06T23:15:39.468Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-06T21:23:25.543Z",
+      "at": "2026-12-06T23:15:40.469Z",
       "items": 2
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-06T21:23:26.312Z",
+      "at": "2026-12-06T23:15:40.988Z",
       "items": 10
     },
     "toi-greece": {
@@ -1511,23 +1528,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-06T21:23:26.924Z",
+      "at": "2026-12-06T23:15:41.625Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-06T21:23:27.185Z",
+      "at": "2026-12-06T23:15:41.733Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-06T21:23:27.723Z",
-      "items": 7
+      "at": "2026-12-06T23:15:41.939Z",
+      "items": 8
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-06T21:23:27.933Z",
-      "items": 4
+      "at": "2026-12-06T23:15:42.165Z",
+      "items": 3
     },
     "ynet-greece": {
       "ok": true,
@@ -1536,12 +1553,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-06T21:23:21.691Z",
+      "at": "2026-12-06T23:15:36.608Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-06T21:23:28.737Z",
+      "at": "2026-12-06T23:15:42.819Z",
       "items": 0
     },
     "hcg": {
@@ -1552,108 +1569,49 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-06T21:23:30.458Z",
+      "at": "2026-12-06T23:15:44.166Z",
       "items": 2
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-06T21:23:30.628Z",
+      "at": "2026-12-06T23:15:44.354Z",
       "items": 5
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-06T21:23:30.766Z",
+      "at": "2026-12-06T23:15:44.500Z",
       "items": 4
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-06T21:23:30.994Z",
-      "items": 5
+      "at": "2026-12-06T23:15:44.733Z",
+      "items": 6
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-06T21:23:31.265Z",
-      "items": 12
+      "at": "2026-12-06T23:15:45.026Z",
+      "items": 13
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-06T21:23:31.636Z",
-      "items": 8
+      "at": "2026-12-06T23:15:45.426Z",
+      "items": 5
     }
   },
   "tgOffset": 829774786,
   "today": {
-    "date": "2026-12-06",
-    "count": 5,
-    "published": [
-      {
-        "slug": "greece-gulf-diplomacy-israel",
-        "title": "Greece and the Gulf: Strengthening Regional Ties",
-        "at": "2026-12-06T01:11:11+02:00",
-        "section": "israelis"
-      },
-      {
-        "slug": "salamis-ferry-collision-perama",
-        "title": "Ferry Collision in Greece Damages Vessels on Paloukia-Perama Route",
-        "at": "2026-12-06T01:12:01+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "athens-protests-december-2026",
-        "title": "Athens: Road closures and metro changes for Sunday",
-        "at": "2026-12-06T06:07:45+02:00",
-        "section": "israelis"
-      },
-      {
-        "slug": "greece-tax-portal-offline-cyber-attack-inquiry",
-        "title": "Greece takes tax portal offline amid cyber-attack inquiry",
-        "at": "2026-12-06T09:18:10+02:00",
-        "section": "living"
-      },
-      {
-        "slug": "bridge-collapse-near-thessaloniki-disrupts-traffic",
-        "title": "Bridge collapse near Thessaloniki disrupts local traffic",
-        "at": "2026-12-06T23:23:56+02:00",
-        "section": "travel"
-      }
-    ],
-    "rejected": [
-      {
-        "title": "Σε κλοιό ψύχους η χώρα: Πού και πότε θα χιονίσει -Οι περιοχές της Αττικής που επηρεάζονται, δείτε live την πορεία της κακοκαιρίας - iefimeri",
-        "reason": "Ίδιο θέμα με «Weather in Greece: New cold front and snow expected in Attica from Saturday night» – δεν γράφτηκε ξανά",
-        "at": "2026-12-05T23:12:05.836Z"
-      },
-      {
-        "title": "Κακοκαιρία: Χιόνια και στα ημιορεινά της Αττικής – Ποιες περιοχές θα επηρεαστούν - Kathimerini",
-        "reason": "Ίδιο θέμα με «Weather in Greece: New cold front and snow expected in Attica from Saturday night» – δεν γράφτηκε ξανά",
-        "at": "2026-12-05T23:27:45.062Z"
-      },
-      {
-        "title": "Κακοκαιρία: Διακοπή κυκλοφορίας στα Βίλια – Παραμένει κλειστή η λεωφόρος Πάρνηθος",
-        "reason": "Ίδιο θέμα με «Weather in Greece: New cold front and snow expected in Attica from Saturday night» – δεν γράφτηκε ξανά",
-        "at": "2026-12-06T21:23:37.069Z"
-      },
-      {
-        "title": "Κακοκαιρία: Κλειστά σχολεία στη Φλώρινα τη Δευτέρα και την Τρίτη -Τι ισχύει για Αττική και Εύβοια - iefimerida.gr",
-        "reason": "Ίδιο θέμα με «Weather in Greece: New cold front and snow expected in Attica from Saturday night» – δεν γράφτηκε ξανά",
-        "at": "2026-12-06T21:23:41.378Z"
-      },
-      {
-        "title": "Κακοκαιρία: Σε 24ωρη λειτουργία δύο θερμαινόμενοι χώροι στην Αθήνα",
-        "reason": "Ίδιο θέμα με «Weather in Greece: New cold front and snow expected in Attica from Saturday night» – δεν γράφτηκε ξανά",
-        "at": "2026-12-06T21:24:00.560Z"
-      }
-    ],
-    "errors": [],
-    "fb": [
-      {
-        "slug": "greece-tax-portal-offline-cyber-attack-inquiry",
-        "at": "2026-12-06T07:18:10.712Z"
-      }
-    ],
-    "ig": []
+    "date": "2026-12-07",
+    "count": 0,
+    "published": [],
+    "rejected": [],
+    "errors": []
   },
   "history": [
+    {
+      "date": "2026-12-06",
+      "count": 5,
+      "rejected": 5
+    },
     {
       "date": "2026-12-05",
       "count": 3,
@@ -1948,39 +1906,31 @@
       "date": "2026-10-08",
       "count": 9,
       "rejected": 2
-    },
-    {
-      "date": "2026-10-07",
-      "count": 11,
-      "rejected": 14
     }
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-06T21:23:33.117Z",
-    "considered": 20,
-    "picked": 5,
+    "at": "2026-12-06T23:15:46.321Z",
+    "considered": 17,
+    "picked": 0,
     "items": [
-      "✓ gct | Bridge Collapse Disrupts Traffic Near Thessaloniki’s Nea Vrasna",
-      "✓ naftemporiki | Κακοκαιρία: Διακοπή κυκλοφορίας στα Βίλια – Παραμένει κλειστή η λεωφόρος Πάρνηθος",
-      "· gct | Greek Doctor’s Leukaemia Vaccine Nears FDA Approval Bid",
-      "· gct | Maria Sakkari’s Engagement Ring Is Her Mother-in-Law’s — and It Didn’t Fit",
-      "· ingr | Η κυβέρνηση Άιζενκοτ θα βασιστεί σε «εχθρούς» του Ισραήλ, λέει το κόμμα του Νετανιάχου",
-      "· gct | Greece Face Hungary and Ukraine on Road to Euro 2028",
-      "· ingr | Γερμανία: Η εξαγωγή όπλων στο Ισραήλ το 2026 θα φτάσει σε αξία το ένα δισεκατομμύριο",
-      "· naftemporiki | Η κυβέρνηση Άιζενκοτ θα βασίζεται στους «εχθρούς» του Ισραήλ, λέει το κόμμα του Νετανιάχου",
-      "· ingr | Εικόνες που στοιχειώνουν: Η εκτέλεση του Νιντάλ Χασάν μέσα από τα μάτια δημοσιογράφου του ",
-      "· ert | Ισραήλ: Ο Άιζενκοτ ανακοίνωσε ότι είναι σε θέση να σχηματίσει κυβέρνηση μειοψηφίας – «Στηρ",
-      "· naftemporiki | Ιστορική αλλαγή σελίδας στο Ισραήλ: Ο Άιζενκοτ δηλώνει έτοιμος για σχηματισμό κυβέρνησης",
-      "· ingr | ‌Ο Γκάντι Άιζενκοτ ενημέρωσε τον πρόεδρο του Ισραήλ πως έχει την δυνατότητα να σχηματίσει ",
-      "· gn-iefimerida | «Τα κατάφερα»: Ο Γκάντι Άιζενκοτ ενημέρωσε τον πρόεδρο του Ισραήλ ότι είναι έτοιμος να σχη",
-      "· ingr | Πορτογαλία: Εκτεταμένες ξαφνικές πλημμύρες στις Αζόρες – Τουλάχιστον πέντε τραυματίες, δεκ",
-      "✓ ingr | Κακοκαιρία: Σε 24ωρη λειτουργία δύο θερμαινόμενοι χώροι στην Αθήνα",
-      "✓ ert | Θεσσαλονίκη: Ένταση μετά το τέλος της πορείας για την επέτειο της δολοφονίας Γρηγορόπουλου",
-      "· ingr | ΗΠΑ: Οι μισοί νέοι Αμερικανοί θεωρούν το Ισραήλ εχθρό",
-      "· gn-kathimerini | Μια ιστορική «Ανάδυση» των διωγμών των Εβραίων - Kathimerini",
-      "· gn-kathimerini | H ακρίβεια ως ευκαιρία - Kathimerini",
-      "✓ gn-iefimerida | Κακοκαιρία: Κλειστά σχολεία στη Φλώρινα τη Δευτέρα και την Τρίτη -Τι ισχύει για Αττική και"
+      "· gct | Archaeologists In Romania Uncover 2000-Year-Old Greek Tomb",
+      "· gct | Turkish Golden Visa Permits in Greece Almost Double in a Year",
+      "· gct | Greek Orthodox Churches in Hungary and Their Legacy",
+      "· gct | Greek Farmers Set January Blockades but Accept Mitsotakis Talks",
+      "· gct | Greece Draws Ukraine, Hungary in Euro 2028 Qualifiers",
+      "· gct | Badosa Takes Fresh Swipe at Tsitsipas: “He Doesn’t Even Know What He’s Saying”",
+      "· gct | Greece Plans Next-Generation Submarines and Drone Carriers",
+      "· gct | Police Detain Dozens at Grigoropoulos Marches in Athens, Thessaloniki",
+      "· ingr | Ισημερινός: Πέντε παιδιά έχασαν τη ζωή τους λόγω κατολισθήσεων και πλημμύρας",
+      "· gct | Greek President Meets King Abdullah Ahead of Conference",
+      "· gct | Greek Energy Minister In New York for Talks with Major Investors",
+      "· gct | Three Women Hospitalised Within Six Days Of Botox Treatment",
+      "· gct | Nick Kyrgios Denies Allegations of Abuse at Caribbean Charity Event",
+      "· gct | Greek Authorities Seize 8,000 Fake Luxury Fashion Items",
+      "· gct | Greek Economy Forecast to Outgrow Eurozone in 2027",
+      "· gn-kathimerini | Ισραήλ: Ο Αϊζενκοτ προτίθεται να σχηματίσει κυβέρνηση μειοψηφίας - Kathimerini",
+      "· ert | Θεσσαλονίκη: Ένταση μετά το τέλος της πορείας για την επέτειο της δολοφονίας Γρηγορόπουλου"
     ]
   },
   "evergreenDone": [
