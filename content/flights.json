@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:22:07+02:00",
+  "updated": "2026-12-06T15:31:26+02:00",
   "source": {
     "name": "Aviasales",
     "url": "https://www.aviasales.com"
@@ -20,23 +20,23 @@
       "dest": "SKG",
       "he": "סלוניקי",
       "en": "Thessaloniki",
-      "price": 167,
-      "depart": "2027-01-06",
-      "ret": "2027-01-20",
-      "airline": "Arkia",
+      "price": 204,
+      "depart": "2027-01-14",
+      "ret": "2027-01-17",
+      "airline": "Wizz Air",
       "transfers": 1,
-      "link": "https://www.aviasales.com/search/TLV0601SKG20011?t=IZ17992515001799260200000145TLVSKG18004494001800468600000320SKGATHTLV_b4895f0a6ea1c249a37aa230df3b1fa5_14953&search_date=28112026&expected_price_uuid=01a2232b-be50-8030-ec6c-d301f59278ca&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Gr5W4pGxgt0WiFF3jvpAhw&expected_price_source=share&expected_price_currency=eur&expected_price=167&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV1401SKG17011?t=W417999553001800003300000800TLVFCOSKG18002193001800227700000140SKGTLV_edf96177afd33b27fd00039354c0355b_18422&search_date=06122026&expected_price_uuid=01a24a63-9ed2-8030-603a-5e24833377bb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fWmr3caygZSFwe3ueOSeAA&expected_price_source=share&expected_price_currency=eur&expected_price=204&marker=782936"
     },
     {
       "dest": "HER",
       "he": "הרקליון, כרתים",
       "en": "Heraklion, Crete",
-      "price": 235,
-      "depart": "2026-12-10",
-      "ret": "2026-12-19",
-      "airline": "Blue Bird",
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/TLV1012HER19121?t=BZ17968986001796905200000110TLVHER17977068001797712800000100HERTLV_ed5ffb7c607e94640236a2d1f0ad81a0_21119&search_date=04122026&expected_price_uuid=01a241f1-a27b-8031-6bce-d6742fa6af3b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wmJpz_pz7qVSkcVZderPIw&expected_price_source=share&expected_price_currency=eur&expected_price=235&marker=782936"
+      "price": 209,
+      "depart": "2027-01-23",
+      "ret": "2027-01-30",
+      "airline": "Sky Express",
+      "transfers": 2,
+      "link": "https://www.aviasales.com/search/TLV2301HER30011?t=GQ18007470001800777600000510TLVATHHER18013455001801373400000465HERATHTLV_0342ff40514a74143740849883ee8043_18876&search_date=06122026&expected_price_uuid=01a24929-579a-8030-acc0-f5380aea5f77&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Imzu8NeVvHjEegkb2KDt7Q&expected_price_source=share&expected_price_currency=eur&expected_price=209&marker=782936"
     },
     {
       "dest": "RHO",
