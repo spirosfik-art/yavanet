@@ -172,11 +172,11 @@ def s_bf_israelis():
         x = -1.0 + (k % 3) * .7; y = -1.5 + (k // 3) * .7
         p = bf_person((x, y, 0), rng, h=.5 if k % 4 else .36, bags=2 if k % 2 else 1, suitcase=k % 3 == 0, rot_z=math.radians(rng.uniform(-25, 25)))
         bob(p, .015); grp.append(p)
-    for i, p in enumerate(grp[:6]):
+    for i, p in enumerate(grp[1:8:2]):
         bb = plane_img(T(["bubble_yalla.png", "bubble_bags.png", "bubble_sababa.png"][i % 3]), .55, .48, (p.location.x, p.location.y - .1, p.location.z + 1.25), emit=1.0)
         pop(bb, F(.35 + .18 * i), 10)
     bf_crowd(rng, 50, -8, 10)
-    camera((2.6, -7.5, 2.4), (1.6, -6.0, 2.0), (-.3, -.4, .75), lens=38, fstop=2.0)
+    camera((1.1, -7.8, 2.3), (.6, -6.4, 2.0), (-.3, -.4, .8), lens=36, fstop=2.4)
 
 def s_bf_suitcase():
     stage("#0D3350")
@@ -224,7 +224,7 @@ def s_bf_scale():
         key(pe, "rotation_euler", F(1.4), (0, math.radians(14), 0), "ELASTIC", "EASE_OUT")
     for i in range(6):
         c = coin((-2.2 + (i % 3 - 1) * .3, 0, 2.15 + (i // 3) * .09)); c.rotation_euler = (0, 0, 0); parent(c, pans[0]); pop(c, F(.2 + .08 * i), 8)
-    camera((0, -14.5, 3.0), (.4, -13.2, 2.9), (0, 0, 2.5), lens=42, fstop=4)
+    camera((0, -13.5, 2.9), (.3, -12.4, 2.8), (0, 0, 2.45), lens=62, fstop=4)
 
 def s_bf_taxfree():
     stage("#0D3350")
@@ -250,7 +250,7 @@ def s_bf_taxfree():
 def s_bf_plane():
     bf_world("#10294A")
     # λόφος της Ακρόπολης με Παρθενώνα
-    hill = sphere(1, (0, 3, -1.2), mat("rock", "#B8A587", rough=.9)); hill.scale = (5.5, 3.2, 2.4)
+    hill = sphere(1, (0, 3, -1.2), mat("rock", "#6E6252", rough=.95)); hill.scale = (5.5, 3.2, 2.4)
     stn = mat("marble", "#EFE6D2", rough=.6, emit="#FFD8A0", estr=.6)
     box((3.0, 1.4, .18), (0, 3, 1.25), stn, bevel=.03)
     for i in range(8):
@@ -259,7 +259,7 @@ def s_bf_plane():
     cone(1.65, .0, .38, (0, 3, 2.6), stn, verts=4).rotation_euler = (0, 0, math.radians(45))
     # αεροπλάνο που απογειώνεται
     bpy.ops.object.light_add(type="AREA", location=(0, -6, 6), rotation=(math.radians(50), 0, 0))
-    La = bpy.context.active_object; La.data.energy = 1500; La.data.size = 6; La.data.color = hexc("#FFD9A8")[:3]
+    La = bpy.context.active_object; La.data.energy = 450; La.data.size = 8; La.data.color = hexc("#FFD9A8")[:3]
     pl = empty((0, 0, 0))
     wm = mat("plane", "#F4F6F8", rough=.25, coat=.7)
     parent(cyl(.35, 4.2, (-9, -2, 1.5), wm, rot=(0, math.radians(90), 0)), pl)
