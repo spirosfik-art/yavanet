@@ -1,0 +1,56 @@
+{
+  "slug": "greece-tax-portal-offline-cyber-attack-inquiry",
+  "section": "living",
+  "publishedAt": "2026-12-06T09:18:10+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": "אתונה",
+  "sources": [
+    {
+      "name": "Greek City Times",
+      "url": "https://greekcitytimes.com/2026/12/06/greece-takes-tax-portal-offline-as-cyber-attack-inquiry-widens/"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/17489151/pexels-photo-17489151.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Close-up of tower servers in a data center with blue and red lighting.",
+    "credit": "Photo: panumas nikhomkhai / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/line-of-pc-towers-17489151/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "מתקפת סייבר ביוון: פורטל המס הממשלתי הושבת",
+    "dek": "פורטל המס הממשלתי ביוון הושבת לכמעט שלוש שעות לצורך שדרוג, יום לאחר שאושר כי המערכות הותקפו.",
+    "tldr": [
+      "פורטל המס של ממשלת יוון הושבת לכמעט שלוש שעות לצורך שדרוג מערכות.",
+      "הרשויות מדווחת כי עדיין אין אינדיקציה לחשיפת מידע אישי רגיש.",
+      "החקירה נמשכת לאחר שזוהתה חדירה למערכות הממשלתיות."
+    ],
+    "means": "לתושבים ולבעלי עסקים ביוון הרשומים במערכת המס, המשמעות היא עיכובים זמניים בפעילות מול פורטל המס הממשלתי, לצד צורך במעקב אחר הנחיות רשויות המדינה לגבי אבטחת מידע.",
+    "body": "רשויות המס ביוון השביתו את פורטל המס הממשלתי למשך קרוב לשלוש שעות בשבת אחר הצהריים, לצורך פעולות שדרוג. ההשבתה בוצעה יום לאחר שהמזכירות הדיגיטלית של המדינה אישרה כי מערכות ממשלתיות נפגעו במתקפת סייבר. המערכת המשמשת תושבים ועסקים לניהול תשלומי מס מקושרת לשירותי ממשל נוספים. הרשויות מסרו כי נכון לעכשיו אין אינדיקציה לדליפה של מידע אישי רגיש. משרד הדיגיטל הודיע כי החקירה נמשכת וכי גופי אבטחת המידע פועלים למניעת גישה נוספת של האקרים למערכות."
+  },
+  "en": {
+    "title": "Greece takes tax portal offline amid cyber-attack inquiry",
+    "dek": "Greece temporarily took its tax portal offline for a system upgrade following a confirmed cyber-attack on government systems.",
+    "tldr": [
+      "The Greek tax portal was taken offline for nearly three hours for a system upgrade.",
+      "Authorities state there is still no indication that sensitive personal information was exposed.",
+      "Investigations continue after hackers gained access to government systems."
+    ],
+    "means": "For residents and business owners in Greece, this means temporary disruptions to online tax portal services and the need to follow official updates regarding system security.",
+    "body": "Greece took its tax portal offline for nearly three hours on Saturday afternoon to perform a system upgrade, a day after the state digital secretariat confirmed its systems were targeted by a cyber-attack. The portal, used by residents and businesses for tax management, is connected to multiple state services. Authorities stated that there is still no indication of personal data exposure. The Ministry of Digital Governance reported that investigations are ongoing as cybersecurity agencies work to secure government networks."
+  },
+  "meta": {
+    "itemId": "05f104927828",
+    "imageQuery": "servers data center",
+    "sourceHash": "2e2a564eb5ef",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-06T07:18:10.710Z",
+    "official": false
+  }
+}
