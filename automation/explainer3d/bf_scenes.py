@@ -17,29 +17,51 @@ def bf_world(dark="#0A1A2C"):
     bpy.ops.mesh.primitive_plane_add(size=200, location=(0, 0, -.95)); f = bpy.context.active_object
     f.data.materials.append(mat("void", "#07121F", rough=.9))
 
-def bf_person(loc, rng, h=.5, bags=0, suitcase=False, rot_z=0.0):
-    root = empty(loc)
-    col = rng.choice(CLOTH + ["#3B4A5A", "#5D4037", "#1B2631"])
-    legs = rng.choice(["#1B2631", "#34495E", "#5D6D7E", "#212121"])
-    skin = rng.choice(["#F1C9A5", "#E0AC69", "#C68642", "#F6D7B0", "#8D5524"])
-    b = cyl(.28 * h, .62 * h, (loc[0], loc[1], loc[2] + .95 * h), mat("pb" + col, col, rough=.6), bevel=.1 * h, verts=24)
-    lg = cyl(.22 * h, .62 * h, (loc[0], loc[1], loc[2] + .33 * h), mat("lg" + legs, legs, rough=.7), bevel=.06 * h, verts=20)
-    hd = sphere(.21 * h, (loc[0], loc[1], loc[2] + 1.48 * h), mat("sk" + skin, skin, rough=.55))
-    hair = rng.choice(["#1C1C1C", "#4E342E", "#8D6E63", "#D7B56D", "#212121"])
-    hr = sphere(.215 * h, (loc[0], loc[1] + .03 * h, loc[2] + 1.55 * h), mat("hr" + hair, hair, rough=.7)); hr.scale = (1, 1, .7)
-    for o in (b, lg, hd, hr): parent(o, root)
+
+import bmesh as _bm
+from mathutils import Matrix as _Mx
+
+def mesh_obj(name, parts, mats, smooth_all=False):
+    """parts: λίστα (kind, center, size, mat_index). kind: cube | ico | cyl. Ένα αντικείμενο, πολλά υλικά."""
+    me = bpy.data.meshes.new(name); bm = _bm.new()
+    for kind, c, sz, mi in parts:
+        M = _Mx.Translation(c) @ _Mx.Diagonal((sz[0], sz[1], sz[2], 1))
+        if kind == "cube": g = _bm.ops.create_cube(bm, size=1.0, matrix=M)
+        elif kind == "ico": g = _bm.ops.create_icosphere(bm, subdivisions=2, radius=1.0, matrix=M)
+        else: g = _bm.ops.create_cone(bm, cap_ends=True, segments=14, radius1=1.0, radius2=1.0, depth=1.0, matrix=M)
+        for f in {f for v in g["verts"] for f in v.link_faces}:
+            f.material_index = mi; f.smooth = kind != "cube" or smooth_all
+    bm.to_mesh(me); bm.free()
+    o = bpy.data.objects.new(name, me); bpy.context.collection.objects.link(o)
+    for m in mats: o.data.materials.append(m)
+    return o
+
+_PT = {}
+def person_mesh(rng, h, bags, suitcase):
+    """Πρότυπα ανθρώπων (κοινά mesh) — κάθε άνθρωπος είναι απλώς αντίγραφο αντικειμένου."""
+    key_ = (bags, suitcase, rng.randrange(14))
+    if key_ in _PT: return _PT[key_]
+    r2 = _rnd.Random(hash(key_))
+    col = r2.choice(CLOTH + ["#3B4A5A", "#5D4037", "#1B2631"]); legs = r2.choice(["#1B2631", "#34495E", "#5D6D7E", "#212121"])
+    skin = r2.choice(["#F1C9A5", "#E0AC69", "#C68642", "#F6D7B0", "#8D5524"]); hair = r2.choice(["#1C1C1C", "#4E342E", "#8D6E63", "#D7B56D"])
+    mats = [mat("pb" + col, col, rough=.6), mat("lg" + legs, legs, rough=.7), mat("sk" + skin, skin, rough=.55), mat("hr" + hair, hair, rough=.7)]
+    P = [("cyl", (0, 0, .95), (.28, .28, .62), 0), ("cyl", (0, 0, .33), (.22, .22, .62), 1), ("ico", (0, 0, 1.48), (.21, .21, .21), 2), ("ico", (0, .03, 1.55), (.215, .215, .15), 3)]
     for k in range(bags):
-        side = 1 if k == 0 else -1
-        bc = rng.choice(["#F5F5F5", "#111111", "#C0392B", "#F0B650", "#E8DCC8"])
-        bag = box((.34 * h, .12 * h, .38 * h), (loc[0] + side * .34 * h, loc[1], loc[2] + .62 * h), mat("bag" + bc, bc, rough=.5), bevel=.02 * h)
-        parent(bag, root)
+        bc = r2.choice(["#F5F5F5", "#111111", "#C0392B", "#F0B650", "#E8DCC8"]); mats.append(mat("bag" + bc, bc, rough=.5))
+        P.append(("cube", ((1 if k == 0 else -1) * .36, 0, .62), (.32, .12, .38), len(mats) - 1))
     if suitcase:
-        sc = rng.choice(["#2E86C1", "#C0392B", "#F4D03F", "#17202A", "#AF7AC5", "#48C9B0"])
-        s1 = box((.42 * h, .26 * h, .62 * h), (loc[0] + .42 * h, loc[1] - .1 * h, loc[2] + .36 * h), mat("sc" + sc, sc, rough=.35, coat=.6), bevel=.06 * h)
-        hd2 = box((.05 * h, .05 * h, .4 * h), (loc[0] + .42 * h, loc[1] - .1 * h, loc[2] + .86 * h), mat("hdl", "#555555", rough=.4, metal=.6), bevel=.01)
-        parent(s1, root); parent(hd2, root)
-    root.rotation_euler = (0, 0, rot_z)
-    return root
+        sc = r2.choice(["#2E86C1", "#C0392B", "#F4D03F", "#17202A", "#AF7AC5", "#48C9B0"]); mats.append(mat("sc" + sc, sc, rough=.35, coat=.6))
+        P.append(("cube", (.44, -.1, .36), (.42, .26, .62), len(mats) - 1)); mats.append(mat("hdl", "#555555", rough=.4, metal=.6))
+        P.append(("cube", (.44, -.1, .86), (.05, .05, .4), len(mats) - 1))
+    o = mesh_obj("ptpl", P, mats); o.hide_render = True; o.hide_viewport = True
+    _PT[key_] = o.data
+    return o.data
+
+def bf_person(loc, rng, h=.5, bags=0, suitcase=False, rot_z=0.0):
+    me = person_mesh(rng, h, bags, suitcase)
+    o = bpy.data.objects.new("p", me); bpy.context.collection.objects.link(o)
+    o.location = loc; o.scale = (h, h, h); o.rotation_euler = (0, 0, rot_z)
+    return o
 
 def bob(o, amp=.025):
     """Μικρό «πήγαινε-έλα» σαν βήμα, με Noise πάνω στο z."""
@@ -68,28 +90,27 @@ def bf_building(side, y0, y1, h, rng, sign=None, floor_h=.95):
     if sign:
         rot = (math.radians(90), 0, math.radians(90 if side < 0 else -90))
         plane_img(T(sign), min(w - .5, 2.1), (min(w - .5, 2.1)) / 4, (xf + out * .09, cy, 1.78), rot=rot, emit=2.2, rough=.4)
-    # παράθυρα ορόφων με μπαλκονάκια
+    # παράθυρα, περβάζια, μπαλκόνια: ένα mesh ανά κτίριο
+    P = []
     nfl = int((h - 1.7) / floor_h)
     for f in range(nfl):
         z = 2.15 + f * floor_h
         nw = max(2, int(w / .75))
         for k in range(nw):
             y = y0 + (k + .5) * w / nw
-            lit = rng.random() < .55
-            m = mat("winL", "#FFC77A", emit="#FFB766", estr=3.2, rough=.3) if lit else mat("winD", "#1A2533", rough=.25)
-            box((.05, .32, .52), (xf + out * .02, y, z), m, bevel=0)
-            box((.08, .42, .06), (xf + out * .05, y, z + .32), mat("corn", "#F3EAD8", rough=.7), bevel=.01)
+            P.append(("cube", (xf + out * .02, y, z), (.05, .32, .52), 0 if rng.random() < .55 else 1))
+            P.append(("cube", (xf + out * .05, y, z + .32), (.08, .42, .06), 2))
         if f == 0:
-            box((.32, w - .3, .05), (xf + out * .16, cy, z - .32), mat("corn", "#F3EAD8", rough=.7), bevel=.01)
+            P.append(("cube", (xf + out * .16, cy, z - .32), (.32, w - .3, .05), 2))
             for k in range(int((w - .3) / .12)):
-                y = y0 + .2 + k * .12
-                box((.015, .015, .26), (xf + out * .3, y, z - .17), mat("rail", "#222222", rough=.4, metal=.5), bevel=0)
+                P.append(("cube", (xf + out * .3, y0 + .2 + k * .12, z - .17), (.015, .015, .26), 3))
+    if P:
+        mesh_obj("win", P, [mat("winL", "#FFC77A", emit="#FFB766", estr=3.2, rough=.3), mat("winD", "#1A2533", rough=.25), mat("corn", "#F3EAD8", rough=.7), mat("rail", "#222222", rough=.4, metal=.5)])
 
 def bf_street(rng, y0=-14, y1=14, signs=None):
     box((5.0, y1 - y0, .3), (0, (y0 + y1) / 2, -.15), mat("pave", "#9A948A", rough=.75), bevel=.02)
     # πλάκες
-    for y in range(int(y0), int(y1)):
-        box((4.2, .03, .02), (0, y + .5, .005), mat("joint", "#7E786F", rough=.9), bevel=0)
+    mesh_obj("joints", [("cube", (0, y + .5, .005), (4.2, .03, .02), 0) for y in range(int(y0), int(y1))], [mat("joint", "#7E786F", rough=.9)])
     box((12, y1 - y0 + 1, .6), (0, (y0 + y1) / 2, -.6), mat("plinth", "#2B1D14", rough=.4, coat=.6), bevel=.08)  # βάση μακέτας
     signs = signs or {}
     for side in (-1, 1):
@@ -104,11 +125,11 @@ def bf_street(rng, y0=-14, y1=14, signs=None):
     for y in (-6.5, 1.5, 9.5):
         plane_img(T("sign_bf.png"), 3.6, .8, (0, y, 4.2), emit=3.0)
         for sx in (-1, 1): cyl(.012, 1.0, (sx * 2.0, y, 4.2), mat("wire", "#222222"), verts=8)
+    B = []
     for y in (-10, -2.5, 5.5, 12.5):
-        pts = []
         for i in range(25):
-            t = i / 24; x = -2.2 + 4.4 * t; z = 4.9 - .55 * 4 * t * (1 - t)
-            sphere(.045, (x, y, z), mat("bulb", "#FFE7B0", emit="#FFC77A", estr=18))
+            t = i / 24; B.append(("ico", (-2.2 + 4.4 * t, y, 4.9 - .55 * 4 * t * (1 - t)), (.045, .045, .045), 0))
+    mesh_obj("bulbs", B, [mat("bulb", "#FFE7B0", emit="#FFC77A", estr=18)])
 
 def bf_crowd(rng, n, y0, y1, xs=(-1.8, 1.8), move=True, bags_p=.6, suit_p=.25, h=.5):
     ppl = []
@@ -254,8 +275,7 @@ def s_bf_plane():
     key(pl, "location", 1, (0, 0, 0), "SINE")
     key(pl, "location", N, (14, 0, 4.2), "SINE", "EASE_IN")
     key(pl, "rotation_euler", 1, (0, 0, 0)); key(pl, "rotation_euler", N, (0, math.radians(-12), 0))
-    for i in range(30):  # αστέρια/φώτα πόλης
-        sphere(.04, (_rnd.uniform(-14, 14), _rnd.uniform(6, 14), _rnd.uniform(-.8, .2)), mat("cityl", "#FFE0A0", emit="#FFC77A", estr=10))
+    mesh_obj("city", [("ico", (_rnd.uniform(-14, 14), _rnd.uniform(6, 14), _rnd.uniform(-.8, .2)), (.04, .04, .04), 0) for i in range(40)], [mat("cityl", "#FFE0A0", emit="#FFC77A", estr=10)])
     camera((2.5, -14, 3.0), (1.5, -12.5, 3.4), (0, 1.5, 2.0), lens=34, fstop=4.5)
 
 SCENES.update({"bf_aerial": s_bf_aerial, "bf_queue": s_bf_queue, "bf_israelis": s_bf_israelis, "bf_suitcase": s_bf_suitcase,
