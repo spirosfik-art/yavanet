@@ -31,16 +31,20 @@ const cleanFor = (lang, t) => !BAD[lang].test(t) && (!NEED[lang] || (t.match(NEE
 const valid = (a) => a && typeof a.title === "string" && typeof a.lead === "string" && Array.isArray(a.sections) && a.sections.length >= 3 && Array.isArray(a.faq);
 
 // Σειρά μοντέλων: αν το ένα είναι υπερφορτωμένο, δοκιμάζουμε το επόμενο
-const MODELS = (process.env.SF_MODELS || "gemini-flash-latest,gemini-2.5-flash,gemini-2.5-pro").split(",").map((x) => x.trim()).filter(Boolean);
+const MODELS = (process.env.SF_MODELS || "gemini-flash-latest,gemini-flash-lite-latest").split(",").map((x) => x.trim()).filter(Boolean);
 const MANUAL = readJSON(path.join(ROOT, "automation/sf-articles-manual.json"), []);
 const GAP_DAYS = Number(process.env.SF_GAP_DAYS || 6);
 async function write(topic, lang) {
   const src = topic.facts.join("\n") + "\nYear: " + new Date().getFullYear();
-  for (let attempt = 1; attempt <= 3; attempt++) {
+  for (let attempt = 1; attempt <= 6; attempt++) {
     let a;
-    process.env.GEMINI_MODEL = MODELS[(attempt - 1) % MODELS.length];
+    process.env.GEMINI_MODEL = MODELS[Math.floor((attempt - 1) / 2) % MODELS.length];
     try { a = parseJSON(await claude({ system: SYS(lang), prompt: JSON.stringify({ topic: topic.topic, facts: topic.facts }), maxTokens: 9000, temperature: 0.4 })); }
-    catch (e) { log(lang, "σφάλμα:", e.message.slice(0, 160), "(προσπάθεια", attempt + ")"); continue; }
+    catch (e) {
+      log(lang, "σφάλμα:", e.message.slice(0, 160), "(προσπάθεια", attempt + ")");
+      if (/όριο|429|quota|rate/i.test(e.message)) await new Promise((r) => setTimeout(r, 65000)); // όριο ανά λεπτό: περιμένουμε
+      continue;
+    }
     if (a && Array.isArray(a.faq)) a.faq = a.faq.map((f) => Array.isArray(f) ? f : [f && f.q, f && f.a]).filter((f) => f[0] && f[1]);
     if (!valid(a)) { log(lang, "μη έγκυρο JSON (προσπάθεια", attempt + ")"); continue; }
     if (!cleanFor(lang, allText(a))) { log(lang, "λάθος γράμματα/γλώσσα (προσπάθεια", attempt + ")"); continue; }
@@ -69,7 +73,7 @@ async function main() {
       const art = { slug: t.slug, date: new Date().toISOString().slice(0, 10) }; let ok = true;
       for (const lang of Object.keys(LANGS)) { const a = await write(t, lang); if (!a) { ok = false; break; } art[lang] = a; }
       if (!ok) { log("απέτυχε:", sl); continue; }
-      data.articles = [...data.articles.filter((a) => a.slug !== art.slug), art]; made.push(art); log("✓", sl);
+      data.articles = [...data.articles.filter((a) => a.slug !== art.slug), art]; made.push(art); log("✓", sl); await new Promise((r) => setTimeout(r, 30000));
     }
     if (!made.length || DRY) return;
     data.updated = new Date().toISOString(); writeJSON(OUT, data);
