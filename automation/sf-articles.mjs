@@ -4,12 +4,13 @@
 // Ο worker του sfproperties.gr το δημοσιεύει στα /odigoi/<slug>/, /en/guides/<slug>/, /he/guides/<slug>/.
 // node automation/sf-articles.mjs [--dry] [--slug=<slug>]
 import path from "node:path";
+import fs from "node:fs";
 import { ROOT, log, readJSON, writeJSON, hasAI, claude, parseJSON, missingNumbers, notifyOwner } from "./lib.mjs";
 
 const OUT = path.join(ROOT, "sf-data/articles.json");
 const TOPICS = readJSON(path.join(ROOT, "automation/sf-topics.json"), []);
 const DRY = process.argv.includes("--dry");
-const FORCE = (process.argv.find((a) => a.startsWith("--slug=")) || "").slice(7);
+let FORCE = (process.argv.find((a) => a.startsWith("--slug=")) || "").slice(7);
 const LANGS = { el: "Greek", en: "English", he: "Hebrew" };
 const KEY = "5f3e9a1c7b2d4e8fa6c0b19d2e7f4a63";
 
@@ -56,6 +57,7 @@ async function write(topic, lang) {
   return null;
 }
 
+async function main2(data) { FORCE = (process.argv.find((a) => a.startsWith("--slug=")) || "").slice(7); return multi(data); }
 async function main() {
   const data = readJSON(OUT, { articles: [] });
   data.articles = data.articles || [];
@@ -63,25 +65,17 @@ async function main() {
   let fresh = null;
   for (const m of MANUAL) if (!data.articles.some((a) => a.slug === m.slug)) { data.articles.push(m); fresh = m; }
   if (fresh && !FORCE) { await finish(data, fresh); return; }
+  // προτεραιότητα (άρθρα για την ίδια την εταιρεία): έως 2 την ημέρα, χωρίς να περιμένουμε τις 6 μέρες
+  if (!FORCE) {
+    let pri = []; try { pri = fs.readFileSync(path.join(ROOT, "automation/sf-priority.txt"), "utf8").split("\n").map((x) => x.trim()).filter(Boolean); } catch {}
+    const have = new Set(data.articles.map((a) => a.slug));
+    const next = pri.filter((x) => !have.has(x)).slice(0, 2);
+    if (next.length) { process.argv.push("--slug=" + next.join(",") + ","); return main2(data); }
+  }
   const last = data.articles.map((a) => a.date).sort().pop();
   if (!FORCE && last && (Date.now() - Date.parse(last + "T00:00:00Z")) / 864e5 < GAP_DAYS) { log("τελευταίο άρθρο", last, "→ το επόμενο σε", GAP_DAYS, "μέρες"); return; }
   const done = new Set(data.articles.map((a) => a.slug));
-  if (FORCE.includes(",")) { // πολλά θέματα σε μία εκτέλεση
-    const made = [];
-    for (const sl of FORCE.split(",").map((x) => x.trim()).filter(Boolean)) {
-      const t = TOPICS.find((x) => x.slug === sl); if (!t || !hasAI()) continue;
-      const art = { slug: t.slug, date: new Date().toISOString().slice(0, 10) }; let ok = true;
-      for (const lang of Object.keys(LANGS)) { const a = await write(t, lang); if (!a) { ok = false; break; } art[lang] = a; }
-      if (!ok) { log("απέτυχε:", sl); continue; }
-      data.articles = [...data.articles.filter((a) => a.slug !== art.slug), art]; made.push(art); log("✓", sl); await new Promise((r) => setTimeout(r, 30000));
-    }
-    if (!made.length || DRY) return;
-    data.updated = new Date().toISOString(); writeJSON(OUT, data);
-    const urls = made.flatMap((art) => [`/odigoi/${art.slug}/`, `/en/guides/${art.slug}/`, `/he/guides/${art.slug}/`]).map((p) => "https://sfproperties.gr" + p);
-    writeJSON(path.join(ROOT, "sf-data/last-article.json"), { slug: made.map((a) => a.slug).join(","), urls, key: KEY });
-    try { await notifyOwner(`📰 ${made.length} νέα άρθρα στο sfproperties.gr:\n${made.map((a) => a.el.title).join("\n")}`); } catch {}
-    return;
-  }
+  if (FORCE.includes(",")) return multi(data);
   const topic = FORCE ? TOPICS.find((t) => t.slug === FORCE) : TOPICS.find((t) => !done.has(t.slug));
   if (!topic) { log("δεν έμειναν θέματα – προσθέστε στο sf-topics.json"); try { await notifyOwner("📰 sfproperties.gr: τελείωσαν τα θέματα των άρθρων – χρειάζονται νέα στο sf-topics.json"); } catch {} return; }
   if (!hasAI()) { log("χωρίς AI key"); return; }
@@ -95,6 +89,22 @@ async function main() {
   if (DRY) { console.log(JSON.stringify(art, null, 2).slice(0, 4000)); return; }
   data.articles = [...data.articles.filter((a) => a.slug !== art.slug), art];
   await finish(data, art);
+}
+async function multi(data) {
+  const made = [];
+  for (const sl of FORCE.split(",").map((x) => x.trim()).filter(Boolean)) {
+    const t = TOPICS.find((x) => x.slug === sl); if (!t || !hasAI()) continue;
+    const art = { slug: t.slug, date: new Date().toISOString().slice(0, 10) }; let ok = true;
+    for (const lang of Object.keys(LANGS)) { const a = await write(t, lang); if (!a) { ok = false; break; } art[lang] = a; }
+    if (!ok) { log("απέτυχε:", sl); continue; }
+    data.articles = [...data.articles.filter((a) => a.slug !== art.slug), art]; made.push(art); log("✓", sl);
+    await new Promise((r) => setTimeout(r, 30000));
+  }
+  if (!made.length || DRY) return;
+  data.updated = new Date().toISOString(); writeJSON(OUT, data);
+  const urls = made.flatMap((art) => [`/odigoi/${art.slug}/`, `/en/guides/${art.slug}/`, `/he/guides/${art.slug}/`]).map((p) => "https://sfproperties.gr" + p);
+  writeJSON(path.join(ROOT, "sf-data/last-article.json"), { slug: made.map((a) => a.slug).join(","), urls, key: KEY });
+  try { await notifyOwner(`📰 ${made.length} νέα άρθρα στο sfproperties.gr:\n${made.map((a) => a.el.title).join("\n")}`); } catch {}
 }
 async function finish(data, art) {
   data.updated = new Date().toISOString();
