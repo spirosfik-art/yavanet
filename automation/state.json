@@ -1463,7 +1463,41 @@
     "7a7ddf0c0d21": 1796611340131,
     "8f44a9a60062": 1796611340131,
     "b772072a6391": 1796611340131,
-    "ab178ad672cb": 1796611340131
+    "ab178ad672cb": 1796611340131,
+    "c8eba9dbe36c": 1796629975959,
+    "7dfd12f6d51c": 1796629975959,
+    "bb452d4edbb8": 1796629975959,
+    "0d3852636b76": 1796629975959,
+    "509c1ef4ceca": 1796629975959,
+    "449698990cf8": 1796629975959,
+    "59ad169702ce": 1796629975959,
+    "2b5baa9b1ed6": 1796629975959,
+    "594847925aef": 1796629975959,
+    "58ec616e142d": 1796629975959,
+    "eb9692436263": 1796629975959,
+    "287cc90cbb58": 1796629975959,
+    "fa1dc39ea867": 1796629975959,
+    "31a8311883aa": 1796629975959,
+    "9cc2151005c8": 1796629975959,
+    "10ef2817a97b": 1796629975959,
+    "9d4974a35c1e": 1796629975959,
+    "5724e41c089c": 1796629975959,
+    "d2ed263547ef": 1796629975959,
+    "a30103d3102d": 1796629975959,
+    "620821388d86": 1796629975959,
+    "bbbc4263cc37": 1796629975959,
+    "57c1dffed710": 1796629975959,
+    "af96dc7e2249": 1796629975959,
+    "656636b6e6d5": 1796629975959,
+    "8d5f6a58808f": 1796629975959,
+    "3af2bd557d5b": 1796629975959,
+    "55a8dbbc18fe": 1796629975959,
+    "c0302b296fa8": 1796629975959,
+    "c1b43eddfa8a": 1796629975959,
+    "d01a98c08367": 1796629975959,
+    "5d487deb8a6f": 1796629975959,
+    "532cdcca223a": 1796629975959,
+    "3794647f5041": 1796629975959
   },
   "pending": {},
   "sourceStatus": {
@@ -1475,12 +1509,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-07T02:42:07.836Z",
+      "at": "2026-12-07T07:52:44.282Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-07T02:42:08.497Z",
+      "at": "2026-12-07T07:52:45.070Z",
       "items": 5
     },
     "civilprotection": {
@@ -1491,27 +1525,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-07T02:42:10.023Z",
+      "at": "2026-12-07T07:52:46.430Z",
       "items": 1
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-07T02:42:10.226Z",
+      "at": "2026-12-07T07:52:46.560Z",
       "items": 3
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-07T02:42:11.556Z",
+      "at": "2026-12-07T07:52:47.810Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-07T02:42:12.226Z",
-      "items": 3
+      "at": "2026-12-07T07:52:48.844Z",
+      "items": 5
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-07T02:42:12.788Z",
+      "at": "2026-12-07T07:52:49.621Z",
       "items": 10
     },
     "toi-greece": {
@@ -1522,23 +1556,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-07T02:42:13.320Z",
+      "at": "2026-12-07T07:52:50.242Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-07T02:42:13.648Z",
+      "at": "2026-12-07T07:52:50.481Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-07T02:42:14.305Z",
+      "at": "2026-12-07T07:52:51.362Z",
       "items": 7
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-07T02:42:14.504Z",
-      "items": 3
+      "at": "2026-12-07T07:52:51.577Z",
+      "items": 2
     },
     "ynet-greece": {
       "ok": true,
@@ -1547,12 +1581,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-07T02:42:09.101Z",
+      "at": "2026-12-07T07:52:45.456Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-07T02:42:15.138Z",
+      "at": "2026-12-07T07:52:52.384Z",
       "items": 0
     },
     "hcg": {
@@ -1563,33 +1597,33 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-07T02:42:17.506Z",
-      "items": 2
+      "at": "2026-12-07T07:52:53.969Z",
+      "items": 1
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-07T02:42:17.767Z",
-      "items": 5
+      "at": "2026-12-07T07:52:54.162Z",
+      "items": 4
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-07T02:42:17.950Z",
+      "at": "2026-12-07T07:52:54.292Z",
       "items": 4
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-07T02:42:18.166Z",
-      "items": 6
+      "at": "2026-12-07T07:52:54.445Z",
+      "items": 7
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-07T02:42:18.503Z",
+      "at": "2026-12-07T07:52:54.760Z",
       "items": 13
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-07T02:42:18.868Z",
-      "items": 5
+      "at": "2026-12-07T07:52:55.081Z",
+      "items": 8
     }
   },
   "tgOffset": 829774786,
@@ -1918,24 +1952,40 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-07T02:42:20.131Z",
-    "considered": 14,
-    "picked": 2,
+    "at": "2026-12-07T07:52:55.959Z",
+    "considered": 34,
+    "picked": 0,
     "items": [
-      "· gct | Greece Pays Heating Allowance Advance Before Christmas, Keeps Fuel Subsidies",
-      "· ert | Κατερίνη: Χωρίς τις αισθήσεις του εντοπίστηκε άνδρας κατά την κατάσβεση πυρκαγιάς σε κατοι",
-      "· gct | Saint Ambrose, Bishop of Milan Commemorated on December 7",
-      "✓ ert | Δωρεάν στο διαδίκτυο το ντοκιμαντέρ «NAZA» για τον πόλεμο στη Γάζα",
-      "· gct | Inside Thessaloniki’s Hamza Bey Mosque, Where History Meets Art",
-      "· gct | PPC Blows Up Amyntaio Power Station Towers to Clear Site",
-      "· gct | Police Arrest Four Over AI Car-Sale Fraud Worth €583,685",
-      "· gct | Chevron Seismic Surveys Begin Mapping What Lies Beneath the Ionian",
-      "✓ gct | Tyche Bulla: Hellenistic Seal of Greek Goddess Found in Jerusalem",
-      "· gct | Ancient Greek Babies Ate Solid Food at Three Months",
-      "· gct | TEREZA: A Musical Journey Between Two Worlds",
-      "· gct | Russians Develop Brain-Controlled Pigeon Bio-Drones",
-      "· gct | Japan Builds Its Strongest Air Force Since World War II",
-      "· gct | Taiwan Appoints New Diplomats to Greece and Turkey"
+      "· gct | One-Year-Old Baby Girl Dies After Cocaine Exposure",
+      "· naftemporiki | Η Wall Street δεν κοιμάται πια: Η ιστορική αλλαγή που ανατρέπει τους κανόνες του παγκόσμιο",
+      "· ert | Τζιτζικώστας: Παρουσιάζει την πρώτη ενιαία πολιτική της ΕΕ για τον Τουρισμό",
+      "· gct | UN Seeks $37 Billion to Deliver Aid to 148 Million People",
+      "· gct | Greek EU Commissioner Unveils Europe’s First Ever Tourism Policy",
+      "· ingr | Ισραήλ: Ο Άιζενκοτ προχωρά στον σχηματισμό κυβέρνησης μειοψηφίας – Το φλέρτ με τους υπερορ",
+      "· ert | Κατερίνη: Χωρίς τις αισθήσεις του 62χρονος μετά από πυρκαγιά σε διαμέρισμα",
+      "· gn-iefimerida | Ο Απόστολος Τζιτζικώστας θα παρουσιάσει την πρώτη ευρωπαϊκή πολιτική για τον τουρισμό -Θα ",
+      "· naftemporiki | Την πρώτη ευρωπαϊκή πολιτική για τον τουρισμό παρουσιάζει σήμερα ο Απ. Τζιτζικώστας",
+      "· ert | Κίνα: Δοκιμάστηκε σε σεισμόπληκτη περιοχή έντομο-«cyborg» με κάμερα στην πλάτη για τον εντ",
+      "· gn-iefimerida | Ισραήλ: Ο Άιζενκοτ ετοιμάζεται να βάλει τέλος στην εποχή Νετανιάχου -Σχηματίζει κυβέρνηση ",
+      "· ert | Πτήση MH370: Ξανάρχισαν οι έρευνες για το χαμένο αεροσκάφος της Malaysia Airlines, 12 χρόν",
+      "· ingr | Νέο (;) ελπιδοφόρο κοίτασμα με υδρογονάνθρακες στο Ιόνιο",
+      "· gn-kathimerini | Δημοψήφισμα στη Σλοβενία: Οι πολίτες απέρριψαν αμφιλεγόμενο νομοσχέδιο - Kathimerini",
+      "· gn-iefimerida | Κατερίνη: Χωρίς τις αισθήσεις του ανασύρθηκε 62χρονος έπειτα από φωτιά σε διαμέρισμα -Απεγ",
+      "· gct | The Beautiful Greek Spy Who Fooled The Nazis",
+      "· gn-kathimerini | Κατερίνη: Χωρίς τις αισθήσεις του ανασύρθηκε 62χρονος έπειτα από πυρκαγιά σε διαμέρισμα - ",
+      "· gct | European Arms Makers Drive Record Global Weapons Revenues",
+      "· ingr | Καιρός: Στην «κατάψυξη» η χώρα με θερμοκρασίες έως -10: Χιονοπτώσεις στα ορεινά της Αττική",
+      "· gct | “Vre Melachrinaki” Singer Xanthi Peraki Passed Away",
+      "· ingr | Έρευνα ΕΚΤ: Η ακρίβεια του 2026 επηρέασε τις διακοπές των Ευρωπαίων",
+      "· gct | Greek Scientists Make Unusual Discovery at Santorini Volcano",
+      "· ert | Ισραήλ: Ο Άιζενκοτ ετοιμάζεται να εκτοπίσει τον Νετανιάχου, αλλά οι προκλήσεις παραμένουν ",
+      "· gct | Greece Faces €24 Billion in Climate Damage from Flooding",
+      "· ingr | Η αναζήτηση για την μοιραία πτήση της Malaysia Airlines ξανάρχισε 12 χρόνια μετά την εξαφά",
+      "· gct | Renowned Greek Biologist Warns About Antibiotic Resistance",
+      "· gct | US Stocks Now Trade 23 Hours a Day, Reaching Into the Greek Morning",
+      "· gct | Pieria Promotes Tourism Opportunities in Turkey",
+      "· gct | Greek Power Corporation Acquires Romanian Energy Companies",
+      "· ingr | Κατερίνη: Χωρίς τις αισθήσεις του ανασύρθηκε 62χρονος κατά την κατάσβεση πυρκαγιάς σε διαμ"
     ]
   },
   "evergreenDone": [
