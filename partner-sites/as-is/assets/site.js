@@ -47,6 +47,9 @@
     e.preventDefault();var u=new URL(a.href),web=a.href;
     location.href='whatsapp://send?phone='+u.pathname.slice(1)+'&text='+encodeURIComponent(u.searchParams.get('text')||'');
     setTimeout(function(){if(!d.hidden)location.href=web},1200)})});
+  // direct booking clicks (Guesty)
+  d.querySelectorAll('[data-book]').forEach(function(a){a.addEventListener('click',function(){ping('book-'+a.getAttribute('data-book'))})});
+  var gw=d.querySelector('[data-book-search]');if(gw){var sent=0;gw.addEventListener('click',function(e){var b=e.target.closest('button');if(b&&/search|חיפוש|availability/i.test(b.textContent+' '+(b.getAttribute('aria-label')||''))&&!sent){sent=1;ping('book-search');setTimeout(function(){sent=0},4000)}},true)}
   // form
   var f=d.getElementById('lead');
   if(f){var out=d.getElementById('out');f.addEventListener('submit',function(e){
