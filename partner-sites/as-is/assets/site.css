@@ -295,3 +295,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:300;margin:0;text-wrap:balance;let
 .tags{list-style:none;padding:0;margin:20px 0 30px;display:flex;flex-wrap:wrap;gap:8px}
 .tags li{font:300 14px var(--sans);padding:7px 14px;border:1px solid var(--line);border-radius:999px}
 @media (max-width:860px){.stays-list .stay{grid-template-columns:1fr}.stays-list .stay.rev .gal{order:0}.g-main img{aspect-ratio:4/3}.gal{grid-template-columns:1fr}.g-side{grid-template-rows:none;grid-template-columns:1fr 1fr}.g-side img{aspect-ratio:1}.facts li{padding:10px 12px}}
+.mark{flex:none;white-space:nowrap}
+html[lang=en] .nav{gap:clamp(14px,1.5vw,26px)}
+@media (max-width:1340px){html[lang=en] .nav{display:none}html[lang=en] .burger{display:block}}
+@media (max-width:1180px){html[lang=he] .nav{display:none}html[lang=he] .burger{display:block}}
