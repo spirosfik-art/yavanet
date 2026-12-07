@@ -312,3 +312,18 @@ html[lang=en] .nav{gap:clamp(14px,1.5vw,26px)}
 .nav a{font-size:17px}
 @media (max-width:1460px){html[lang=en] .nav{display:none}html[lang=en] .burger{display:block}}
 @media (max-width:1260px){html[lang=he] .nav{display:none}html[lang=he] .burger{display:block}}
+/* bigger header (Dec 2026) */
+.top .wrap{min-height:92px}
+.mark b{font-size:32px}
+.mark span{font-size:11px;margin-top:7px}
+.nav a{font-size:18.5px}
+.lang{font-size:16px;padding:8px 18px}
+@media (max-width:1580px){html[lang=en] .nav{display:none}html[lang=en] .burger{display:block}}
+@media (max-width:1360px){html[lang=he] .nav{display:none}html[lang=he] .burger{display:block}}
+@media (max-width:1040px){.mark b{font-size:27px}.mark span{font-size:10px}.top .wrap{min-height:80px}}
+html[lang=en] .nav{gap:clamp(12px,1.25vw,24px)}
+@media (max-width:1700px){html[lang=en] .nav{display:none}html[lang=en] .burger{display:block}}
+/* when the menu collapses, keep the gold booking button visible in the header */
+@media (min-width:700px) and (max-width:1700px){html[lang=en] .nav{display:flex}html[lang=en] .nav a:not(.hi){display:none}}
+@media (min-width:700px) and (max-width:1360px){html[lang=he] .nav{display:flex}html[lang=he] .nav a:not(.hi){display:none}}
+@media (min-width:700px) and (max-width:1040px){.nav{display:flex!important}.nav a:not(.hi){display:none}.nav a.hi{font-size:16px;padding:7px 15px}}
