@@ -19,26 +19,6 @@
     "e4aa31c00218": 1798268738798,
     "c6b22e818571": 1799025881565,
     "d18f8b989441": 1799100415872,
-    "8ffff86da295": 1795394795949,
-    "ac529d97c527": 1795394795949,
-    "d4ac27b81d6f": 1795394795949,
-    "e52f33781876": 1795394795949,
-    "9813daf536bd": 1795394795949,
-    "c0c65269785d": 1795398102322,
-    "e9091fadece5": 1795398102322,
-    "73852436bf51": 1795398102322,
-    "9217872ce7a8": 1795398102322,
-    "29f63d66b129": 1795398102322,
-    "cb24f8b5a59e": 1795398102322,
-    "0dde0f905d82": 1795398102322,
-    "cf03fd443886": 1795398102322,
-    "29fc8871246a": 1795398102322,
-    "5674d9eb59d1": 1795398102322,
-    "d866876818b2": 1795398102322,
-    "a08c1d24dbd1": 1795398102322,
-    "87ecdd94eed4": 1795398102322,
-    "07e7bb8ecff8": 1795398102322,
-    "f3748d286419": 1795398102322,
     "564ce37cea24": 1795424167354,
     "f29c85cc531f": 1795424167354,
     "dc6b17a6e30c": 1795424167354,
@@ -1469,7 +1449,21 @@
     "b198ba3713fd": 1796598946321,
     "6bac028dc842": 1796598946321,
     "c3d64360f3b0": 1796598946321,
-    "f13fb00a3e15": 1796598946321
+    "f13fb00a3e15": 1796598946321,
+    "bfcc3b5dce91": 1796611340131,
+    "2c7ed8440afe": 1796611340131,
+    "009bcb10e389": 1796611340131,
+    "5ff34f8725de": 1796611340131,
+    "f8d02e0a7108": 1796611340131,
+    "594f0193bacd": 1796611340131,
+    "e88f02543cb4": 1796611340131,
+    "8a010f12b257": 1796611340131,
+    "500e916d8246": 1796611340131,
+    "2b4a79b3d1c2": 1796611340131,
+    "7a7ddf0c0d21": 1796611340131,
+    "8f44a9a60062": 1796611340131,
+    "b772072a6391": 1796611340131,
+    "ab178ad672cb": 1796611340131
   },
   "pending": {},
   "sourceStatus": {
@@ -1481,12 +1475,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-06T23:15:35.363Z",
-      "items": 0
+      "at": "2026-12-07T02:42:07.836Z",
+      "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-06T23:15:36.085Z",
+      "at": "2026-12-07T02:42:08.497Z",
       "items": 5
     },
     "civilprotection": {
@@ -1497,27 +1491,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-06T23:15:37.583Z",
+      "at": "2026-12-07T02:42:10.023Z",
       "items": 1
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-06T23:15:37.938Z",
+      "at": "2026-12-07T02:42:10.226Z",
       "items": 3
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-06T23:15:39.468Z",
+      "at": "2026-12-07T02:42:11.556Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-06T23:15:40.469Z",
-      "items": 2
+      "at": "2026-12-07T02:42:12.226Z",
+      "items": 3
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-06T23:15:40.988Z",
+      "at": "2026-12-07T02:42:12.788Z",
       "items": 10
     },
     "toi-greece": {
@@ -1528,22 +1522,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-06T23:15:41.625Z",
+      "at": "2026-12-07T02:42:13.320Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-06T23:15:41.733Z",
+      "at": "2026-12-07T02:42:13.648Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-06T23:15:41.939Z",
-      "items": 8
+      "at": "2026-12-07T02:42:14.305Z",
+      "items": 7
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-06T23:15:42.165Z",
+      "at": "2026-12-07T02:42:14.504Z",
       "items": 3
     },
     "ynet-greece": {
@@ -1553,12 +1547,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-06T23:15:36.608Z",
+      "at": "2026-12-07T02:42:09.101Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-06T23:15:42.819Z",
+      "at": "2026-12-07T02:42:15.138Z",
       "items": 0
     },
     "hcg": {
@@ -1569,42 +1563,56 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-06T23:15:44.166Z",
+      "at": "2026-12-07T02:42:17.506Z",
       "items": 2
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-06T23:15:44.354Z",
+      "at": "2026-12-07T02:42:17.767Z",
       "items": 5
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-06T23:15:44.500Z",
+      "at": "2026-12-07T02:42:17.950Z",
       "items": 4
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-06T23:15:44.733Z",
+      "at": "2026-12-07T02:42:18.166Z",
       "items": 6
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-06T23:15:45.026Z",
+      "at": "2026-12-07T02:42:18.503Z",
       "items": 13
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-06T23:15:45.426Z",
+      "at": "2026-12-07T02:42:18.868Z",
       "items": 5
     }
   },
   "tgOffset": 829774786,
   "today": {
     "date": "2026-12-07",
-    "count": 0,
-    "published": [],
-    "rejected": [],
-    "errors": []
+    "count": 1,
+    "published": [
+      {
+        "slug": "ancient-greek-seal-tyche-jerusalem",
+        "title": "Ancient Greek Seal of Goddess Tyche Discovered in Jerusalem",
+        "at": "2026-12-07T04:43:00+02:00",
+        "section": "jewish-greece"
+      }
+    ],
+    "rejected": [
+      {
+        "title": "Δωρεάν στο διαδίκτυο το ντοκιμαντέρ «NAZA» για τον πόλεμο στη Γάζα",
+        "reason": "Rule 12 violation: The article is categorized under 'Israelis in Greece' (implied by the focus on Greece in the tags/metadata and prompts for Yavanet), but this story is about an Israeli-produced documentary premiering globally on the Guardian website. It does not happen in Greece, does not involve ",
+        "at": "2026-12-07T02:42:45.145Z"
+      }
+    ],
+    "errors": [],
+    "fb": []
   },
   "history": [
     {
@@ -1910,27 +1918,24 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-06T23:15:46.321Z",
-    "considered": 17,
-    "picked": 0,
+    "at": "2026-12-07T02:42:20.131Z",
+    "considered": 14,
+    "picked": 2,
     "items": [
-      "· gct | Archaeologists In Romania Uncover 2000-Year-Old Greek Tomb",
-      "· gct | Turkish Golden Visa Permits in Greece Almost Double in a Year",
-      "· gct | Greek Orthodox Churches in Hungary and Their Legacy",
-      "· gct | Greek Farmers Set January Blockades but Accept Mitsotakis Talks",
-      "· gct | Greece Draws Ukraine, Hungary in Euro 2028 Qualifiers",
-      "· gct | Badosa Takes Fresh Swipe at Tsitsipas: “He Doesn’t Even Know What He’s Saying”",
-      "· gct | Greece Plans Next-Generation Submarines and Drone Carriers",
-      "· gct | Police Detain Dozens at Grigoropoulos Marches in Athens, Thessaloniki",
-      "· ingr | Ισημερινός: Πέντε παιδιά έχασαν τη ζωή τους λόγω κατολισθήσεων και πλημμύρας",
-      "· gct | Greek President Meets King Abdullah Ahead of Conference",
-      "· gct | Greek Energy Minister In New York for Talks with Major Investors",
-      "· gct | Three Women Hospitalised Within Six Days Of Botox Treatment",
-      "· gct | Nick Kyrgios Denies Allegations of Abuse at Caribbean Charity Event",
-      "· gct | Greek Authorities Seize 8,000 Fake Luxury Fashion Items",
-      "· gct | Greek Economy Forecast to Outgrow Eurozone in 2027",
-      "· gn-kathimerini | Ισραήλ: Ο Αϊζενκοτ προτίθεται να σχηματίσει κυβέρνηση μειοψηφίας - Kathimerini",
-      "· ert | Θεσσαλονίκη: Ένταση μετά το τέλος της πορείας για την επέτειο της δολοφονίας Γρηγορόπουλου"
+      "· gct | Greece Pays Heating Allowance Advance Before Christmas, Keeps Fuel Subsidies",
+      "· ert | Κατερίνη: Χωρίς τις αισθήσεις του εντοπίστηκε άνδρας κατά την κατάσβεση πυρκαγιάς σε κατοι",
+      "· gct | Saint Ambrose, Bishop of Milan Commemorated on December 7",
+      "✓ ert | Δωρεάν στο διαδίκτυο το ντοκιμαντέρ «NAZA» για τον πόλεμο στη Γάζα",
+      "· gct | Inside Thessaloniki’s Hamza Bey Mosque, Where History Meets Art",
+      "· gct | PPC Blows Up Amyntaio Power Station Towers to Clear Site",
+      "· gct | Police Arrest Four Over AI Car-Sale Fraud Worth €583,685",
+      "· gct | Chevron Seismic Surveys Begin Mapping What Lies Beneath the Ionian",
+      "✓ gct | Tyche Bulla: Hellenistic Seal of Greek Goddess Found in Jerusalem",
+      "· gct | Ancient Greek Babies Ate Solid Food at Three Months",
+      "· gct | TEREZA: A Musical Journey Between Two Worlds",
+      "· gct | Russians Develop Brain-Controlled Pigeon Bio-Drones",
+      "· gct | Japan Builds Its Strongest Air Force Since World War II",
+      "· gct | Taiwan Appoints New Diplomats to Greece and Turkey"
     ]
   },
   "evergreenDone": [
