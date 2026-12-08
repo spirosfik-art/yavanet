@@ -356,3 +356,5 @@ html[lang=en] .nav{gap:clamp(12px,1.25vw,24px)}
 .amap img{max-width:none!important;max-height:none!important}
 .am-lab span,.am-title{direction:rtl}
 html[lang=en] .am-lab span,html[lang=en] .am-title{direction:ltr}
+.hero{padding-top:120px;box-sizing:border-box}
+@media (max-width:1040px){.hero{padding-top:104px}}
