@@ -30,12 +30,12 @@
   (function(){
     var g=d.querySelector('.gwin');if(!g)return;
     var Q=(g.getAttribute('data-q')||'').split('|').map(function(x){return x.split('~')}),i=0,qe=g.querySelector('.gw-q'),ne=g.querySelector('.gw-n');
-    setTimeout(function(){g.classList.add('open')},2400);
+    setTimeout(function(){g.classList.add('open')},1600);
     if(rm||Q.length<2)return;
     setInterval(function(){
       g.classList.remove('open');
-      setTimeout(function(){i=(i+1)%Q.length;qe.textContent='“'+Q[i][0]+'”';ne.textContent='— '+Q[i][1];g.classList.add('open')},1300);
-    },8000);
+      setTimeout(function(){i=(i+1)%Q.length;qe.textContent='“'+Q[i][0]+'”';ne.textContent='— '+Q[i][1];g.classList.add('open')},750);
+    },4500);
     g.addEventListener('mouseenter',function(){g.classList.add('open')});
   })();
   // header
