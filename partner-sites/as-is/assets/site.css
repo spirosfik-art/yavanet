@@ -387,3 +387,4 @@ html.intro-on,html.intro-on body{overflow:hidden}
 .hero:not(.short) h1{font-size:clamp(42px,6.6vw,108px)}
 .top:not(.solid) .mark img{filter:drop-shadow(0 1px 3px rgba(0,0,0,.55)) drop-shadow(0 0 10px rgba(0,0,0,.25))}
 .top.solid .mark img{filter:none}
+.intro-sound{position:absolute;bottom:calc(28px + env(safe-area-inset-bottom,0px));inset-inline-start:28px;background:var(--brass);color:#fff;border:0;border-radius:999px;padding:11px 22px;font:500 15px var(--sans);cursor:pointer;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);animation:hiGlow 2s ease-out infinite}

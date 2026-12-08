@@ -2,20 +2,28 @@
   var d=document,EN=d.documentElement.lang==='en',rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
   var live=/(^|\.)as-is\.gr$|\.pages\.dev$/.test(location.hostname);
 
-  // intro film: plays once per visit when the site opens
+  // intro film: plays once per visit when the site opens (with music when the browser allows)
   (function(){
     var seen=false;try{seen=sessionStorage.getItem('asis_intro')==='1'}catch(e){}
     if(seen||rm||/[?&]nointro/.test(location.search))return;
     try{sessionStorage.setItem('asis_intro','1')}catch(e){}
     var o=d.createElement('div');o.className='intro-film';o.setAttribute('role','presentation');
-    o.innerHTML='<video src="/video/as-is-logo.mp4" poster="/video/as-is-logo.jpg" autoplay muted playsinline preload="auto"></video><button type="button" class="intro-skip">'+(EN?'Skip':'דלג')+' →</button>';
+    o.innerHTML='<video src="/video/as-is-intro.mp4" poster="/video/as-is-logo.jpg" playsinline preload="auto"></video>'+
+      '<button type="button" class="intro-sound" hidden>🔊 '+(EN?'Tap for sound':'הפעילו צליל')+'</button>'+
+      '<button type="button" class="intro-skip">'+(EN?'Skip':'דלג')+' →</button>';
     d.body.appendChild(o);d.documentElement.classList.add('intro-on');
-    var v=o.querySelector('video'),done=false;
-    function close(){if(done)return;done=true;o.classList.add('out');d.documentElement.classList.remove('intro-on');setTimeout(function(){o.remove()},900)}
-    o.addEventListener('click',close);
+    var v=o.querySelector('video'),snd=o.querySelector('.intro-sound'),done=false,t;
+    function close(){if(done)return;done=true;clearTimeout(t);o.classList.add('out');d.documentElement.classList.remove('intro-on');
+      var vol=v.volume,f=setInterval(function(){vol=Math.max(0,vol-.1);v.volume=vol;if(vol<=0){clearInterval(f);v.pause()}},80);
+      setTimeout(function(){o.remove()},1000)}
+    function arm(ms){clearTimeout(t);t=setTimeout(close,ms)}
+    o.addEventListener('click',function(e){if(e.target===snd)return;close()});
+    snd.addEventListener('click',function(e){e.stopPropagation();v.muted=false;v.volume=1;v.currentTime=Math.min(v.currentTime,1);v.play();snd.hidden=true;arm(11000)});
     v.addEventListener('ended',close);v.addEventListener('error',close);
-    setTimeout(close,6500);
-    var p=v.play();if(p&&p.catch)p.catch(function(){setTimeout(close,2500)});
+    v.muted=false;v.volume=1;
+    var p=v.play();
+    if(p&&p.then){p.then(function(){arm(11000)}).catch(function(){v.muted=true;v.play().then(function(){snd.hidden=false;arm(7000)}).catch(function(){setTimeout(close,2500)})})}
+    else arm(11000);
   })();
   // header
   var top=d.querySelector('.top');
