@@ -348,3 +348,4 @@ html[lang=en] .nav{gap:clamp(12px,1.25vw,24px)}
 .amap .leaflet-control-attribution{font-size:10px;background:rgba(255,255,255,.7)}
 .amap .leaflet-tile-pane{filter:sepia(.4) saturate(1.15) contrast(1.35) brightness(.9)}
 .am-lab span{font-size:14px;font-weight:600}
+.amap .leaflet-tile-pane{filter:grayscale(1) sepia(.32) contrast(.92) brightness(1.08)}
