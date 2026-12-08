@@ -25,6 +25,19 @@
     if(p&&p.then){p.then(function(){arm(11000)}).catch(function(){v.muted=true;v.play().then(function(){snd.hidden=false;arm(7000)}).catch(function(){setTimeout(close,2500)})})}
     else arm(11000);
   })();
+
+  // Greek window with rotating client quotes (hero)
+  (function(){
+    var g=d.querySelector('.gwin');if(!g)return;
+    var Q=(g.getAttribute('data-q')||'').split('|').map(function(x){return x.split('~')}),i=0,qe=g.querySelector('.gw-q'),ne=g.querySelector('.gw-n');
+    setTimeout(function(){g.classList.add('open')},2400);
+    if(rm||Q.length<2)return;
+    setInterval(function(){
+      g.classList.remove('open');
+      setTimeout(function(){i=(i+1)%Q.length;qe.textContent='“'+Q[i][0]+'”';ne.textContent='— '+Q[i][1];g.classList.add('open')},1300);
+    },8000);
+    g.addEventListener('mouseenter',function(){g.classList.add('open')});
+  })();
   // header
   var top=d.querySelector('.top');
   var fl=d.querySelector('.float');function onS(){if(fl)fl.classList.toggle('off',scrollY<500);if(top&&!d.body.classList.contains('plain'))top.classList.toggle('solid',scrollY>60)}
