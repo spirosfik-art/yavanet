@@ -1,0 +1,56 @@
+{
+  "slug": "covid-variant-perijove-greece-december-2026",
+  "section": "israelis",
+  "publishedAt": "2026-12-08T03:54:01+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": "Greece",
+  "sources": [
+    {
+      "name": "Greek City Times",
+      "url": "https://greekcitytimes.com/2026/12/08/perijove-pj21-covid-variant-what-to-know-greece/"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/208512/pexels-photo-208512.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Close-up of various pills in blister packs showcasing medical and healthcare themes.",
+    "credit": "Photo: Pixabay / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/20-mg-label-blister-pack-208512/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "נגיף הקורונה ביוון: וריאנט חדש במעקב לקראת החורף",
+    "dek": "ארגון הבריאות העולמי עוקב אחר וריאנט חדש של נגיף הקורונה, בעוד הרשויות ביוון מדווחות על עלייה בתחלואת שפעת וקורונה.",
+    "tldr": [
+      "ארגון הבריאות העולמי עוקב אחר וריאנט חדש בשם PJ.2.1.",
+      "הרשויות ביוון טרם אישרו רשמית את הימצאות הוריאנט החדש במדינה.",
+      "דווח על עלייה באשפוזי קורונה ושפעת וביקוש לחיסונים."
+    ],
+    "means": "מה זה אומר עבורכם: מי שטס ליוון או מתכנן שהייה במדינה מתבקש להתעדכן בהנחיות המקומיות של ארגון הבריאות הלאומי (EODY) ולהתייעץ עם רופא או רוקח במקרה של תסמינים.",
+    "body": "ארגון הבריאות העולמי (WHO) מדווח על מעקב אחר וריאנט חדש של נגיף הקורונה בשם PJ.2.1, המכונה גם \"פריג'וב\". לפי נתוני הארגון, הווריאנט מאופיין במספר שינויים גנטיים, אך הסיכון הבריאותי הגלובלי המוערך עד כה מוגדר כנמוך, ואין נכון לעכשיו עדות לכך שהוא גורם למחלה קשה יותר ממקורות קודמים. ביוון, ארגון הבריאות הלאומי (EODY) טרם אישר רשמית את הימצאות הוריאנט החדש במדינה, אך הדו\"חות האחרונים שלו מצביעים על עלייה בתחלואה הכללית. בשבוע המסוקר נרשמו ביוון 244 אשפוזי קורונה ו-145 אשפוזי שפעת, לצד מספר מקרי פטירה. בנוסף, נרשם ביקוש ער לחיסוני שפעת בבתי המרקחת במדינה. הרשויות ביוון ממליצות לאוכלוסיות בסיכון ולבני 75 ומעלה להתחסן בהתאם לתוכנית החיסונים הלאומית, ולפנות לקבלת ייעוץ רפואי במקרה של הופעת תסמינים."
+  },
+  "en": {
+    "title": "COVID-19 in Greece: New Variant Monitored as Winter Cases Rise",
+    "dek": "The WHO is monitoring a new COVID-19 variant while Greek health authorities report rising hospital admissions for flu and COVID.",
+    "tldr": [
+      "The WHO is monitoring a new COVID-19 variant named PJ.2.1.",
+      "Greek health authorities have not officially confirmed the new variant locally.",
+      "EODY reports an increase in COVID and flu hospital admissions."
+    ],
+    "means": "What this means for you: Travelers and residents in Greece should follow local health guidelines from EODY and consult a doctor or pharmacist if symptoms appear.",
+    "body": "The World Health Organization is monitoring a new COVID-19 variant designated PJ.2.1 and nicknamed \"Perijove\". According to the WHO, the global public health risk is currently assessed as low, with no evidence that the variant causes more severe illness. Greek health authorities have not officially confirmed the detection of PJ.2.1 within the country. However, the latest weekly report from the National Public Health Organization (EODY) notes an increase in both COVID and flu cases, recording 244 new COVID hospital admissions and 145 flu admissions in the past week. Pharmacies have also experienced high demand for flu vaccines. EODY recommends vaccination for high-risk groups and individuals aged 75 and over, advising anyone with symptoms to consult a medical professional."
+  },
+  "meta": {
+    "itemId": "a8133428e445",
+    "imageQuery": "medical health greece",
+    "sourceHash": "cad69992e7a7",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-08T01:54:02.077Z",
+    "official": false
+  }
+}
