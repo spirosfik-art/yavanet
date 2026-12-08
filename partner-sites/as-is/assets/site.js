@@ -1,6 +1,22 @@
 (function(){
   var d=document,EN=d.documentElement.lang==='en',rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
   var live=/(^|\.)as-is\.gr$|\.pages\.dev$/.test(location.hostname);
+
+  // intro film: plays once per visit when the site opens
+  (function(){
+    var seen=false;try{seen=sessionStorage.getItem('asis_intro')==='1'}catch(e){}
+    if(seen||rm||/[?&]nointro/.test(location.search))return;
+    try{sessionStorage.setItem('asis_intro','1')}catch(e){}
+    var o=d.createElement('div');o.className='intro-film';o.setAttribute('role','presentation');
+    o.innerHTML='<video src="/video/as-is-logo.mp4" poster="/video/as-is-logo.jpg" autoplay muted playsinline preload="auto"></video><button type="button" class="intro-skip">'+(EN?'Skip':'דלג')+' →</button>';
+    d.body.appendChild(o);d.documentElement.classList.add('intro-on');
+    var v=o.querySelector('video'),done=false;
+    function close(){if(done)return;done=true;o.classList.add('out');d.documentElement.classList.remove('intro-on');setTimeout(function(){o.remove()},900)}
+    o.addEventListener('click',close);
+    v.addEventListener('ended',close);v.addEventListener('error',close);
+    setTimeout(close,6500);
+    var p=v.play();if(p&&p.catch)p.catch(function(){setTimeout(close,2500)});
+  })();
   // header
   var top=d.querySelector('.top');
   var fl=d.querySelector('.float');function onS(){if(fl)fl.classList.toggle('off',scrollY<500);if(top&&!d.body.classList.contains('plain'))top.classList.toggle('solid',scrollY>60)}
