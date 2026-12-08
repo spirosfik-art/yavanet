@@ -34,7 +34,7 @@
     if(rm||Q.length<2)return;
     setInterval(function(){
       g.classList.remove('open');
-      setTimeout(function(){i=(i+1)%Q.length;qe.textContent='“'+Q[i][0]+'”';ne.textContent='— '+Q[i][1];g.classList.add('open')},750);
+      setTimeout(function(){i=(i+1)%Q.length;qe.textContent=(EN?'“':'״')+Q[i][0]+(EN?'”':'״');ne.textContent='— '+Q[i][1];g.classList.add('open')},750);
     },4500);
     g.addEventListener('mouseenter',function(){g.classList.add('open')});
   })();
