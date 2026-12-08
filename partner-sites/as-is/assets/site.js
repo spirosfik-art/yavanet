@@ -28,13 +28,13 @@
 
   // Greek window (photo) with rotating client quotes (hero)
   (function(){
-    var g=d.querySelector('.gwin2');if(!g)return;
+    var g=d.querySelector('.hq,.gwin2');if(!g)return;
     var Q=(g.getAttribute('data-q')||'').split('|').map(function(x){return x.split('~')}),i=0,qe=g.querySelector('.gw-q'),ne=g.querySelector('.gw-n');
     if(rm||Q.length<2)return;
     setInterval(function(){
       g.classList.add('fade');
       setTimeout(function(){i=(i+1)%Q.length;qe.textContent=(EN?'“':'״')+Q[i][0]+(EN?'”':'״');ne.textContent='— '+Q[i][1];g.classList.remove('fade')},380);
-    },4500);
+    },4000);
   })();
   // header
   var top=d.querySelector('.top');

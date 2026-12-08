@@ -480,3 +480,14 @@ html[dir=rtl] .gwin2 .gw-q{font:300 17px/1.45 var(--serif)}
 .g2-txt{width:190px}
 .gwin2 .gw-q{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:400;font-size:20px;line-height:1.25}
 html[dir=rtl] .gwin2 .gw-q{font-family:var(--serif);font-style:normal;font-size:17px}
+
+/* hero one-line review */
+.hq{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin-top:30px;max-width:640px;color:rgba(255,255,255,.88);text-decoration:none;font-size:15px;line-height:1.5}
+.hq-st{color:#C9A55C;letter-spacing:2px;font-size:13px}
+.hq .gw-q{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:19px;color:#fff}
+[dir=rtl] .hq .gw-q,html[lang=he] .hq .gw-q{font-family:var(--serif);font-style:normal;font-size:17px}
+.hq .gw-n{color:rgba(255,255,255,.65);font-size:14px}
+.hq .gw-q,.hq .gw-n{transition:opacity .38s}
+.hq.fade .gw-q,.hq.fade .gw-n{opacity:0}
+.hq:hover .gw-q{text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(201,165,92,.6)}
+@media (max-width:640px){.hq{margin-top:22px;font-size:14px}.hq .gw-q{font-size:17px}}
