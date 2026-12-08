@@ -32,7 +32,7 @@
     function init(el){
       if(el._m||!el.offsetWidth)return;el._m=1;
       var m=L.map(el,{zoomControl:false,attributionControl:true,dragging:false,scrollWheelZoom:false,doubleClickZoom:false,boxZoom:false,keyboard:false,touchZoom:false,tap:false});
-      L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png',{subdomains:'abcd',maxZoom:18,attribution:'© OpenStreetMap © CARTO'}).addTo(m);
+      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'Tiles © Esri'}).addTo(m);
       var b=[];seed=7;
       A.forEach(function(a){
         for(var i=0;i<a[4];i++){var la=a[2]+(rnd()-.5)*.006,ln=a[3]+(rnd()-.5)*.008;b.push([la,ln]);
