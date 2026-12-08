@@ -288,13 +288,13 @@ h1,h2,h3{font-family:var(--serif);font-weight:300;margin:0;text-wrap:balance;let
 .rate{display:flex;align-items:center;gap:8px;font:300 16px var(--sans)}
 .rate .st svg{width:16px;height:16px;fill:var(--brass);display:block}
 .rate b{font-weight:400}
-.facts{list-style:none;padding:0;margin:22px 0;display:flex;flex-wrap:wrap;gap:0;border-block:1px solid var(--line)}
-.facts li{padding:14px 18px;font:300 15px var(--sans);border-inline-start:1px solid var(--line)}
-.facts li:first-child{border-inline-start:0;padding-inline-start:0}
+.stay .facts{list-style:none;padding:0;margin:22px 0;display:flex;flex-wrap:wrap;gap:0;border-block:1px solid var(--line)}
+.stay .facts li{padding:14px 18px;font:300 15px var(--sans);border-inline-start:1px solid var(--line)}
+.stay .facts li:first-child{border-inline-start:0;padding-inline-start:0}
 .stay .desc{font:300 18px/1.7 var(--sans);opacity:.88}
 .tags{list-style:none;padding:0;margin:20px 0 30px;display:flex;flex-wrap:wrap;gap:8px}
 .tags li{font:300 14px var(--sans);padding:7px 14px;border:1px solid var(--line);border-radius:999px}
-@media (max-width:860px){.stays-list .stay{grid-template-columns:1fr}.stays-list .stay.rev .gal{order:0}.g-main img{aspect-ratio:4/3}.gal{grid-template-columns:1fr}.g-side{grid-template-rows:none;grid-template-columns:1fr 1fr}.g-side img{aspect-ratio:1}.facts li{padding:10px 12px}}
+@media (max-width:860px){.stays-list .stay{grid-template-columns:1fr}.stays-list .stay.rev .gal{order:0}.g-main img{aspect-ratio:4/3}.gal{grid-template-columns:1fr}.g-side{grid-template-rows:none;grid-template-columns:1fr 1fr}.g-side img{aspect-ratio:1}.stay .facts li{padding:10px 12px}}
 .mark{flex:none;white-space:nowrap}
 html[lang=en] .nav{gap:clamp(14px,1.5vw,26px)}
 @media (max-width:1340px){html[lang=en] .nav{display:none}html[lang=en] .burger{display:block}}
@@ -327,3 +327,4 @@ html[lang=en] .nav{gap:clamp(12px,1.25vw,24px)}
 @media (min-width:700px) and (max-width:1700px){html[lang=en] .nav{display:flex}html[lang=en] .nav a:not(.hi){display:none}}
 @media (min-width:700px) and (max-width:1360px){html[lang=he] .nav{display:flex}html[lang=he] .nav a:not(.hi){display:none}}
 @media (min-width:700px) and (max-width:1040px){.nav{display:flex!important}.nav a:not(.hi){display:none}.nav a.hi{font-size:16px;padding:7px 15px}}
+.gal.one .g-main img{aspect-ratio:4/3}
