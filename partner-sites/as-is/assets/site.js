@@ -41,7 +41,10 @@
         L.marker([a[2],a[3]],{icon:L.divIcon({className:'am-lab',html:'<span>'+(he?a[0]:a[1])+'</span>',iconSize:[120,20],iconAnchor:[60,10]}),interactive:false,zIndexOffset:1000}).addTo(m);
       });
       L.marker([37.9715,23.7267],{icon:L.divIcon({className:'am-acro',html:'<span>'+(he?'אקרופוליס':'Acropolis')+'</span>',iconSize:[120,20],iconAnchor:[60,10]}),interactive:false}).addTo(m);
-      m.fitBounds(b,{padding:[34,34]});
+      m.fitBounds(b,{padding:[34,34]});el._map=m;el._b=b;
+      function fix(){m.invalidateSize(false);m.fitBounds(b,{padding:[34,34]})}
+      setTimeout(fix,300);setTimeout(fix,1200);
+      if('ResizeObserver' in window){var lw=el.offsetWidth,lh=el.offsetHeight;new ResizeObserver(function(){if(el.offsetWidth!==lw||el.offsetHeight!==lh){lw=el.offsetWidth;lh=el.offsetHeight;fix()}}).observe(el)}
       var t=d.createElement('div');t.className='am-title';t.innerHTML='<b>'+(he?'הנכסים שלנו באתונה':'Our properties in Athens')+'</b><span>'+P.length+(he?' נכסים · מיקום משוער':' properties · approximate locations')+'</span>';el.appendChild(t);
     }
     function boot(){
