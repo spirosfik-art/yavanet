@@ -22,26 +22,27 @@
     var els=[].slice.call(d.querySelectorAll('[data-map]'));if(!els.length)return;
     var he=(d.documentElement.lang||'he').indexOf('he')===0;
     var A=[
-      ['קיפסלי','Kypseli',38.0018,23.7405,4],['פטיסיה','Patissia',38.0150,23.7330,1],['גלאצי','Galatsi',38.0165,23.7555,1],
-      ['אמפלוקיפי','Ampelokipi',37.9925,23.7610,1],['נאו פסיכיקו','Neo Psychiko',38.0005,23.7775,1],['אקסרכיה','Exarchia',37.9870,23.7335,2],
-      ['קולונוס','Kolonos',37.9935,23.7130,2],['קרמייקוס','Kerameikos',37.9800,23.7185,1],['פטרלונה','Petralona',37.9700,23.7085,2],
-      ['קוקאקי','Koukaki',37.9645,23.7255,3],['פנגרטי','Pangrati',37.9685,23.7460,1],['וירונס','Vyronas',37.9605,23.7565,1],
-      ['ניאה סמירני','Nea Smyrni',37.9455,23.7145,2],['קליתאה','Kallithea',37.9555,23.7005,4],['דפני','Dafni',37.9480,23.7365,1]
+      ['קיפסלי','Kypseli',38.0060,23.7420],['פטיסיה','Patissia',38.0215,23.7350],['גלאצי','Galatsi',38.0240,23.7560],
+      ['אמפלוקיפי','Ampelokipi',37.9905,23.7590],['נאו פסיכיקו','Neo Psychiko',38.0005,23.7775],['אקסרכיה','Exarchia',37.9850,23.7350],
+      ['קולונוס','Kolonos',37.9950,23.7130],['פטרלונה','Petralona',37.9690,23.7085],['ניאוס קוסמוס','Neos Kosmos',37.9565,23.7285],
+      ['פנגרטי','Pangrati',37.9670,23.7480],['זוגרפו','Zografou',37.9770,23.7740],['וירונס','Vyronas',37.9600,23.7600],
+      ['ניאה סמירני','Nea Smyrni',37.9470,23.7160],['קליתאה','Kallithea',37.9550,23.7010],['פריסטרי','Peristeri',38.0120,23.7020],['דפני','Dafni',37.9510,23.7390]
     ];
+    var P=[[37.965,23.769],[37.953,23.703],[37.945,23.717],[38.022,23.756],[37.975,23.771],[37.994,23.746],[37.966,23.706],[37.957,23.702],[37.986,23.736],[37.952,23.701],[37.962,23.707],[38.014,23.758],[38.001,23.739],[37.993,23.749],[37.997,23.773],[37.994,23.768],[37.969,23.708],[37.969,23.708],[37.978,23.769],[37.984,23.714],[38.002,23.719],[37.952,23.738],[37.961,23.731],[37.987,23.737],[37.987,23.737],[37.997,23.735],[37.959,23.708],[37.953,23.709],[37.953,23.709],[38.011,23.704],[38.011,23.734],[38.021,23.738],[37.996,23.714],[38.008,23.736],[37.994,23.747],[37.976,23.769],[37.959,23.729],[38.013,23.738],[38.005,23.749],[38.006,23.732],[37.965,23.71],[37.986,23.733],[37.998,23.712],[37.958,23.729],[37.95,23.72],[37.996,23.765],[37.991,23.744],[37.958,23.699],[38.022,23.741],[37.948,23.7],[38.009,23.736],[37.981,23.715],[37.989,23.712],[37.991,23.747],[37.949,23.695],[37.975,23.778],[37.987,23.733],[37.977,23.703],[38.026,23.75],[37.991,23.716],[37.971,23.708],[38,23.742],[37.954,23.725],[37.952,23.701],[37.952,23.701],[37.952,23.701],[37.952,23.698],[37.964,23.755],[37.97,23.712],[37.988,23.735],[38.002,23.743],[37.961,23.761],[37.963,23.728],[37.965,23.75],[38.004,23.718],[37.966,23.751],[37.965,23.725],[37.96,23.724],[37.963,23.715],[37.949,23.712],[37.991,23.749],[38.024,23.732],[37.954,23.715],[37.997,23.773],[37.987,23.744]];
     var seed=7;function rnd(){seed=(seed*9301+49297)%233280;return seed/233280}
     function init(el){
       if(el._m||!el.offsetWidth)return;el._m=1;
       var m=L.map(el,{zoomControl:false,attributionControl:true,dragging:false,scrollWheelZoom:false,doubleClickZoom:false,boxZoom:false,keyboard:false,touchZoom:false,tap:false});
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap'}).addTo(m);
       var b=[];seed=7;
+      P.forEach(function(p){var la=p[0]+(rnd()-.5)*.0025,ln=p[1]+(rnd()-.5)*.0032;b.push([la,ln]);
+        L.marker([la,ln],{icon:L.divIcon({className:'am-dot',html:'<i></i>',iconSize:[12,12]}),interactive:false}).addTo(m)});
       A.forEach(function(a){
-        for(var i=0;i<a[4];i++){var la=a[2]+(rnd()-.5)*.006,ln=a[3]+(rnd()-.5)*.008;b.push([la,ln]);
-          L.marker([la,ln],{icon:L.divIcon({className:'am-dot',html:'<i></i>',iconSize:[14,14]}),interactive:false}).addTo(m)}
-        L.marker([a[2]-.0042,a[3]],{icon:L.divIcon({className:'am-lab',html:'<span>'+(he?a[0]:a[1])+'</span>',iconSize:[120,20],iconAnchor:[60,0]}),interactive:false}).addTo(m);
+        L.marker([a[2],a[3]],{icon:L.divIcon({className:'am-lab',html:'<span>'+(he?a[0]:a[1])+'</span>',iconSize:[120,20],iconAnchor:[60,10]}),interactive:false,zIndexOffset:1000}).addTo(m);
       });
       L.marker([37.9715,23.7267],{icon:L.divIcon({className:'am-acro',html:'<span>'+(he?'אקרופוליס':'Acropolis')+'</span>',iconSize:[120,20],iconAnchor:[60,10]}),interactive:false}).addTo(m);
       m.fitBounds(b,{padding:[34,34]});
-      var t=d.createElement('div');t.className='am-title';t.innerHTML='<b>'+(he?'הנכסים שלנו באתונה':'Our properties in Athens')+'</b><span>'+(he?'מיקום משוער':'Approximate locations')+'</span>';el.appendChild(t);
+      var t=d.createElement('div');t.className='am-title';t.innerHTML='<b>'+(he?'הנכסים שלנו באתונה':'Our properties in Athens')+'</b><span>'+P.length+(he?' נכסים · מיקום משוער':' properties · approximate locations')+'</span>';el.appendChild(t);
     }
     function boot(){
       var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)init(e.target)})},{rootMargin:'300px'}):null;
