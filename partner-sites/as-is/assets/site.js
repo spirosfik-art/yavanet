@@ -16,8 +16,44 @@
   var par=[].slice.call(d.querySelectorAll('.bleed img'));
   if(par.length&&!rm){var t=false;function p(){par.forEach(function(im){var r=im.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;var k=(r.top+r.height/2-innerHeight/2)/innerHeight;im.style.transform='translate3d(0,'+(k*-8)+'%,0)'});t=false}
     addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(p)}},{passive:true});p()}
+
+  // areas map (approximate locations of our properties)
+  (function(){
+    var els=[].slice.call(d.querySelectorAll('[data-map]'));if(!els.length)return;
+    var he=(d.documentElement.lang||'he').indexOf('he')===0;
+    var A=[
+      ['קיפסלי','Kypseli',38.0018,23.7405,4],['פטיסיה','Patissia',38.0150,23.7330,1],['גלאצי','Galatsi',38.0165,23.7555,1],
+      ['אמפלוקיפי','Ampelokipi',37.9925,23.7610,1],['נאו פסיכיקו','Neo Psychiko',38.0005,23.7775,1],['אקסרכיה','Exarchia',37.9870,23.7335,2],
+      ['קולונוס','Kolonos',37.9935,23.7130,2],['קרמייקוס','Kerameikos',37.9800,23.7185,1],['פטרלונה','Petralona',37.9700,23.7085,2],
+      ['קוקאקי','Koukaki',37.9645,23.7255,3],['פנגרטי','Pangrati',37.9685,23.7460,1],['וירונס','Vyronas',37.9605,23.7565,1],
+      ['ניאה סמירני','Nea Smyrni',37.9455,23.7145,2],['קליתאה','Kallithea',37.9555,23.7005,4],['דפני','Dafni',37.9480,23.7365,1]
+    ];
+    var seed=7;function rnd(){seed=(seed*9301+49297)%233280;return seed/233280}
+    function init(el){
+      if(el._m||!el.offsetWidth)return;el._m=1;
+      var m=L.map(el,{zoomControl:false,attributionControl:true,dragging:false,scrollWheelZoom:false,doubleClickZoom:false,boxZoom:false,keyboard:false,touchZoom:false,tap:false});
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png',{subdomains:'abcd',maxZoom:18,attribution:'© OpenStreetMap © CARTO'}).addTo(m);
+      var b=[];seed=7;
+      A.forEach(function(a){
+        for(var i=0;i<a[4];i++){var la=a[2]+(rnd()-.5)*.006,ln=a[3]+(rnd()-.5)*.008;b.push([la,ln]);
+          L.marker([la,ln],{icon:L.divIcon({className:'am-dot',html:'<i></i>',iconSize:[14,14]}),interactive:false}).addTo(m)}
+        L.marker([a[2]-.0042,a[3]],{icon:L.divIcon({className:'am-lab',html:'<span>'+(he?a[0]:a[1])+'</span>',iconSize:[120,20],iconAnchor:[60,0]}),interactive:false}).addTo(m);
+      });
+      L.marker([37.9715,23.7267],{icon:L.divIcon({className:'am-acro',html:'<span>'+(he?'אקרופוליס':'Acropolis')+'</span>',iconSize:[120,20],iconAnchor:[60,10]}),interactive:false}).addTo(m);
+      m.fitBounds(b,{padding:[34,34]});
+      var t=d.createElement('div');t.className='am-title';t.innerHTML='<b>'+(he?'הנכסים שלנו באתונה':'Our properties in Athens')+'</b><span>'+(he?'מיקום משוער':'Approximate locations')+'</span>';el.appendChild(t);
+    }
+    function boot(){
+      var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)init(e.target)})},{rootMargin:'300px'}):null;
+      els.forEach(function(el){io?io.observe(el):init(el)});
+      var j=d.querySelector('.journey');if(j)window.addEventListener('scroll',function(){els.forEach(init)},{passive:true});
+      window.addEventListener('resize',function(){els.forEach(function(el){if(!el._m)init(el)})});
+    }
+    var c=d.createElement('link');c.rel='stylesheet';c.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';d.head.appendChild(c);
+    var sc=d.createElement('script');sc.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';sc.onload=boot;d.head.appendChild(sc);
+  })();
   // sticky journey
-  var st=[].slice.call(d.querySelectorAll('.j-steps li')),pics=[].slice.call(d.querySelectorAll('.j-pic img'));
+  var st=[].slice.call(d.querySelectorAll('.j-steps li')),pics=[].slice.call(d.querySelectorAll('.j-pic > img, .j-pic > .amap'));
   if(st.length&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var n=st.indexOf(e.target);st.forEach(function(s,x){s.classList.toggle('on',x===n)});pics.forEach(function(s,x){s.classList.toggle('on',x===n)})}})},{rootMargin:'-45% 0px -45% 0px'});st.forEach(function(s){io.observe(s)})}
   // hover preview on service list
   var peek=d.querySelector('.peek');

@@ -328,3 +328,21 @@ html[lang=en] .nav{gap:clamp(12px,1.25vw,24px)}
 @media (min-width:700px) and (max-width:1360px){html[lang=he] .nav{display:flex}html[lang=he] .nav a:not(.hi){display:none}}
 @media (min-width:700px) and (max-width:1040px){.nav{display:flex!important}.nav a:not(.hi){display:none}.nav a.hi{font-size:16px;padding:7px 15px}}
 .gal.one .g-main img{aspect-ratio:4/3}
+/* areas map */
+.amap{background:#EEE9DF;overflow:hidden}
+.j-pic .amap{position:absolute;inset:0;opacity:0;transition:opacity .9s;z-index:1}
+.j-pic .amap.on{opacity:1;z-index:2}
+.amap-m{display:none}
+@media (max-width:860px){.amap-m{display:block;width:100%;aspect-ratio:4/5;margin-bottom:22px;position:relative}}
+.amap .leaflet-tile-pane{filter:sepia(.28) saturate(.75) contrast(.96) brightness(1.02)}
+.amap .leaflet-container,.amap.leaflet-container{background:#EEE9DF;font-family:var(--sans)}
+.am-dot i{display:block;width:14px;height:14px;border-radius:50%;background:var(--brass);border:2px solid #fff;box-shadow:0 2px 8px rgba(12,24,44,.35);position:relative}
+.am-dot i::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1.5px solid rgba(160,124,56,.55);animation:amPulse 2.6s ease-out infinite}
+@keyframes amPulse{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.8);opacity:0}}
+@media (prefers-reduced-motion:reduce){.am-dot i::after{animation:none}}
+.am-lab span{display:block;text-align:center;font:500 13px/1.2 var(--sans);color:var(--ink);letter-spacing:.02em;text-shadow:0 0 3px #fff,0 0 6px #fff,0 0 10px #fff;white-space:nowrap}
+.am-acro span{display:block;text-align:center;font:italic 400 15px/1.2 var(--latin);color:#8a7550;text-shadow:0 0 4px #fff,0 0 8px #fff;white-space:nowrap}
+.am-title{position:absolute;z-index:500;top:18px;inset-inline-start:18px;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);padding:12px 16px;border:1px solid var(--line);display:grid;gap:2px}
+.am-title b{font:300 20px/1.2 var(--serif);color:var(--ink)}
+.am-title span{font:300 12px var(--sans);opacity:.7;letter-spacing:.04em}
+.amap .leaflet-control-attribution{font-size:10px;background:rgba(255,255,255,.7)}
