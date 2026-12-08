@@ -459,3 +459,20 @@ html[dir=rtl] .gw-q{font-size:17px}
 .gwin.open .gw-sh.l{transform:rotateY(-112deg)}
 .gwin.open .gw-sh.r{transform:rotateY(112deg)}
 .gw-sill{height:16px;margin:0 -8px;background:#FBFAF7;border-radius:2px;box-shadow:0 6px 10px -6px rgba(0,0,0,.35),inset 0 -1px 0 rgba(0,0,0,.06)}
+/* window v4: real photo (Unsplash) with quotes written on the whitewashed wall */
+.gwin2{position:absolute;z-index:3;bottom:clamp(56px,10vh,120px);inset-inline-end:clamp(40px,6vw,120px);width:400px;height:250px;
+  background:#E9E7E3 url("https://images.unsplash.com/photo-1660595668020-15cbb827c635?w=900&q=75&auto=format") -22px 50%/auto 100% no-repeat;
+  box-shadow:0 28px 60px -18px rgba(4,9,20,.6),0 0 0 1px rgba(255,255,255,.25);animation:gwIn 1.2s 1.2s cubic-bezier(.2,.8,.2,1) both;overflow:hidden}
+.gwin2::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 46%,rgba(240,238,234,.55) 62%,rgba(240,238,234,.75));pointer-events:none}
+.g2-txt{position:absolute;z-index:1;top:0;bottom:0;right:0;width:200px;padding:22px 20px 18px 8px;display:flex;flex-direction:column;gap:6px;color:#14223B;direction:ltr;text-align:left}
+html[dir=rtl] .g2-txt{direction:rtl;text-align:right;padding:22px 8px 18px 20px}
+.gwin2 .gw-k{font:500 10px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#1F4E9C}
+html[dir=rtl] .gwin2 .gw-k{letter-spacing:.04em;font-size:12px}
+.gwin2 .gw-st{color:#B48A3E;font-size:12px;letter-spacing:2px}
+.gwin2 .gw-q{font:italic 400 18px/1.28 var(--latin);margin:4px 0 0;color:#14223B;transition:opacity .35s}
+html[dir=rtl] .gwin2 .gw-q{font:300 17px/1.45 var(--serif)}
+.gwin2 .gw-n{font:500 12.5px var(--sans);color:#3B4659;margin:auto 0 0;transition:opacity .35s}
+.gwin2 .gw-a{font:500 11.5px var(--sans);color:#1F4E9C;text-decoration:underline;text-underline-offset:3px}
+.gwin2.fade .gw-q,.gwin2.fade .gw-n{opacity:0}
+@media (max-width:1280px){.gwin2{display:none}}
+@media (prefers-reduced-motion:reduce){.gwin2{animation:none}}

@@ -26,17 +26,15 @@
     else arm(11000);
   })();
 
-  // Greek window with rotating client quotes (hero)
+  // Greek window (photo) with rotating client quotes (hero)
   (function(){
-    var g=d.querySelector('.gwin');if(!g)return;
+    var g=d.querySelector('.gwin2');if(!g)return;
     var Q=(g.getAttribute('data-q')||'').split('|').map(function(x){return x.split('~')}),i=0,qe=g.querySelector('.gw-q'),ne=g.querySelector('.gw-n');
-    setTimeout(function(){g.classList.add('open')},1600);
     if(rm||Q.length<2)return;
     setInterval(function(){
-      g.classList.remove('open');
-      setTimeout(function(){i=(i+1)%Q.length;qe.textContent=(EN?'“':'״')+Q[i][0]+(EN?'”':'״');ne.textContent='— '+Q[i][1];g.classList.add('open')},750);
+      g.classList.add('fade');
+      setTimeout(function(){i=(i+1)%Q.length;qe.textContent=(EN?'“':'״')+Q[i][0]+(EN?'”':'״');ne.textContent='— '+Q[i][1];g.classList.remove('fade')},380);
     },4500);
-    g.addEventListener('mouseenter',function(){g.classList.add('open')});
   })();
   // header
   var top=d.querySelector('.top');
