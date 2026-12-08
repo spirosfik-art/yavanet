@@ -346,3 +346,5 @@ html[lang=en] .nav{gap:clamp(12px,1.25vw,24px)}
 .am-title b{font:300 20px/1.2 var(--serif);color:var(--ink)}
 .am-title span{font:300 12px var(--sans);opacity:.7;letter-spacing:.04em}
 .amap .leaflet-control-attribution{font-size:10px;background:rgba(255,255,255,.7)}
+.amap .leaflet-tile-pane{filter:sepia(.4) saturate(1.15) contrast(1.35) brightness(.9)}
+.am-lab span{font-size:14px;font-weight:600}
