@@ -476,3 +476,7 @@ html[dir=rtl] .gwin2 .gw-q{font:300 17px/1.45 var(--serif)}
 .gwin2.fade .gw-q,.gwin2.fade .gw-n{opacity:0}
 @media (max-width:1280px){.gwin2{display:none}}
 @media (prefers-reduced-motion:reduce){.gwin2{animation:none}}
+.gwin2{width:420px;background-position:0% 50%;background-size:cover}
+.g2-txt{width:190px}
+.gwin2 .gw-q{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:400;font-size:20px;line-height:1.25}
+html[dir=rtl] .gwin2 .gw-q{font-family:var(--serif);font-style:normal;font-size:17px}
