@@ -367,3 +367,13 @@ html[lang=en] .am-lab span,html[lang=en] .am-title{direction:ltr}
 .film .frame{max-width:1040px;margin:0 auto;position:relative;border:1px solid rgba(220,192,138,.35);padding:10px;background:rgba(255,255,255,.02)}
 .film video{display:block;width:100%;height:auto;aspect-ratio:848/478;object-fit:cover;background:#1b2536}
 .film .cap{text-align:center;margin-top:22px;color:var(--brass-l);font:400 13px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase}
+.mark img{height:80px;filter:none}
+.top .wrap{min-height:100px}
+@media (max-width:1040px){.mark img{height:60px}.top .wrap{min-height:80px}}
+.hero{padding-top:128px}
+@media (max-width:1040px){.hero{padding-top:104px}}
+/* film inside intro */
+.intro.has-film{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}
+.intro .film-in{margin:0;border:1px solid rgba(160,124,56,.35);padding:8px;background:#fff}
+.intro .film-in video{display:block;width:100%;height:auto;aspect-ratio:848/478;object-fit:cover;background:#1b2536}
+@media (max-width:860px){.intro.has-film{grid-template-columns:minmax(0,1fr)}}
