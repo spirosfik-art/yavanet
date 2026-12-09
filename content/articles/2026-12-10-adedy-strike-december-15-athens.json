@@ -1,0 +1,60 @@
+{
+  "slug": "adedy-strike-december-15-athens",
+  "section": "israelis",
+  "publishedAt": "2026-12-10T00:49:59+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": {
+    "lat": 37.9838,
+    "lng": 23.7275,
+    "name": "אתונה"
+  },
+  "sources": [
+    {
+      "name": "iefimerida (μέσω Google News)",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONDROS1I4TjVJS09pVzdyb255QmdfbzRwSWNZSFFpTDBmRVdIZDQ5THRFaENhY044M0x1RXVCUUJoVlVIVjFGMDF4cXJOa25ZbU9xd0luRjFpdzVjWkV2VmVpeWpteXEyV0F4Z04wZHktUy1rTjk2d1VrdzBuczhFRmZiMA?oc=5"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/10851481/pexels-photo-10851481.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Man preaching on street corner with traffic in background on a cloudy day.",
+    "credit": "Photo: Soul Winners For Christ / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/a-man-in-red-shirt-10851481/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "שביתה באתונה: שיבושים צפויים ב-15 בדצמבר",
+    "dek": "אדד״ו הודיעה על הפסקת עבודה מחוזית באזור אטיקה והפגנה מול משרד האוצר.",
+    "tldr": [
+      "השביתה תתקיים ב-15 בדצמבר באזור אטיקה.",
+      "תהיה הפגנה מול משרד האוצר באתונה.",
+      "מומלץ להתעדכן בשיבושים בתחבורה הציבורית."
+    ],
+    "means": "טסים לאתונה בקרוב? השביתה המחוזית עשוית להשפיע על התנועה ועל ההתנהלות בעיר באותו יום. מומלץ לבדוק את מצב התחבורה הציבורית והרחובות הסמוכים למשרד האוצר.",
+    "body": "ארגון העובדים בשירות הציבורי ביוון (אדד\"ו) הכריז על הפסקת עבודה מחוזית באזור אטיקה שתתקיים ביום 15 בדצמבר. במסגרת זו, צפויה להתקיים גם הפגנה מרכזית מול משרד האוצר. הרשויות טרם פרסמו את מלוא הפרטים על השפעת השביתה על התחבורה הציבורית בעיר, אך תיירים וישראלים הנמצאים באתונה מתבקשים להתעדכן בשינויים ולוודא את דרכי ההגעה ליעדים השונים במהלך היום המצוין."
+  },
+  "en": {
+    "title": "Athens strike: planned work stoppage on December 15",
+    "dek": "ADEDY announced a regional work stoppage in Attica and a demonstration at the Ministry of Finance.",
+    "tldr": [
+      "The work stoppage is scheduled for December 15 in Attica.",
+      "A protest rally will take place outside the Ministry of Finance.",
+      "Travelers should check for potential local disruptions."
+    ],
+    "means": "Visiting Athens on December 15? The regional work stoppage may affect local transportation and movement around the city center. Check transit schedules and avoid the Ministry of Finance area during the demonstration.",
+    "body": "Greece's civil servants' confederation ADEDY announced a regional work stoppage across the Attica region for December 15, alongside a planned gathering at the Ministry of Finance. Authorities have not yet detailed the exact impact on public transport services. Travelers and residents in Athens are advised to follow local updates regarding transportation and street closures on the day of the action."
+  },
+  "meta": {
+    "itemId": "9ad25747ff41",
+    "imageQuery": "Athens protest street ministry",
+    "sourceHash": "de9058955b8e",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-09T22:49:59.888Z",
+    "official": false
+  }
+}
