@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:31:27+02:00",
+  "updated": "2026-12-09T19:55:55+02:00",
   "source": {
     "name": "Aviasales",
     "url": "https://www.aviasales.com"
@@ -9,23 +9,23 @@
       "dest": "ATH",
       "he": "אתונה",
       "en": "Athens",
-      "price": 102,
-      "depart": "2027-01-31",
-      "ret": "2027-02-12",
-      "airline": "Sky Express",
+      "price": 97,
+      "depart": "2027-01-04",
+      "ret": "2027-01-11",
+      "airline": "Wizz Air",
       "transfers": 0,
-      "link": "https://www.aviasales.com/search/TLV3101ATH12021?t=GQ18013770001801385100000135TLVATH18024030001802410200000120ATHTLV_aea98bdd3f5c102cfe64b15d3464effd_9143&search_date=06122026&expected_price_uuid=01a24d56-6ace-8030-eacf-1fe74bc2478b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IMj4IV5tHERnOBVmitI9QQ&expected_price_source=share&expected_price_currency=eur&expected_price=102&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV0401ATH11011?t=W417990670001799075400000140TLVATH17996592001799666400000120ATHTLV_be9566da899bba2c21b82e67d1750be9_8761&search_date=09122026&expected_price_uuid=01a25aab-ef35-8030-a051-51f4446a9589&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NudZlECj5MIbZtY8HeD4oQ&expected_price_source=share&expected_price_currency=eur&expected_price=97&marker=782936"
     },
     {
       "dest": "SKG",
       "he": "סלוניקי",
       "en": "Thessaloniki",
-      "price": 175,
+      "price": 168,
       "depart": "2027-01-14",
       "ret": "2027-01-17",
       "airline": "Wizz Air",
       "transfers": 1,
-      "link": "https://www.aviasales.com/search/TLV1401SKG17011?t=W417999553001800003300000800TLVFCOSKG18002193001800227700000140SKGTLV_edf96177afd33b27fd00039354c0355b_15830&search_date=08122026&expected_price_uuid=01a255cb-fad3-8031-2197-e9c76b711654&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fWmr3caygZSFwe3ueOSeAA&expected_price_source=share&expected_price_currency=eur&expected_price=175&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV1401SKG17011?t=W417999553001800003300000800TLVFCOSKG18002193001800227700000140SKGTLV_edf96177afd33b27fd00039354c0355b_15163&search_date=09122026&expected_price_uuid=01a259d6-59c2-8031-25f2-c03a40a4b0e5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fWmr3caygZSFwe3ueOSeAA&expected_price_source=share&expected_price_currency=eur&expected_price=168&marker=782936"
     },
     {
       "dest": "HER",
@@ -42,12 +42,12 @@
       "dest": "RHO",
       "he": "רודוס",
       "en": "Rhodes",
-      "price": 271,
-      "depart": "2027-01-20",
-      "ret": "2027-01-24",
-      "airline": "Wizz Air",
+      "price": 222,
+      "depart": "2027-01-11",
+      "ret": "2027-01-14",
+      "airline": "Blue Bird",
       "transfers": 2,
-      "link": "https://www.aviasales.com/search/TLV2001RHO24011?t=W418004494001800525900001275TLVATHRHO18007704001800789600000320RHOATHTLV_a772f0590a6ea09673e2a9975d0a934a_24473&search_date=08122026&expected_price_uuid=01a255be-81fd-8040-6204-d65da7302882&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kKg9HV_Ud7su8AlzCs0H8g&expected_price_source=share&expected_price_currency=eur&expected_price=271&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV1101RHO14011?t=BZ17996814001799741700001005TLVATHRHO17999628001800019800000950RHOATHTLV_be120ffc94eef9c14aea60b0b840b3c2_19968&search_date=09122026&expected_price_uuid=01a259da-e3e1-8040-2f26-179657150b9a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WEY6HS9BFCcN67_JMzowWw&expected_price_source=share&expected_price_currency=eur&expected_price=222&marker=782936"
     },
     {
       "dest": "CFU",
@@ -75,12 +75,12 @@
       "dest": "CHQ",
       "he": "חאניה, כרתים",
       "en": "Chania, Crete",
-      "price": 422,
+      "price": 421,
       "depart": "2026-12-13",
       "ret": "2026-12-17",
       "airline": "H3",
       "transfers": 3,
-      "link": "https://www.aviasales.com/search/TLV1312CHQ17121?t=6H17971848001797343200002640TLVATHCHQ17975202001797577500000955CHQATHLCATLV_6f293b8e309fb2e6497d2a77dd343300_37916&search_date=08122026&expected_price_uuid=01a25610-a5d1-8030-6aba-917491dc77cb&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=U5x3ksBhjILrsUVGm_jAEQ&expected_price_source=share&expected_price_currency=eur&expected_price=422&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV1312CHQ17121?t=6H17971848001797343200002640TLVATHCHQ17975202001797577500000955CHQATHLCATLV_6f293b8e309fb2e6497d2a77dd343300_37916&search_date=08122026&expected_price_uuid=01a25610-a5d1-8030-6aba-917491dc77cb&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=U5x3ksBhjILrsUVGm_jAEQ&expected_price_source=share&expected_price_currency=eur&expected_price=421&marker=782936"
     }
   ]
 }
