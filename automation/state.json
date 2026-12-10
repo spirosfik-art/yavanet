@@ -1438,7 +1438,27 @@
     "844c928c896d": 1796894813219,
     "5f57789ece27": 1796894813219,
     "33d358580608": 1796894813219,
-    "c41d1a3166ff": 1796894813219
+    "c41d1a3166ff": 1796894813219,
+    "33318f42413b": 1796900028856,
+    "1150f40ba528": 1796900028856,
+    "d2eed7a7b8ce": 1796900028856,
+    "5e7380f67d25": 1796900028856,
+    "f6858ffc3670": 1796900028856,
+    "dce9b27278ea": 1796900028856,
+    "d8b04c7e39d1": 1796900028856,
+    "44598b4cf561": 1796900028856,
+    "cbe725ab8afe": 1796900028856,
+    "e56a9aa53e99": 1796900028856,
+    "3286c91558d0": 1796900028856,
+    "0bb39d2a901d": 1796900028856,
+    "43ac57137254": 1796900028856,
+    "ded1acf4a8e5": 1796900028856,
+    "284a9eaee209": 1796900028856,
+    "73ee9040db46": 1796900028856,
+    "e0b74ecb3160": 1796900028856,
+    "e2cd81c2ed06": 1796900028856,
+    "084f86358c5a": 1796900028856,
+    "76709caf9430": 1796900028856
   },
   "pending": {
     "cd4f28": {
@@ -1778,12 +1798,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-10T09:26:42.878Z",
+      "at": "2026-12-10T10:53:35.942Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-10T09:26:43.411Z",
+      "at": "2026-12-10T10:53:36.586Z",
       "items": 1
     },
     "civilprotection": {
@@ -1794,27 +1814,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-10T09:26:44.860Z",
+      "at": "2026-12-10T10:53:38.103Z",
       "items": 1
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-10T09:26:45.199Z",
+      "at": "2026-12-10T10:53:38.522Z",
       "items": 5
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-10T09:26:46.581Z",
+      "at": "2026-12-10T10:53:39.850Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-10T09:26:47.158Z",
+      "at": "2026-12-10T10:53:40.724Z",
       "items": 2
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-10T09:26:47.764Z",
+      "at": "2026-12-10T10:53:41.353Z",
       "items": 10
     },
     "toi-greece": {
@@ -1825,22 +1845,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-10T09:26:48.175Z",
+      "at": "2026-12-10T10:53:42.010Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-10T09:26:48.262Z",
+      "at": "2026-12-10T10:53:42.101Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-10T09:26:48.593Z",
-      "items": 5
+      "at": "2026-12-10T10:53:42.843Z",
+      "items": 3
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-10T09:26:48.725Z",
+      "at": "2026-12-10T10:53:43.401Z",
       "items": 4
     },
     "ynet-greece": {
@@ -1850,12 +1870,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-10T09:26:43.940Z",
+      "at": "2026-12-10T10:53:36.830Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-10T09:26:49.137Z",
+      "at": "2026-12-10T10:53:44.200Z",
       "items": 0
     },
     "hcg": {
@@ -1866,39 +1886,39 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-10T09:26:50.450Z",
+      "at": "2026-12-10T10:53:45.934Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-10T09:26:50.684Z",
+      "at": "2026-12-10T10:53:46.102Z",
       "items": 5
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-10T09:26:50.861Z",
+      "at": "2026-12-10T10:53:46.318Z",
       "items": 6
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-10T09:26:51.131Z",
-      "items": 6
+      "at": "2026-12-10T10:53:46.581Z",
+      "items": 7
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-10T09:26:51.519Z",
-      "items": 7
+      "at": "2026-12-10T10:53:46.901Z",
+      "items": 4
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-10T09:26:51.960Z",
-      "items": 5
+      "at": "2026-12-10T10:53:47.306Z",
+      "items": 8
     }
   },
   "tgOffset": 829774786,
   "today": {
     "date": "2026-12-10",
-    "count": 3,
+    "count": 6,
     "published": [
       {
         "slug": "adedy-strike-december-15-athens",
@@ -1917,6 +1937,24 @@
         "title": "Greece inflation rate stood at 5.4 percent in November",
         "at": "2026-12-10T00:50:23+02:00",
         "section": "living"
+      },
+      {
+        "slug": "attiki-odos-metamorfosi-interchange-upgrade",
+        "title": "Athens Transport: Upgraded Metamorfosi Interchange on Attiki Odos Opens to Ease Traffic",
+        "at": "2026-12-10T12:54:06+02:00",
+        "section": "travel"
+      },
+      {
+        "slug": "greek-islands-top-european-hidden-gems-2026",
+        "title": "Greece's Hidden Gems: Three Islands Named in Europe's Top 25 Ranking for 2026",
+        "at": "2026-12-10T12:55:23+02:00",
+        "section": "travel"
+      },
+      {
+        "slug": "attica-luxury-real-estate-trends-2027",
+        "title": "Attica Luxury Real Estate: Year-End Review and 2027 Outlook",
+        "at": "2026-12-10T12:55:58+02:00",
+        "section": "real-estate"
       }
     ],
     "rejected": [
@@ -1932,7 +1970,13 @@
       }
     ],
     "errors": [],
-    "fb": []
+    "fb": [
+      {
+        "slug": "attiki-odos-metamorfosi-interchange-upgrade",
+        "at": "2026-12-10T10:54:07.019Z"
+      }
+    ],
+    "ig": []
   },
   "history": [
     {
@@ -2238,40 +2282,30 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-10T09:26:53.219Z",
-    "considered": 40,
-    "picked": 4,
+    "at": "2026-12-10T10:53:48.856Z",
+    "considered": 20,
+    "picked": 3,
     "items": [
-      "· minfin | Κυριάκος Πιερρακάκης: «Η δημοσιονομική υπευθυνότητα δεν αποτελεί εμπόδιο στην εθνική κυρια",
-      "· ingr | Ιράν: Πώς κατέρρευσε το σχέδιο ΗΠΑ και Ισραήλ για αλλαγή καθεστώτος",
-      "· naftemporiki | Το νέο Visit Greece έκανε πρεμιέρα: Όλη η Ελλάδα σε ένα νέο ψηφιακό περιβάλλον",
-      "· naftemporiki | Χρηματοδότηση για τον προσεισμικό έλεγχο σχολικών κτιρίων ζητεί ο Χ. Δούκας – Επιστολή σε ",
-      "· ert | Ρούμπιο για Λίβανο: Εύσημα στον Αούν – Σχέσεις με το κράτος, όχι με τη Χεζμπολάχ του Ιράν",
-      "· gct | Australians Urged to Keep Two Weeks of Cash at Home as Cyber Attacks Hit Woolworths, Austr",
-      "· gn-kathimerini | Εντός και Εκτός: Ο Βανς μετά της συζύγου στην Ακρόπολη - Kathimerini",
-      "· minfin | Διακήρυξη Α ΄ επαναληπτικής μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση της α",
-      "· minfin | Διακήρυξη Α΄ επαναληπτικής μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του Ασ",
-      "· naftemporiki | Eurobank: Άντλησε 800 εκατ. ευρώ με υπερκάλυψη 10 φορές – Το επόμενο βήμα στη Βουλγαρία",
-      "· minfin | Διακήρυξη Α ΄ επαναληπτικής μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του Α",
-      "· gn-pm | Πρόγραμμα του Πρωθυπουργού Κυριάκου Μητσοτάκη για σήμερα, Πέμπτη 10 Δεκεμβρίου 2026 - πρωθ",
-      "· minfin | Διακήρυξη Α ΄ επαναληπτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του Αστυνομικού Σ",
-      "✓ ert | Ηγουμενίτσα: Στην 48ωρη απεργία της ΠΝΟ συμμετέχουν οι τοπικοί ναυτεργάτες",
-      "· minfin | Διακήρυξη Α΄ Επαναληπτικής μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του ΑΣ",
-      "✓ strikes-naftemporiki | Χειρόφρενο τραβούν οι οδηγοί ταξί την Τρίτη 15 Δεκεμβρίου",
-      "✓ naftemporiki | Χειρόφρενο τραβούν οι οδηγοί ταξί την Τρίτη 15 Δεκεμβρίου",
-      "· gct | Athens Academy Unveils 162 Treasures, Including Einstein Letter",
-      "· gct | Athens and Rome Seek Active Role in Shaping EU Decisions",
-      "· gct | Europe Paves Way to Launch Digital Euro in 2029",
-      "· gn-iefimerida | Προειδοποιητική 24ωρη απεργία στα ταξί της Αθήνας στις 15 Δεκεμβρίου - iefimerida.gr",
-      "· ingr | Χωρίς ταξί η Αθήνα στις 15 Δεκεμβρίου – «Η ανοχή του κλάδου τελείωσε», λέει το ΣΑΤΑ",
-      "✓ ingr | Κρήτη: Μπαράζ σεισμών νότια της Παλαιοχώρας ξαγρύπνησαν τους κατοίκους",
-      "· ingr | Εκρηξη σε εργοστάσιο στο Σχηματάρι – 4 τραυματίες",
-      "· gn-iefimerida | Έκρηξη σε εργοστάσιο υγραερίου στο Σχηματάρι -Τρεις τραυματίες στο νοσοκομείο - iefimerida",
-      "✓ ingr | Airbnb: Έρχονται πρόστιμα με ένα e-mail και χωρίς επιτόπιους ελέγχους",
-      "· gct | Star Hellas 2026: Eleni Boutouridi and Melina Mitropoulou Crowned",
-      "· gct | Applications Open for Writing and Film Programmes in Greece",
-      "· gct | Greece is Country of Honour at Major Turkish Art Exhibition",
-      "· gct | Ai-Khanoum: The Glorious Greek City in the Heart of Central Asia"
+      "· ert | Κυβερνοεπίθεση στο αεροδρόμιο της Σιγκαπούρης – Υπεκλάπησαν προσωπικά δεδομένα 1,7 εκατ. ε",
+      "· minfin | Στις Βρυξέλλες ο Κυριάκος Πιερρακάκης",
+      "· naftemporiki | Κυβερνοεπίθεση στο διεθνές αεροδρόμιο Σιγκαπούρης – Δεν επηρεάστηκαν πτήσεις",
+      "· ert | Νότιο Αιγαίο: Τρεις νέες δομές – κλειδιά για τουρισμό, βιωσιμότητα και εξωστρέφεια",
+      "· minfin | Ειδοποίηση για ανάρτηση της ΔΗΜΟΣ ΔΕΛΦΩΝ με την από 23-7-2026 αίτησή του (άρθρου 21 Κ.Α.Α.",
+      "· minfin | Διακήρυξη Α’ Επαναληπτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του αποθήκης αρχαι",
+      "· minfin | Διακήρυξη Α’ Επαναληπτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση του αποθήκης αρχαι",
+      "· minfin | Νίκος Παπαθανάσης: Πρόγραμμα επιχορήγησης φορέων του Δημοσίου για διετή απασχόληση 500 ανέ",
+      "· naftemporiki | Στέλιος Κουτσιβίτης (SWOT Hospitality): Η Ελλάδα μπορεί να εξελιχθεί σε επενδυτικό κόμβο τ",
+      "· gn-iefimerida | Δούκας: Ζητεί χρηματοδότηση για δευτεροβάθμιο προσεισμικό έλεγχο στα σχολεία της Αθήνας - ",
+      "✓ gn-iefimerida | Πολυτελή ακίνητα Αττικής: Απολογισμός χρονιάς και προοπτικές -Οι τρεις τάσεις που θα κυρια",
+      "· gn-hcg | Αφίξεις & Αναχωρήσεις Πλοίων - ΛΣ-ΕΛΑΚΤ",
+      "· gtp | Tourism Economics: Greece Ranks 46th in Global Tourism Resilience Index",
+      "· gn-civilprotection | ΔΕΛΤΙΟ ΤΥΠΟΥ - Υπουργείο Κλιματικής Κρίσης και Πολιτικής Προστασίας",
+      "· gn-civilprotection | Ενιαίο πλαίσιο στεγαστικής αρωγής για όλες τις φυσικές καταστροφές – Απλοποιούνται οι διαδ",
+      "· gtp | IATA: Sustainable Aviation Fuel to Cover Just 1% of Global Jet Fuel Use in 2027",
+      "✓ gtp | Attiki Odos: Upgraded Metamorfosi Interchange Opens to Ease Congestion",
+      "✓ gtp | Kalymnos, Ikaria and Kythira Among Europe’s Top 25 Hidden Gems",
+      "· gtp | Metaxa Hospitality Group: €9M Investment in Energy Upgrades in 2025",
+      "· gn-civilprotection | Προμήθεια με αγορά των ειδών: Α. δεκαπέντε χιλιάδες (15.000) Κράνη αστικά με φακό (Μονίμων"
     ]
   },
   "evergreenDone": [
@@ -2314,5 +2348,24 @@
   "lastEvergreen": 1790930400026,
   "pushKey": "ok",
   "lastPush": 1793812137938,
-  "socialQueue": []
+  "socialQueue": [
+    {
+      "slug": "attiki-odos-metamorfosi-interchange-upgrade",
+      "url": "https://yavanet.gr/a/attiki-odos-metamorfosi-interchange-upgrade/",
+      "at": "2026-12-10T10:54:07.019Z",
+      "make": {
+        "url_he": "https://yavanet.gr/a/attiki-odos-metamorfosi-interchange-upgrade/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post",
+        "url_en": "https://yavanet.gr/en/a/attiki-odos-metamorfosi-interchange-upgrade/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post",
+        "title_he": "פרויקט באתונה: מחלף מטמורפוסי המשודרג באתיקי אודוס נפתח כדי להקל על עומסי התנועה",
+        "title_en": "Athens Transport: Upgraded Metamorfosi Interchange on Attiki Odos Opens to Ease Traffic",
+        "dek_he": "מחלף מטמורפוסי המרכזי בכביש אטיקי אודוס באתונה נפתח מחדש לתנועה לאחר פרויקט שדרוג שמטרתו להכפיל את קיבולת היציאה ולהקל על העומסים בדרך לכיוון למיה.",
+        "dek_en": "The upgraded Metamorfosi interchange on the Attiki Odos motorway in Athens has opened to traffic, aiming to double exit capacity and ease heavy congestion towards Lamia.",
+        "section": "travel",
+        "breaking": false,
+        "image": "https://images.pexels.com/photos/34949109/pexels-photo-34949109.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "post_he": "פרויקט באתונה: מחלף מטמורפוסי המשודרג באתיקי אודוס נפתח כדי להקל על עומסי התנועה\n\nמחלף מטמורפוסי המרכזי בכביש אטיקי אודוס באתונה נפתח מחדש לתנועה לאחר פרויקט שדרוג שמטרתו להכפיל את קיבולת היציאה ולהקל על העומסים בדרך לכיוון למיה.\n\nhttps://yavanet.gr/a/attiki-odos-metamorfosi-interchange-upgrade/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post",
+        "post_en": "Athens Transport: Upgraded Metamorfosi Interchange on Attiki Odos Opens to Ease Traffic\n\nThe upgraded Metamorfosi interchange on the Attiki Odos motorway in Athens has opened to traffic, aiming to double exit capacity and ease heavy congestion towards Lamia.\n\nhttps://yavanet.gr/en/a/attiki-odos-metamorfosi-interchange-upgrade/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post"
+      }
+    }
+  ]
 }
