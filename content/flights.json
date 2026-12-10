@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:55:55+02:00",
+  "updated": "2026-12-10T22:59:41+02:00",
   "source": {
     "name": "Aviasales",
     "url": "https://www.aviasales.com"
@@ -9,12 +9,12 @@
       "dest": "ATH",
       "he": "אתונה",
       "en": "Athens",
-      "price": 97,
-      "depart": "2027-01-04",
-      "ret": "2027-01-11",
+      "price": 94,
+      "depart": "2027-01-12",
+      "ret": "2027-01-19",
       "airline": "Wizz Air",
       "transfers": 0,
-      "link": "https://www.aviasales.com/search/TLV0401ATH11011?t=W417990670001799075400000140TLVATH17996592001799666400000120ATHTLV_be9566da899bba2c21b82e67d1750be9_8761&search_date=09122026&expected_price_uuid=01a25aab-ef35-8030-a051-51f4446a9589&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NudZlECj5MIbZtY8HeD4oQ&expected_price_source=share&expected_price_currency=eur&expected_price=97&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV1201ATH19011?t=W417997582001799766600000140TLVATH18003522001800359700000125ATHTLV_f3e76a210e8eefdee1a18a54a19a189b_8329&search_date=10122026&expected_price_uuid=01a2613f-3816-8030-ef28-c1bdec252803&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BSSAnsvJc_nnEV2ey15bCA&expected_price_source=share&expected_price_currency=eur&expected_price=94&marker=782936"
     },
     {
       "dest": "SKG",
@@ -42,12 +42,12 @@
       "dest": "RHO",
       "he": "רודוס",
       "en": "Rhodes",
-      "price": 222,
+      "price": 221,
       "depart": "2027-01-11",
       "ret": "2027-01-14",
       "airline": "Blue Bird",
       "transfers": 2,
-      "link": "https://www.aviasales.com/search/TLV1101RHO14011?t=BZ17996814001799741700001005TLVATHRHO17999628001800019800000950RHOATHTLV_be120ffc94eef9c14aea60b0b840b3c2_19968&search_date=09122026&expected_price_uuid=01a259da-e3e1-8040-2f26-179657150b9a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WEY6HS9BFCcN67_JMzowWw&expected_price_source=share&expected_price_currency=eur&expected_price=222&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV1101RHO14011?t=BZ17996814001799741700001005TLVATHRHO17999628001800019800000950RHOATHTLV_be120ffc94eef9c14aea60b0b840b3c2_19968&search_date=09122026&expected_price_uuid=01a259da-e3e1-8040-2f26-179657150b9a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WEY6HS9BFCcN67_JMzowWw&expected_price_source=share&expected_price_currency=eur&expected_price=221&marker=782936"
     },
     {
       "dest": "CFU",
