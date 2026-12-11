@@ -1397,7 +1397,36 @@
     "9a419841f8cb": 1796959192524,
     "3de52e0ee4e8": 1796959192524,
     "dcaa41243b80": 1796959192524,
-    "8e979fb76517": 1796959192524
+    "8e979fb76517": 1796959192524,
+    "73243c9d327e": 1796961441306,
+    "13326dde11f3": 1796961441306,
+    "36512c7e9fae": 1796961441306,
+    "a10dfe44ba0a": 1796961441306,
+    "ad4df5d22ea6": 1796961441306,
+    "41035cdf498d": 1796961441306,
+    "b3811f390663": 1796961441306,
+    "e652d2bb83bb": 1796961441306,
+    "52041be3ad2d": 1796961441306,
+    "9a7eadbe6e89": 1796961441306,
+    "4c7d3618bc84": 1796961441306,
+    "becf04addee6": 1796961441306,
+    "5cd79a75b428": 1796961441306,
+    "675ab1532fc6": 1796961441306,
+    "ef110532f3d9": 1796961441306,
+    "901c7ed7b3d7": 1796961441306,
+    "3337a981399f": 1796961441306,
+    "b80e87f9aad4": 1796961441306,
+    "6d1c033f370e": 1796961441306,
+    "4abd270050df": 1796961441306,
+    "99ba80569235": 1796961441306,
+    "819d29995d19": 1796961441306,
+    "d25c5f4510a2": 1796961441306,
+    "c0a829166007": 1796961441306,
+    "622e6c4e6566": 1796961441306,
+    "ffb8703be49d": 1796961441306,
+    "68b13a8bf6c6": 1796961441306,
+    "fbce44b04e1e": 1796961441306,
+    "720ce9c12dc3": 1796961441306
   },
   "pending": {
     "dd89b8": {
@@ -1614,12 +1643,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-11T03:19:35.193Z",
-      "items": 0
+      "at": "2026-12-11T03:57:06.146Z",
+      "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-11T03:19:35.741Z",
+      "at": "2026-12-11T03:57:06.918Z",
       "items": 0
     },
     "civilprotection": {
@@ -1630,27 +1659,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-11T03:19:40.635Z",
+      "at": "2026-12-11T03:57:09.049Z",
       "items": 1
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-11T03:19:40.934Z",
+      "at": "2026-12-11T03:57:09.476Z",
       "items": 5
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-11T03:19:41.565Z",
+      "at": "2026-12-11T03:57:13.086Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-11T03:19:42.105Z",
-      "items": 9
+      "at": "2026-12-11T03:57:14.072Z",
+      "items": 8
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-11T03:19:42.677Z",
+      "at": "2026-12-11T03:57:14.999Z",
       "items": 10
     },
     "toi-greece": {
@@ -1661,23 +1690,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-11T03:19:43.059Z",
+      "at": "2026-12-11T03:57:15.608Z",
       "items": 5
     },
     "gct": {
-      "ok": false,
-      "at": "2026-12-11T03:19:43.101Z",
-      "error": "HTTP 403",
-      "fails": 1
+      "ok": true,
+      "at": "2026-12-11T03:57:15.710Z",
+      "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-11T03:19:43.133Z",
+      "at": "2026-12-11T03:57:15.931Z",
       "items": 11
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-11T03:19:43.259Z",
+      "at": "2026-12-11T03:57:16.131Z",
       "items": 10
     },
     "ynet-greece": {
@@ -1687,12 +1715,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-11T03:19:35.901Z",
+      "at": "2026-12-11T03:57:07.632Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-11T03:19:43.786Z",
+      "at": "2026-12-11T03:57:16.938Z",
       "items": 0
     },
     "hcg": {
@@ -1703,39 +1731,39 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-11T03:19:44.948Z",
+      "at": "2026-12-11T03:57:18.354Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-11T03:19:45.135Z",
+      "at": "2026-12-11T03:57:18.558Z",
       "items": 4
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-11T03:19:45.339Z",
+      "at": "2026-12-11T03:57:18.733Z",
       "items": 8
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-11T03:19:45.889Z",
-      "items": 3
+      "at": "2026-12-11T03:57:18.979Z",
+      "items": 4
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-11T03:19:46.250Z",
+      "at": "2026-12-11T03:57:19.321Z",
       "items": 4
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-11T03:19:46.690Z",
-      "items": 9
+      "at": "2026-12-11T03:57:19.723Z",
+      "items": 7
     }
   },
   "tgOffset": 829774786,
   "today": {
     "date": "2026-12-11",
-    "count": 2,
+    "count": 3,
     "published": [
       {
         "slug": "crete-earthquake-swarm-palaiochora-chania",
@@ -1748,6 +1776,12 @@
         "title": "Christmas Shopping in Athens: Extended Store Hours and Open Sundays",
         "at": "2026-12-11T05:20:50+02:00",
         "section": "travel"
+      },
+      {
+        "slug": "clearchos-marousakis-weather-rain-snow-saturday",
+        "title": "Stormy weather in Greece: Rain, thunderstorms and snow expected until Saturday",
+        "at": "2026-12-11T05:57:44+02:00",
+        "section": "breaking"
       }
     ],
     "rejected": [
@@ -1760,6 +1794,16 @@
         "title": "Greece to Issue Airbnb Fines via Email Under New Digital Audit Rules",
         "reason": "Ουδέτερη εκδοχή: Rule 9 violation: The Hebrew text includes transliterated Greek terms ('בראחיחרוניאס מיסתוסיס') inside the body instead of translating them into proper Hebrew.",
         "at": "2026-12-11T03:19:34.732Z"
+      },
+      {
+        "title": "Athens Taxi Strike: 24-Hour Walkout Set for Tuesday 15 December",
+        "reason": "Ίδιο θέμα με «Athens strike: planned work stoppage on December 15» – δεν γράφτηκε ξανά",
+        "at": "2026-12-11T03:57:25.448Z"
+      },
+      {
+        "title": "Greece Gas Prices Double in a Year, ELSTAT Data Show",
+        "reason": "Ίδιο θέμα με «Greece inflation rate stood at 5.4 percent in November» – δεν γράφτηκε ξανά",
+        "at": "2026-12-11T03:57:29.395Z"
       }
     ],
     "errors": [],
@@ -2069,40 +2113,40 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-11T03:19:52.524Z",
-    "considered": 40,
+    "at": "2026-12-11T03:57:21.306Z",
+    "considered": 30,
     "picked": 4,
     "items": [
-      "· ert | Ρούμπιο: Ακλόνητη η δέσμευση των ΗΠΑ για την ασφάλεια του Ισραήλ – Επικοινωνία με τον νέο ",
-      "· ert | Βενεζουέλα: Σεισμός 4,3 Ρίχτερ προκάλεσε αναστάτωση στο Καράκας",
-      "· ert | To Ιράν χαιρετίζει την ήττα Νετανιάχου: Αυτή είναι η κατάληξη πολιτικών που βασίζονται στo",
-      "· ingr | Ισραήλ: Επαφές με Μπαχρέιν και πρόσκληση στον Λαπίντ να επισκεφθεί τα ΗΑΕ",
-      "· ert | Τραμπ και Άιζενκοτ επιδιώκουν στενότερη στρατηγική συνεργασία μεταξύ ΗΠΑ και Ισραήλ",
-      "· ert | Μήνυμα Χαμάς προς τη νέα κυβέρνηση του Ισραήλ: «Ο παλαιστινιακός μας λαός θα συνεχίσει την",
-      "· ert | Ισραήλ: Οι πρώτες κινήσεις του Άιζενκοτ ως πρωθυπουργού – Το μήνυμα στο υπουργικό συμβούλι",
-      "· ingr | Ο Τραμπ συνομίλησε με τον Αϊζενκοτ και τον προσκάλεσε στον Λευκό Οίκο",
-      "· ingr | Βενεζουέλα: Σεισμική δόνηση προκαλεί πανικό, σχεδόν 6 μήνες μετά τον καταστροφικό διπλό σε",
-      "· ingr | Γάζα: Ο παλαιστινιακός λαός θα συνεχίσει την αντίστασή του, τονίζει η Χαμάς μετά την ορκωμ",
-      "· naftemporiki | Μπέρναμ: Νέα σελίδα στις σχέσεις Βρετανίας–Ισραήλ μετά την ανάληψη της πρωθυπουργίας από τ",
-      "· naftemporiki | «Εκστασιασμένοι» στους δρόμους οι Ισραηλινοί μετά την ορκομωσία Άιζενχοφ (Bίντεο-φωτογραφί",
-      "· naftemporiki | Η Χαμάς διαμηνύει ότι οι Παλαιστίνιοι θα συνεχίσουν την «αντίσταση» και υπό τη νέα ισραηλι",
-      "· naftemporiki | Οι ΗΠΑ συγχαίρουν τον Γκάντι Άιζενκοτ – Ζητούν πρόοδο στο σχέδιο για τη Γάζα",
-      "· gn-iefimerida | Θεσσαλονίκη: Νεκρός εντοπίστηκε 58χρονος σε μονοκατοικία όπου είχε εκδηλωθεί φωτιά - iefim",
-      "· ert | Κόστα σε Άιζενκοτ: Η ΕΕ θέλει διαρκή ειρήνη στη Μέση Ανατολή μέσω διαλόγου",
-      "· ingr | Μπενιαμίν Νετανιάχου: Τι θα απογίνει τώρα που δεν θα είναι πια πρωθυπουργός του Ισραήλ;",
-      "· naftemporiki | Διεθνείς ηγέτες συγχαίρουν τον Άιζενκοτ για την ανάληψη της πρωθυπουργίας του Ισραήλ",
-      "· ingr | Ισραήλ: Νετανιάχου τέλος – Τι διαφορετικό μπορεί να φέρει ο Άιζενκοτ",
-      "✓ ert | Συγχαρητήρια Μητσοτάκη σε Άιζενκοτ με μήνυμα συνεργασίας στην Ανατολική Μεσόγειο",
-      "· gn-iefimerida | Με βελτιωτικές αλλαγές, ψηφίστηκε κατά πλειοψηφία το νομοσχέδιο του υπ. Παιδείας -Ζαχαράκη",
-      "· naftemporiki | Η Παλαιστινιακή Αρχή ελπίζει ο Άιζενκοτ να είναι «ειλικρινής εταίρος» για την ειρήνη",
-      "· naftemporiki | Συγχαρητήρια Μητσοτάκη στον Άιζενκοτ με μήνυμα συνεργασίας στην Ανατολική Μεσόγειο",
-      "· ingr | Συγχαρητήριο μήνυμα του Κυριάκου Μητσοτάκη στον Γκάντι Άιζενκοτ",
-      "· naftemporiki | Αντόνιο Κόστα: Συγχαρητήρια στον Άιζενκοτ για την ανάληψη της πρωθυπουργίας του Ισραήλ",
-      "· ingr | Πανηγυρισμοί στο Τελ Αβίβ για την ορκωμοσία της κυβέρνησης Άιζενκοτ",
-      "· ingr | Συγχαρητήρια από τον πρόεδρο του Ευρωπαϊκού Συμβουλίου στον νέο πρωθυπουργό του Ισραήλ",
-      "· naftemporiki | Κυρ. Πιερρακάκης: Βασική προτεραιότητα η δημοσιονομική σταθερότητα και οι επενδύσεις στην ",
-      "· gn-pm | Ενημερωτικό σημείωμα για τη συνάντηση του Πρωθυπουργού Κυριάκου Μητσοτάκη με την Πρωθυπουρ",
-      "✓ ingr | Θεσσαλονίκη: Ζητούσαν «φακελάκι» 10.000 ευρώ για να μειώσουν πρόστιμο από 130.000 σε 18.00"
+      "· gct | Dora Bakoyannis Presents Autobiography ‘A Woman’ at the Athens Concert Hall",
+      "· gct | Van Calling Out Christodoulides Circles New York Ahead of UN Cyprus Talks",
+      "· gct | YouGov Poll: Most Britons Say Return the Parthenon Sculptures to Greece",
+      "· gct | Maria Sakkari: ‘Greeks in Australia Are Different’ Ahead of United Cup in Sydney",
+      "· gct | Olympiacos, Panathinaikos and OFI Fall Short in Europe",
+      "· gct | UK Bans Eritrean Visas in First Country-Wide Suspension Over Migrant Returns",
+      "✓ gct | Athens Taxi Strike: 24-Hour Walkout Set for Tuesday 15 December",
+      "✓ gct | Greece Gas Prices Double in a Year, ELSTAT Data Show",
+      "· gct | Mitsotakis Congratulates Eisenkot on Becoming Israel’s PM",
+      "· gct | Eisenkot Ousts Netanyahu Amid Row Over Arab Party Deals",
+      "· gct | 11 December Orthodox Gospel Reminds Us That Our Actions Reveal Who We Really Are",
+      "· gct | Unreleased Mazonakis Song ‘Theleima Theou’ Released, With Proceeds Going to Soup Kitchens",
+      "· gct | New Study Argues Istanbul’s Column of the Goths Predates Constantinople",
+      "✓ ktg | Greece plans upgrades, password changes, 2FA Identification after Cyberattacks in state sy",
+      "· minfin | Κυριάκος Πιερρακάκης: «Το ψηφιακό ευρώ είναι καθοριστικό για την κυριαρχία της Ευρώπης. Η ",
+      "· gtp | HAPCO & DES Rebrands to Strengthen Greece’s MICE Industry",
+      "· gn-iefimerida | Λακωνία: Νεκρή γυναίκα σε σπίτι μετά από πυρκαγιά -Σε εξέλιξη προανάκριση - iefimerida.gr",
+      "· minfin | Στον Κυριάκο Πιερρακάκη το Βραβείο Ευρωπαϊκής Δέσμευσης του Politique Internationale",
+      "· gtp | Goldair Group Expands Aviation, Hospitality and Logistics Activities in 2026",
+      "· minfin | Νίκος Παπαθανάσης: 40 εκατ. ευρώ για ανάπτυξη δεξιοτήτων ανθρώπινου δυναμικού μικρομεσαίων",
+      "· gct | British commentator defends keeping Parthenon Sculptures in London, dismisses Greece’s cla",
+      "· minfin | 9,6 εκατ. ευρώ στις Περιφέρειες Θεσσαλίας και Νοτίου Αιγαίου για την αποκατάσταση ζημιών α",
+      "· gtp | HELEXPO Maroussi Exhibition Center Reopens in Athens After Nearly Seven Years",
+      "· gtp | Divani Collection Hotels Plans Further Growth After €20 Million Investment Program",
+      "· gct | Cretan Hotelier Seeks €25m, 12 Years After Hosting Refugees",
+      "· gn-pm | Ενημερωτικό σημείωμα για τη συνεδρίαση της Κυβερνητικής Επιτροπής Βιομηχανίας υπό τον Πρωθ",
+      "· minfin | Διακήρυξη 1ης Επαναληπτικής Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στ",
+      "· ktg | Femicide Zakynthos: Man shoots dead his ex wife, takes his own life",
+      "· gn-kathimerini | Ισραήλ: Το πολιτικό μέλλον του Νετανιάχου κρίνεται σήμερα – Οι εύθραυστες ισορροπίες στην ",
+      "✓ gn-iefimerida | Κλέαρχος Μαρουσάκης: Νέα κακοκαιρία με βροχές και καταιγίδες έως το Σάββατο, πού θα χιονίσ"
     ]
   },
   "evergreenDone": [
