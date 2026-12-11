@@ -1,0 +1,51 @@
+{
+  "slug": "crete-earthquake-swarm-palaiochora-chania",
+  "section": "israelis",
+  "publishedAt": "2026-12-11T05:19:28+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": "כרתים",
+  "sources": [
+    {
+      "name": "in.gr",
+      "url": "https://www.in.gr/2026/12/10/greece/kriti-mparaz-seismon-notia-tis-palaioxoras-ksagrypnisan-tous-katoikous/"
+    }
+  ],
+  "image": {
+    "type": "illustration",
+    "key": "quake"
+  },
+  "alert": null,
+  "he": {
+    "title": "כרתים: סדרת רעידות אדמה הורגשה בחלקו הדרומי של האי",
+    "dek": "חמש רעידות אדמה רצופות, החזקה בהן בעוצמה של 4.1 דרגות בסולם ריכתר, הורגשו באזור פלאיוכורה שבחאניה בלילה שבין רביעי לחמישי.",
+    "tldr": [
+      "חמש רעידות אדמה רצופות תועדו בדרום מערב כרתים.",
+      "הרעידה החזקה ביותר הגיעה לעוצמה של 4.1 ריכתר.",
+      "מוקד הרעשים היה בים, סמוך לחופי פלאיוכורה בחאניה."
+    ],
+    "means": "לנוסעים ולשוהים בכרתים: מדובר בפעילות סייסמית טבעית באזור דרום חאניה. הרשויות לא דיווחו על נפגעים או על נזק מיוחד, והחיים באי נמשכים כרגיל. כדאי להתעדכן בהנחיות הגורמים המוסמכים ביוון בעת הצורך.",
+    "body": "סדרת רעידות אדמה דינמית הורגשה בשעות הלילה המוקדמות ובמהלך הבוקר בים, בדרום מערב האי כרתים. לפי נתוני המכון הגאודנאמי, הפעילות החלה מעט אחרי חצות, כאשר הרעידה הראשונה בגודל 4 ריכתר נרשמה במוקד במרחק של כ-5 קילומטרים דרומית לפלאיוכורה שבחאניה, בעומק של 3.4 קילומטרים.\n\nבהמשך הלילה והבוקר התרחשו ארבע רעידות נוספות בעוצמות שנעו בין 3.1 ל-3.3 ריכתר. הרעידה החזקה ביותר בסדרה נמדדה בשעה 02:17 לפנות בוקר ועמדה על 4.1 ריכתר, עם מוקד בים במרחק של 7 קילומטרים דרומית לפלאיוכורה ובעומק של 3.6 קילומטרים. כלל הרעידות התרכזו באזור הים סמוך לחופי מערב כרתים, ולא דווח על נפגעים או על נזקים לרכוש."
+  },
+  "en": {
+    "title": "Crete: Series of Earthquakes Shakes Southern Chania",
+    "dek": "Five consecutive earthquakes, the strongest reaching 4.1 on the Richter scale, occurred off the coast of Palaiochora in Chania during the night.",
+    "tldr": [
+      "Five consecutive earthquakes recorded off southwest Crete.",
+      "The strongest tremor reached magnitude 4.1.",
+      "Epicenters were located at sea near Palaiochora in Chania."
+    ],
+    "means": "For travelers and residents in Crete: This is natural seismic activity in the southern Chania region. Authorities have reported no injuries or structural damage, and daily life on the island continues as usual.",
+    "body": "A series of consecutive earthquakes shook the sea area south of western Crete during the night and early morning hours. According to the Geodynamic Institute, the seismic sequence began shortly after midnight with a magnitude 4 tremor centered 5 kilometers south of Palaiochora in Chania, at a focal depth of 3.4 kilometers.\n\nFour additional tremors followed during the night, ranging between magnitudes 3.1 and 3.3. The strongest earthquake of the sequence occurred at 02:17, registering a magnitude of 4.1 with its epicenter located 7 kilometers south of Palaiochora and a focal depth of 3.6 kilometers. All tremors were recorded in the maritime area close to western Crete, and local authorities have not reported any casualties or damage."
+  },
+  "meta": {
+    "itemId": "d390171397c4",
+    "imageQuery": "Crete Greece landscape sea",
+    "sourceHash": "4c0c76791369",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-11T03:19:28.477Z",
+    "official": false
+  }
+}

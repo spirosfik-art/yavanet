@@ -9,8 +9,13 @@
   "breaking": false,
   "geo": null,
   "image": {
-    "type": "art",
-    "key": "people"
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/2078071/pexels-photo-2078071.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "A lively nightclub concert scene with a cheering crowd illuminated by blue lights.",
+    "credit": "Photo: Aleksandar Pasaric / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/people-raising-their-hands-2078071/",
+    "license": "Pexels License",
+    "fallbackKey": "people"
   },
   "sources": [
     {
@@ -63,6 +68,7 @@
     "itemId": "weekend-2026-12-11",
     "auto": "weekend",
     "imageQuery": "Athens evening concert crowd",
-    "checkedAt": "2026-12-11T01:44:54+02:00"
+    "checkedAt": "2026-12-11T01:44:54+02:00",
+    "photoTried": true
   }
 }
