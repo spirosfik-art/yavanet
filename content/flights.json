@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:59:41+02:00",
+  "updated": "2026-12-11T22:54:55+02:00",
   "source": {
     "name": "Aviasales",
     "url": "https://www.aviasales.com"
@@ -9,12 +9,12 @@
       "dest": "ATH",
       "he": "אתונה",
       "en": "Athens",
-      "price": 94,
-      "depart": "2027-01-12",
-      "ret": "2027-01-19",
-      "airline": "Wizz Air",
+      "price": 102,
+      "depart": "2027-01-31",
+      "ret": "2027-02-12",
+      "airline": "Sky Express",
       "transfers": 0,
-      "link": "https://www.aviasales.com/search/TLV1201ATH19011?t=W417997582001799766600000140TLVATH18003522001800359700000125ATHTLV_f3e76a210e8eefdee1a18a54a19a189b_8329&search_date=10122026&expected_price_uuid=01a2613f-3816-8030-ef28-c1bdec252803&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BSSAnsvJc_nnEV2ey15bCA&expected_price_source=share&expected_price_currency=eur&expected_price=94&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV3101ATH12021?t=GQ18013770001801385100000135TLVATH18024030001802410200000120ATHTLV_aea98bdd3f5c102cfe64b15d3464effd_9143&search_date=06122026&expected_price_uuid=01a24d56-6ace-8030-eacf-1fe74bc2478b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IMj4IV5tHERnOBVmitI9QQ&expected_price_source=share&expected_price_currency=eur&expected_price=102&marker=782936"
     },
     {
       "dest": "SKG",
@@ -50,37 +50,26 @@
       "link": "https://www.aviasales.com/search/TLV1101RHO14011?t=BZ17996814001799741700001005TLVATHRHO17999628001800019800000950RHOATHTLV_be120ffc94eef9c14aea60b0b840b3c2_19968&search_date=09122026&expected_price_uuid=01a259da-e3e1-8040-2f26-179657150b9a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WEY6HS9BFCcN67_JMzowWw&expected_price_source=share&expected_price_currency=eur&expected_price=221&marker=782936"
     },
     {
-      "dest": "CFU",
-      "he": "קורפו",
-      "en": "Corfu",
-      "price": 300,
-      "depart": "2026-12-23",
-      "ret": "2026-12-26",
-      "airline": "Arkia",
-      "transfers": 2,
-      "link": "https://www.aviasales.com/search/TLV2312CFU26121?t=IZ17980464001798185600002320TLVATHCFU17983194001798458900002325CFUATHTLV_866e14f7eea957bf539024cb5d6e7512_26917&search_date=04122026&expected_price_uuid=01a23eec-7ba4-8030-2858-ce60002b81be&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OImNJ0jNCYwoPiP8gwfu2w&expected_price_source=share&expected_price_currency=eur&expected_price=300&marker=782936"
-    },
-    {
-      "dest": "JTR",
-      "he": "סנטוריני",
-      "en": "Santorini",
-      "price": 344,
-      "depart": "2026-12-18",
-      "ret": "2026-12-25",
-      "airline": "Aegean",
-      "transfers": 2,
-      "link": "https://www.aviasales.com/search/TLV1812JTR25121?t=A317976156001797669300000895TLVATHJTR17982345001798286100000860JTRATHTLV_132641d2c5f65d43194b724ee3a84b70_30826&search_date=03122026&expected_price_uuid=01a23ddf-4d73-8030-6f3c-ec4bcc096873&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QWoIEQdvtIvc1v-tvOp4rA&expected_price_source=share&expected_price_currency=eur&expected_price=344&marker=782936"
-    },
-    {
       "dest": "CHQ",
       "he": "חאניה, כרתים",
       "en": "Chania, Crete",
-      "price": 421,
+      "price": 284,
+      "depart": "2027-01-07",
+      "ret": "2027-01-21",
+      "airline": "Sky Express",
+      "transfers": 2,
+      "link": "https://www.aviasales.com/search/TLV0701CHQ21011?t=GQ17993646001799482200001960TLVATHCHQ18005688001800618900000835CHQATHTLV_bf742b1b0879fe71a2c13c25f01eed5d_25319&search_date=11122026&expected_price_uuid=01a265ee-1e51-8030-6c57-28de28c4adfc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oMryfBf-DAf6C8ABPDEYtw&expected_price_source=share&expected_price_currency=eur&expected_price=284&marker=782936"
+    },
+    {
+      "dest": "CFU",
+      "he": "קורפו",
+      "en": "Corfu",
+      "price": 331,
       "depart": "2026-12-13",
       "ret": "2026-12-17",
-      "airline": "H3",
-      "transfers": 3,
-      "link": "https://www.aviasales.com/search/TLV1312CHQ17121?t=6H17971848001797343200002640TLVATHCHQ17975202001797577500000955CHQATHLCATLV_6f293b8e309fb2e6497d2a77dd343300_37916&search_date=08122026&expected_price_uuid=01a25610-a5d1-8030-6aba-917491dc77cb&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=U5x3ksBhjILrsUVGm_jAEQ&expected_price_source=share&expected_price_currency=eur&expected_price=421&marker=782936"
+      "airline": "Aegean",
+      "transfers": 2,
+      "link": "https://www.aviasales.com/search/TLV1312CFU17121?t=A317971890001797235200000770TLVATHCFU17975418001797592800000850CFUATHTLV_a71016382f28aa4dc864bef2c5c6046a_29870&search_date=05122026&expected_price_uuid=01a2462c-c4d6-8030-6c1e-494e2bc51807&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=DVJpqMlMRNtLK_f1Q0zNKg&expected_price_source=share&expected_price_currency=eur&expected_price=331&marker=782936"
     }
   ]
 }
