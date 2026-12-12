@@ -1,0 +1,419 @@
+{
+ "month": "2026-11",
+ "changeBasis": "year",
+ "source": {
+  "name": "Indomio.gr",
+  "url": "https://www.indomio.gr/en/agora-akiniton/attiki/"
+ },
+ "groups": {
+  "center": {
+   "he": "מרכז אתונה",
+   "en": "Central Athens"
+  },
+  "north": {
+   "he": "הפרברים הצפוניים",
+   "en": "Northern suburbs"
+  },
+  "south": {
+   "he": "הפרברים הדרומיים וחוף אתונה",
+   "en": "Southern suburbs & Athens Riviera"
+  },
+  "piraeus": {
+   "he": "פיראוס",
+   "en": "Piraeus"
+  }
+ },
+ "areas": [
+  {
+   "group": "center",
+   "he": "קולונקי - ליקביטוס",
+   "en": "Kolonaki - Lykavittos",
+   "sale": 5638,
+   "saleChg": 4.1,
+   "rent": 18.84,
+   "rentChg": 1.7
+  },
+  {
+   "group": "center",
+   "he": "המרכז ההיסטורי של אתונה",
+   "en": "Athens Historic Centre",
+   "sale": 5194,
+   "saleChg": 5.7,
+   "rent": 16.16,
+   "rentChg": 1
+  },
+  {
+   "group": "center",
+   "he": "מטס - קלימרמרו",
+   "en": "Mets - Kalimarmaro",
+   "sale": 4295,
+   "saleChg": 1.7,
+   "rent": 15.02,
+   "rentChg": 1.6
+  },
+  {
+   "group": "center",
+   "he": "קוקאקי - מקריאני",
+   "en": "Koukaki - Makrygianni",
+   "sale": 3886,
+   "saleChg": 2.3,
+   "rent": 14.8,
+   "rentChg": 7.1
+  },
+  {
+   "group": "center",
+   "he": "פנגרטי",
+   "en": "Pangrati",
+   "sale": 3603,
+   "saleChg": 5,
+   "rent": 12.54,
+   "rentChg": 4.2
+  },
+  {
+   "group": "center",
+   "he": "נאוס קוסמוס",
+   "en": "Neos Kosmos",
+   "sale": 3433,
+   "saleChg": 12.3,
+   "rent": 11.93,
+   "rentChg": 5.4
+  },
+  {
+   "group": "center",
+   "he": "אמפלוקיפי",
+   "en": "Ampelokipoi",
+   "sale": 3181,
+   "saleChg": 8.4,
+   "rent": 12.26,
+   "rentChg": 5.1
+  },
+  {
+   "group": "center",
+   "he": "אקסרכיה - ניאפולי",
+   "en": "Exarchia - Neapoli",
+   "sale": 2955,
+   "saleChg": 5.8,
+   "rent": 11.95,
+   "rentChg": 6.4
+  },
+  {
+   "group": "center",
+   "he": "גאזי - מטקסורגיו",
+   "en": "Gazi - Metaxourgio",
+   "sale": 2831,
+   "saleChg": 13.7,
+   "rent": 11.96,
+   "rentChg": 6.3
+  },
+  {
+   "group": "center",
+   "he": "קיפסלי",
+   "en": "Kypseli",
+   "sale": 2186,
+   "saleChg": 3.5,
+   "rent": 9.9,
+   "rentChg": 3.6
+  },
+  {
+   "group": "center",
+   "he": "איליסיה",
+   "en": "Ilisia",
+   "sale": 3394,
+   "saleChg": 3.7,
+   "rent": 12.91,
+   "rentChg": 2
+  },
+  {
+   "group": "center",
+   "he": "גודי",
+   "en": "Goudi",
+   "sale": 3095,
+   "saleChg": 10.9,
+   "rent": 12.46,
+   "rentChg": 5.5
+  },
+  {
+   "group": "center",
+   "he": "פטרלונה",
+   "en": "Petralona",
+   "sale": 2917,
+   "saleChg": 3.7,
+   "rent": 11.73,
+   "rentChg": 0.3
+  },
+  {
+   "group": "center",
+   "he": "גיזי - פדיון אראוס",
+   "en": "Gizi - Pedion Areos",
+   "sale": 2646,
+   "saleChg": 2.6,
+   "rent": 10.58,
+   "rentChg": 2.7
+  },
+  {
+   "group": "center",
+   "he": "זוגרפו",
+   "en": "Zografou",
+   "sale": 2896,
+   "saleChg": 4.9,
+   "rent": 10.9,
+   "rentChg": 4.5
+  },
+  {
+   "group": "center",
+   "he": "וירונאס",
+   "en": "Vyronas",
+   "sale": 2833,
+   "saleChg": 3.7,
+   "rent": 10.68,
+   "rentChg": 5.8
+  },
+  {
+   "group": "north",
+   "he": "פלאיו פסיכיקו",
+   "en": "Palaio Psychiko",
+   "sale": 5557,
+   "saleChg": 2.4,
+   "rent": 17.73,
+   "rentChg": 3.6
+  },
+  {
+   "group": "north",
+   "he": "פילותיאה",
+   "en": "Filothei",
+   "sale": 4928,
+   "saleChg": 0.7,
+   "rent": 16.03,
+   "rentChg": 4.4
+  },
+  {
+   "group": "north",
+   "he": "ניאו פסיכיקו",
+   "en": "Neo Psychiko",
+   "sale": 4257,
+   "saleChg": 7.2,
+   "rent": 13.97,
+   "rentChg": 11.2
+  },
+  {
+   "group": "north",
+   "he": "קיפיסיה",
+   "en": "Kifisia",
+   "sale": 4287,
+   "saleChg": 8.1,
+   "rent": 13.79,
+   "rentChg": 4.7
+  },
+  {
+   "group": "north",
+   "he": "מרוסי",
+   "en": "Marousi",
+   "sale": 3828,
+   "saleChg": 6.8,
+   "rent": 13.97,
+   "rentChg": -4.7
+  },
+  {
+   "group": "north",
+   "he": "חלנדרי",
+   "en": "Chalandri",
+   "sale": 3549,
+   "saleChg": 1,
+   "rent": 13.47,
+   "rentChg": 3.2
+  },
+  {
+   "group": "north",
+   "he": "פאפאגו",
+   "en": "Papagou",
+   "sale": 4510,
+   "saleChg": 2.4,
+   "rent": 11.56,
+   "rentChg": 1.7
+  },
+  {
+   "group": "north",
+   "he": "ווריליסיה",
+   "en": "Vrilissia",
+   "sale": 4499,
+   "saleChg": 6.2,
+   "rent": 12.13,
+   "rentChg": 8.4
+  },
+  {
+   "group": "north",
+   "he": "חולרגוס",
+   "en": "Cholargos",
+   "sale": 3994,
+   "saleChg": 7.9,
+   "rent": 11.83,
+   "rentChg": 11.1
+  },
+  {
+   "group": "north",
+   "he": "אגיה פרסקבי",
+   "en": "Agia Paraskevi",
+   "sale": 3719,
+   "saleChg": 5.2,
+   "rent": 11.53,
+   "rentChg": -0.3
+  },
+  {
+   "group": "north",
+   "he": "אקאלי",
+   "en": "Ekali",
+   "sale": 3482,
+   "saleChg": 0.5,
+   "rent": 11.59,
+   "rentChg": 2.2
+  },
+  {
+   "group": "south",
+   "he": "בוליאגמני",
+   "en": "Vouliagmeni",
+   "sale": 7749,
+   "saleChg": 0,
+   "rent": 22.1,
+   "rentChg": 1.9
+  },
+  {
+   "group": "south",
+   "he": "וולה",
+   "en": "Voula",
+   "sale": 6223,
+   "saleChg": 3.5,
+   "rent": 17.85,
+   "rentChg": 6.7
+  },
+  {
+   "group": "south",
+   "he": "אליניקו",
+   "en": "Elliniko",
+   "sale": 5714,
+   "saleChg": 6.7,
+   "rent": 15.31,
+   "rentChg": 0.3
+  },
+  {
+   "group": "south",
+   "he": "גליפדה",
+   "en": "Glyfada",
+   "sale": 5421,
+   "saleChg": 3.8,
+   "rent": 17.3,
+   "rentChg": 4.9
+  },
+  {
+   "group": "south",
+   "he": "אלימוס",
+   "en": "Alimos",
+   "sale": 4827,
+   "saleChg": 1.3,
+   "rent": 14.15,
+   "rentChg": 6.6
+  },
+  {
+   "group": "south",
+   "he": "פליאו פלירו",
+   "en": "Palaio Faliro",
+   "sale": 4087,
+   "saleChg": 2.8,
+   "rent": 12.75,
+   "rentChg": 6.9
+  },
+  {
+   "group": "south",
+   "he": "ניאה סמירני",
+   "en": "Nea Smyrni",
+   "sale": 3535,
+   "saleChg": 5.6,
+   "rent": 11.03,
+   "rentChg": 0.5
+  },
+  {
+   "group": "south",
+   "he": "קליתאה",
+   "en": "Kallithea",
+   "sale": 3010,
+   "saleChg": 5.3,
+   "rent": 10.95,
+   "rentChg": 8
+  },
+  {
+   "group": "south",
+   "he": "וארי - ורקיזה",
+   "en": "Vari - Varkiza",
+   "sale": 4800,
+   "saleChg": 4.1,
+   "rent": 17.28,
+   "rentChg": 5.9
+  },
+  {
+   "group": "south",
+   "he": "ארגירופולי",
+   "en": "Argyroupoli",
+   "sale": 4175,
+   "saleChg": 18.5,
+   "rent": 10.81,
+   "rentChg": 4.8
+  },
+  {
+   "group": "south",
+   "he": "אגיוס דימיטריוס",
+   "en": "Agios Dimitrios",
+   "sale": 3440,
+   "saleChg": 8.2,
+   "rent": 10.89,
+   "rentChg": 12
+  },
+  {
+   "group": "south",
+   "he": "איליופולי",
+   "en": "Ilioupoli",
+   "sale": 3577,
+   "saleChg": 7.6,
+   "rent": 10.2,
+   "rentChg": 2.9
+  },
+  {
+   "group": "piraeus",
+   "he": "פיראוס (ממוצע)",
+   "en": "Piraeus (average)",
+   "sale": 2757,
+   "saleChg": 6.6,
+   "rent": 10.95,
+   "rentChg": 4.1
+  },
+  {
+   "group": "piraeus",
+   "he": "קסטלה - פסאלימני",
+   "en": "Kastella - Passalimani",
+   "sale": 3249,
+   "saleChg": 12.1,
+   "rent": 11.21,
+   "rentChg": 5.3
+  },
+  {
+   "group": "piraeus",
+   "he": "ניאו פלירו",
+   "en": "Neo Faliro",
+   "sale": 2993,
+   "saleChg": 6.3,
+   "rent": 11.65,
+   "rentChg": 14
+  },
+  {
+   "group": "piraeus",
+   "he": "מרכז פיראוס - הנמל",
+   "en": "Piraeus Centre - Port",
+   "sale": 2780,
+   "saleChg": 7.2,
+   "rent": 11.84,
+   "rentChg": 1.5
+  }
+ ],
+ "note": {
+  "he": "הכי יקר: בוליאגמני, כ-7,749 אירו למ״ר. הזינוק הגדול בשנה האחרונה: ארגירופולי (+18.5%) ו-גאזי - מטקסורגיו (+13.7%). התשואה הגבוהה ביותר משכירות: קיפסלי (כ-5.4% ברוטו), מרכז פיראוס - הנמל (5.1%) ו-גאזי - מטקסורגיו (5.1%).",
+  "en": "Most expensive: Vouliagmeni, about €7,749/m². Biggest jumps over the past year: Argyroupoli (+18.5%) and Gazi - Metaxourgio (+13.7%). Highest rental yields: Kypseli (about 5.4% gross), Piraeus Centre - Port (5.1%) and Gazi - Metaxourgio (5.1%)."
+ }
+}
