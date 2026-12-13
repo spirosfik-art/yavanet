@@ -1255,7 +1255,14 @@
     "e6fdea08e3bc": 1797178583146,
     "83cf3406822c": 1797178583146,
     "0c3180491d9e": 1797178583146,
-    "b6cba49c869c": 1797178583146
+    "b6cba49c869c": 1797178583146,
+    "99c853facf48": 1797182794913,
+    "8858fbed083a": 1797182794913,
+    "b8c52e078492": 1797182794913,
+    "9afbd7158f4c": 1797182794913,
+    "eb83726dfc30": 1797182794913,
+    "49a199f0b88e": 1797182794913,
+    "47b5a8044de2": 1797182794913
   },
   "pending": {},
   "sourceStatus": {
@@ -1267,12 +1274,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-13T16:16:10.893Z",
+      "at": "2026-12-13T17:26:24.198Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-13T16:16:11.500Z",
+      "at": "2026-12-13T17:26:24.674Z",
       "items": 5
     },
     "civilprotection": {
@@ -1283,27 +1290,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-13T16:16:13.697Z",
+      "at": "2026-12-13T17:26:26.190Z",
       "items": 0
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-13T16:16:13.873Z",
+      "at": "2026-12-13T17:26:26.346Z",
       "items": 4
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-13T16:16:14.606Z",
+      "at": "2026-12-13T17:26:27.723Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-13T16:16:15.392Z",
+      "at": "2026-12-13T17:26:28.381Z",
       "items": 2
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-13T16:16:15.945Z",
+      "at": "2026-12-13T17:26:29.051Z",
       "items": 10
     },
     "toi-greece": {
@@ -1314,23 +1321,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-13T16:16:16.468Z",
+      "at": "2026-12-13T17:26:29.501Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-13T16:16:16.756Z",
+      "at": "2026-12-13T17:26:29.541Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-13T16:16:17.502Z",
-      "items": 1
+      "at": "2026-12-13T17:26:29.961Z",
+      "items": 3
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-13T16:16:17.671Z",
-      "items": 3
+      "at": "2026-12-13T17:26:30.375Z",
+      "items": 4
     },
     "ynet-greece": {
       "ok": true,
@@ -1339,12 +1346,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-13T16:16:12.457Z",
+      "at": "2026-12-13T17:26:25.480Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-13T16:16:18.342Z",
+      "at": "2026-12-13T17:26:31.033Z",
       "items": 0
     },
     "hcg": {
@@ -1355,33 +1362,34 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-13T16:16:19.828Z",
+      "at": "2026-12-13T17:26:32.436Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-13T16:16:20.076Z",
+      "at": "2026-12-13T17:26:32.640Z",
       "items": 2
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-13T16:16:20.279Z",
-      "items": 3
+      "at": "2026-12-13T17:26:32.826Z",
+      "items": 2
     },
     "gn-hcg": {
-      "ok": true,
-      "at": "2026-12-13T16:16:20.632Z",
-      "items": 2
+      "ok": false,
+      "at": "2026-12-13T17:26:33.058Z",
+      "error": "HTTP 429",
+      "fails": 1
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-13T16:16:20.929Z",
-      "items": 6
+      "at": "2026-12-13T17:26:33.336Z",
+      "items": 7
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-13T16:16:21.395Z",
-      "items": 9
+      "at": "2026-12-13T17:26:33.676Z",
+      "items": 10
     }
   },
   "tgOffset": 829774786,
@@ -1722,40 +1730,17 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-13T16:16:23.146Z",
-    "considered": 35,
+    "at": "2026-12-13T17:26:34.913Z",
+    "considered": 7,
     "picked": 0,
     "items": [
-      "· gn-kathimerini | Η Φον ντερ Λάιεν συγχαίρει τον Αϊζενκοτ – «Ετοιμη η Ε.Ε. για επανεκκίνηση των σχέσεων με τ",
-      "· gn-iefimerida | Συγχαρητήρια Φον ντερ Λάιεν στον Άιζενκοτ -«Η Ευρώπη είναι έτοιμη να επανεκκινήσει τις σχέ",
-      "· gn-pm | Πρόγραμμα του Πρωθυπουργού Κυριάκου Μητσοτάκη για αύριο, Δευτέρα 14 Δεκεμβρίου 2026 - www.",
-      "· naftemporiki | Η Φον ντερ Λάιεν συνεχάρη τον νέο πρωθυπουργό Άιζενκοτ – Ετοιμότητα για επανεκκίνηση σχέσε",
-      "· naftemporiki | MH370: Η πτήση που δεν έφτασε ποτέ στο Πεκίνο – Θα μάθουμε 13 χρόνια μετά την αλήθεια;",
-      "· ingr | Ισραήλ: Συνεχίζει να βομβαρδίζει τη Γάζα – 11 Παλαιστίνιοι έχασαν τη ζωή τους τις τελευταί",
-      "· ert | Χαλκιδική: Οι δήμοι προσφεύγουν στο ΣτΕ κατά της μεταβίβασης των δικτύων ύδρευσης στην ΕΥΑ",
-      "· naftemporiki | ΟΟΣΑ για στεγαστικό: Περισσότεροι φόροι στα κλειστά σπίτια, λιγότεροι στις μεταβιβάσεις – ",
-      "· gn-iefimerida | Σερβία: Ψάχνουν στα συντρίμμια για επιζώντες τα σωστικά συνεργεία -Τι γνωρίζουμε για τη φο",
-      "· gct | Giannis Antetokounmpo Scores 23 as Miami Heat Hold Off Knicks 104-98",
-      "· gct | Nick Kyrgios Wins on Return From Cocaine Ban, Calls Himself “a Shadow of Myself”",
-      "· gct | President Tasoulas Joins Presidential Guard for 158th Anniversary Luncheon",
-      "· gn-kathimerini | Ισραήλ: Διαδήλωση κατά της νέας κυβέρνησης – Νετανιάχου: Μόλις αρχίσαμε - Kathimerini",
-      "· gn-iefimerida | Σερβία: Αστυνομικός σκοτώθηκε προσπαθώντας να σώσει τα δύο παιδιά της από την έκρηξη - ief",
-      "· ert | Στις Βρυξέλλες για το Συμβούλιο Εξωτερικών Υποθέσεων της ΕΕ ο Γ. Γεραπετρίτης – Τα θέματα ",
-      "· gct | Greek Shops Open Three Sundays for Christmas 2026: Dates and Hours",
-      "· gct | Elgin Marbles Row: Former UK Attorney General Asks if Britain Can Have the Ionian Islands ",
-      "· gct | Nick Pappas AM, Chair of SBS Speaks at Bondi: 7 Minutes that Changed Australia Documentary",
-      "· gn-iefimerida | «Βλέπεις την απόγνωση στο βλέμμα των πολιτών»: Έλληνας διασώστης μιλάει στο iefimerida για",
-      "· gct | Mazonakis’ Unreleased “Thelima Theou”: A Song of Grief and Faith by Phoebus",
-      "· gn-iefimerida | Σερβία: Εισαγγελική έρευνα για ενδεχόμενη δολιοφθορά μετά τη φονική έκρηξη -Στους 13 οι νε",
-      "· gct | The Met’s Major Ancient Greek Exhibition Opens in New York on 20 December",
-      "· gct | Mitsotakis Announces Six-Month Taxisnet Password Renewals After Cyberattack",
-      "· gct | Qatar–Oman Joint Tourist Visa: Greeks and 32 Other Nationalities Eligible",
-      "· gn-kathimerini | Τουρισμός: Πρόταση για κοινό ταξιδιωτικό πακέτο Κρήτης-Κύπρου - Kathimerini",
-      "· gct | Bulgarian Lifer Linked to Third Alleged Death Contract Inside Greek Prisons",
-      "· gn-kathimerini | Ισραήλ: Ο ΥΠΕΞ Λαπίντ υπογραμμίζει την ανάγκη αποκατάστασης των σχέσεων με τη Βρετανία - K",
-      "· gct | Greek Shipowners Pile Into Containerships With 99 New Orders in 2026",
-      "· gn-iefimerida | Στις ΗΠΑ με παρέμβαση Τραμπ, για την κηδεία, η οικογένεια του Κινέζου μετανάστη που ξυλοκο",
-      "· gn-iefimerida | Ισραήλ: Πολιτική πόλωση μετά την αλλαγή κυβέρνησης -Μαζικές διαδηλώσεις, επεισόδια και 30 "
+      "· gn-kathimerini | Νέο κύμα κακοκαιρίας με βροχές και πτώση της θερμοκρασίας - Kathimerini",
+      "· ingr | Ισραήλ: Ο Άιζενκοτ εγκρίνει τη Δευτέρα τη σύσταση κρατικής επιτροπής για τις επιθέσεις στι",
+      "· ert | Εποχή Άιζενκοτ στο Ισραήλ: Έρευνα για την 7η Οκτωβρίου και αποκατάσταση των σχέσεων με Ισπ",
+      "· ingr | Οργή για την έξωση 91χρονης – «Είμαι μόνη στη ζωή, από το 1978 ζω σε αυτό το σπίτι»",
+      "· naftemporiki | Λαπίντ: Πρόθεσή μου να αποκαταστήσω τη διπλωματική παρουσία του Ισραήλ σε Ιρλανδία και Ισπ",
+      "· naftemporiki | Πώς διαγράφεται μέχρι και 75% των προστίμων της εφορίας",
+      "· gn-iefimerida | Ισραήλ: Ο Άιζενκοτ προχωρά στη σύσταση κρατικής εξεταστικής επιτροπής για τα γεγονότα της "
     ]
   },
   "evergreenDone": [
