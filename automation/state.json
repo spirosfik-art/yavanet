@@ -1253,7 +1253,26 @@
     "6426d6d6b6fd": 1797230051834,
     "251f3c83c620": 1797230051834,
     "3df5413e4cc1": 1797230051834,
-    "c93efa99c95c": 1797230051834
+    "c93efa99c95c": 1797230051834,
+    "077ace13d9e4": 1797234228642,
+    "76c8c8820397": 1797234228642,
+    "43c0d986c19b": 1797234228642,
+    "99f278c42e52": 1797234228642,
+    "60fc5c351201": 1797234228642,
+    "d3fe5184c3d1": 1797234228642,
+    "d78220dc56f9": 1797234228642,
+    "82d70f9766e6": 1797234228642,
+    "6d9231124259": 1797234228642,
+    "68742a2c9235": 1797234228642,
+    "d22f1be98c88": 1797234228642,
+    "507e3a389a34": 1797234228642,
+    "92c1a48e641b": 1797234228642,
+    "cd727372c409": 1797234228642,
+    "e4a79f1450a0": 1797234228642,
+    "e731e2c6d4e0": 1797234228642,
+    "823533ec4d16": 1797234228642,
+    "594ed64c8133": 1797234228642,
+    "7198446d9e59": 1797234228642
   },
   "pending": {
     "f349fc": {
@@ -1468,6 +1487,123 @@
         ]
       },
       "notified": true
+    },
+    "0168db": {
+      "createdAt": 1797234244485,
+      "item": {
+        "title": "Απεργία: Χειρόφρενο στα ταξί, στάση εργασίας στο Δημόσιο και συλλαλητήριο στο Σύνταγμα αύριο Τρίτη",
+        "url": "https://www.in.gr/2026/12/14/greece/apergia-xeirofreno-sta-taksi-stasi-ergasias-sto-dimosio-kai-syllalitirio-sto-syntagma-ayrio-triti/",
+        "summary": "Σε ρυθμούς κινητοποιήσεων η χώρα αύριο, 15 Δεκεμβρίου – 24ωρη απεργία των αυτοκινητιστών με αιχμή την ηλεκτροκίνηση, κλειστά δημαρχεία και αναμονή για τις αποφάσεις σε ΜΜΜ και πλοία\n The post Απεργία: Χειρόφρενο στα ταξί, στάση εργασίας στο Δημόσιο και συλλαλητήριο στο Σύνταγμα αύριο Τρίτη appeared first on in.gr .",
+        "published": "Mon, 14 Dec 2026 09:18:00 +0200",
+        "id": "68742a2c9235",
+        "sourceId": "ingr",
+        "sourceName": "in.gr",
+        "official": false,
+        "emergency": false,
+        "sectionHint": "politics",
+        "strike": true
+      },
+      "pick": {
+        "id": "68742a2c9235",
+        "section": "breaking",
+        "priority": 10,
+        "sensitive": true,
+        "breaking": true,
+        "reason": "Major transport disruption: 24-hour taxi strike and public sector work stoppage in Athens affecting tourists and residents.",
+        "item": {
+          "title": "Απεργία: Χειρόφρενο στα ταξί, στάση εργασίας στο Δημόσιο και συλλαλητήριο στο Σύνταγμα αύριο Τρίτη",
+          "url": "https://www.in.gr/2026/12/14/greece/apergia-xeirofreno-sta-taksi-stasi-ergasias-sto-dimosio-kai-syllalitirio-sto-syntagma-ayrio-triti/",
+          "summary": "Σε ρυθμούς κινητοποιήσεων η χώρα αύριο, 15 Δεκεμβρίου – 24ωρη απεργία των αυτοκινητιστών με αιχμή την ηλεκτροκίνηση, κλειστά δημαρχεία και αναμονή για τις αποφάσεις σε ΜΜΜ και πλοία\n The post Απεργία: Χειρόφρενο στα ταξί, στάση εργασίας στο Δημόσιο και συλλαλητήριο στο Σύνταγμα αύριο Τρίτη appeared first on in.gr .",
+          "published": "Mon, 14 Dec 2026 09:18:00 +0200",
+          "id": "68742a2c9235",
+          "sourceId": "ingr",
+          "sourceName": "in.gr",
+          "official": false,
+          "emergency": false,
+          "sectionHint": "politics",
+          "strike": true
+        }
+      },
+      "draft": {
+        "slug": "athens-taxi-strike-public-sector-protest",
+        "section": "breaking",
+        "sensitive": false,
+        "breaking": true,
+        "geo": {
+          "lat": 37.9838,
+          "lng": 23.7275
+        },
+        "strike": {
+          "dates": [
+            "2026-12-15"
+          ],
+          "sectors": [
+            "taxis",
+            "public-sector"
+          ],
+          "hours": "06:00 Tuesday to 06:00 Wednesday for taxis; 12:00 to 15:00 for public sector",
+          "he": "שביתת מוניות ל-24 שעות באתונה ושל אדמדו במגזר הציבורי ביום שלישי, 15 בדצמבר",
+          "en": "24-hour taxi strike in Athens and public sector work stoppage on Tuesday, December 15"
+        },
+        "alert": {
+          "he": "שביתה באתונה",
+          "en": "Athens Strike"
+        },
+        "imageKey": "strike",
+        "imageQuery": "protest street crowd traffic sign greece",
+        "he": {
+          "title": "שביתה ביוון: מוניות באתונה מושבתות מחר וצפויות הפרעות בתחבורה",
+          "seoTitle": "שביתה באתונה מחר: מוניות, תחבורה ציבורית והפגנות",
+          "seoDesc": "שביתת מוניות ל-24 שעות באתונה, שביתה במגזר הציבורי והפגנה בכיכר סինטגמה מחר. כל הפרטים וההשפעה על המטיילים ביוון.",
+          "keywords": [
+            "שביתה ביוון",
+            "שביתה באתונה",
+            "מוניות באתונה",
+            "תחבורה ציבורית באתונה",
+            "אזהרת מסע יוון"
+          ],
+          "dek": "השביתו את המוניות באטונה ליממה, עובדי המגזר הציבורי יקיימו סטאסי רגאסיאס, והפגנה מרכזית מתוכננת בכיכר סինטגמה.",
+          "tldr": [
+            "מוניות באתאתינה מושבתות ל-24 שעות החל מיום שלישי בבוקר.",
+            "עובדי המגזר הציבורי יקיימו שביתה חלקית בין השעות 12:00 ל-15:00.",
+            "הפגנה מרכזית מתוכננת בכיכר סինטגמה בשעות הערב."
+          ],
+          "means": "אם אתם נמצאים כעת באתונה או מתכננים להגיע אליה בימים הקרובים, צפו לשיבושים בהתניידות בעיר בגלל שביתת המוניות וההפגנות המתוכננות. מומלץ לעקוב אחר הודעות חברות התחבורה הציבורית לגבי החלטות נוספות על המטרו, הרכבת הקלה והאוטובוסים, ולהיערך לזמני הגעה ארוכים יותר לשדה התעופה או למרכז העיר.",
+          "body": "## שיבושים ותחבורה באתונה: שביתת מוניות והפגנות\n\nמדינה שלמה נערכת לשורת צעדי מחאה ופעילויות איגודים שיתקיימו ביום שלישי, 15 בדצמבר. נהגי המוניות באזור אטיקה צפויים להשבית את הפעילות למשך 24 שעות מלאות, החל משעה 06:00 בבוקר יום שלישי ועד שעה 06:00 בבוקר יום רביעי. במסגרת זו, הנהגים יקיימו ריכוז מחאה עם רכביהם בשעה 10:00 בבוקר בצומת הרחובות ספִירוּ פַּאצִ'י וְשְׂדֵרוֹת אַתִּינָה.\n\nהגורמים המארגנים מציינים כי השביתה באה בעקבות דרישות שונות של ענף המוניות, ובראשן ההתנגדות למעבר חובה לרכבים חשמליים ללא תמיכה כספית מספקת או תשתיות טעינה מתאימות, לצד דרישות נוספות הנוגעות למסים ולתנאי התחרות בענף.\n\n## שביתה במגזר הציבורי ועצרת בכיכר סինטגמה\n\nבמקביל לשביתת המוניות, איגוד העובדים במגזר הציבורי (אדמי) הכריז על הפסקת עבודה ארצית בין השעות 12:00 ל-15:00 בצהריים. במסגרת צעדי המחאה הללו, בנייני העיריות בכל רחבי המדינה יושבתו באופן סמלי.\n\nבהמשך היום, בשעה 18:30 אחר הצהריים, מתוכננת הפגנה מרכזית של איגוד העובדים בכיכר סինטגמה שבלב אָתוּנָה. הדרישות המרכזיות של המוחים כוללות העלאות משמעותיות בשכר והחזרת משכורות ה-13 וה-14 למשרתים במגזר הציבורי.\n\n## החלטות נוספות על תחבורה ציבורית והשפעה על התיירים\n\nלקראת יום שלישי, צפויות להתקבל החלטות נוספות מצד העובדים באמצעים לתחבורה ציבורית, הכוללים את המטרו, הרכבת החשמלית, החשמלית (טרם), הרכבת הפרוורית והמעבורות בנמלים. מומלץ למטיילים ולנוסעים השוהים ביוון לבדוק מראש את זמינות קווי התחבורה ולהישאר מעודכנים בפרטים המתפרסמים על ידי הרשויות המקומיות וחברות ההפעלה.\n\n## שאלות נפוצות\n\n**האם המוניות באתונה יעבדו מחר?**\nלא, המוניות באזור אטיקה יוששתו לחלוטין למשך 24 שעות החל משעה 06:00 ביום שלישי ועד שעה 06:00 ביום רביעי.\n\n**באילו שעות תתקיים השביתה במגזר הציבורי?**\nעובדי המגזר הציבורי יקיימו הפסקת עבודה חלקית בין השעות 12:00 ל-15:00 בצהריים.\n\n**היכן צפויה להתרחש ההפגנה המרכזית באתונה?**\nהעצרת המרכזית של האיגודים מתוכננת להתקיים בכיכר סինטגמה בשעה 18:30 אחר הצהריים."
+        },
+        "en": {
+          "title": "Greece Strikes: Athens Taxis Grounded and Public Sector Protest Planned",
+          "seoTitle": "Athens Strike Tomorrow: Taxis, Public Transport & Protests",
+          "seoDesc": "24-hour taxi strike in Athens, public sector work stoppage and a rally at Syntagma Square tomorrow. Check travel disruptions in Greece.",
+          "keywords": [
+            "greece strike",
+            "athens taxis strike",
+            "athens transport strike",
+            "syntagma protest",
+            "greece travel alert"
+          ],
+          "dek": "Athens taxis will halt operations for 24 hours, public sector employees will stage a work stoppage, and a major rally is set for Syntagma Square.",
+          "tldr": [
+            "Taxis in Athens will be on a 24-hour strike starting Tuesday morning.",
+            "Public sector employees will hold a work stoppage from 12:00 to 15:00.",
+            "A central union rally is scheduled at Syntagma Square in the evening."
+          ],
+          "means": "If you are currently in Athens or planning to arrive soon, expect transportation disruptions around the city due to the taxi strike and planned demonstrations. Check with public transport operators regarding updates on the metro, tram, and suburban rail, and allow extra travel time to the airport or city center.",
+          "body": "## Transport Disruptions in Athens: Taxi Strike and Demonstrations\n\nGreece is preparing for a series of mobilization actions scheduled for Tuesday, December 15. Taxi drivers in the Attica region will halt operations for a full 24-hour period, starting from 06:00 on Tuesday morning until 06:00 on Wednesday morning. Professional drivers have scheduled a protest gathering with their vehicles at 10:00 at the intersection of Spyrou Patsi Street and Athens Avenue.\n\nThe organizers note that the strike comes in response to industry demands, primarily opposing the mandatory replacement of conventional vehicles with electric ones without adequate state funding or charging infrastructure, alongside taxation and market competition issues.\n\n## Public Sector Work Stoppage and Syntagma Rally\n\nAlongside the taxi strike, the public sector union ADEDY has announced a nationwide work stoppage from 12:00 to 15:00. As part of these actions, town halls across the country will remain symbolically closed.\n\nLater in the day, at 18:30, a central union rally is scheduled at Syntagma Square in central Athens. The core demands of the workers include substantial wage increases and the reinstatement of the 13th and 14th salaries.\n\n## Additional Public Transport Decisions\n\nThroughout the day, decisions are expected from transport workers regarding the metro, electric railway, tram, suburban railway, and ferries. Travelers in Greece are advised to check ahead for service availability and stay updated through official local announcements and operating companies.\n\n## FAQ\n\n**Will taxis be operating in Athens tomorrow?**\nNo, taxis in the Attica region will be on a 24-hour strike from 06:00 Tuesday until 06:00 Wednesday.\n\n**What are the hours of the public sector work stoppage?**\nPublic sector employees will stop work between 12:00 and 15:00.\n\n**Where is the main protest rally taking place in Athens?**\nThe central union rally is scheduled at Syntagma Square at 18:30."
+        }
+      },
+      "text": "Vita.gr \n Χειμωνιάτικα πρωινά: 6 κόλπα να σηκωνόμαστε πιο εύκολα από το κρεβάτι\n Spotlight Χειρόφρενο στα ταξί, στάση εργασίας στο Δημόσιο και συλλαλητήριο στο Σύνταγμα αύριο Τρίτη \n Ξεθωριάζει το όραμα της επιμήκυνσης της τουριστικής περιόδου \n Τουλάχιστον 2 νεκροί και δεκάδες παγιδευμένοι σε ανθρακωρυχείο \n Οι αναδυόμενες αγορές δεν είναι έτσι όπως τις φαντάζεστε \n Ανακαλύψτε περισσότερα άρθρα στα αποτελέσματα αναζήτησης\n Προσθήκη του in.gr στην Google \n Σε ρυθμούς κινητοποιήσεων κινείται η χώρα αύριο, Τρίτη 15 Δεκεμβρίου, με τους οδηγούς ταξί να κατεβάζουν ρολά για ένα 24ωρο, τους δημοσίους υπαλλήλους να προχωρούν σε στάση εργασίας και τα συνδικάτα να δίνουν απογευματινό ραντεβού στο κέντρο της Αθήνας.\n Την ίδια ώρα, αναμένονται εντός της ημέρας οι αποφάσεις των εργαζομένων στα Μέσα Μαζικής Μεταφοράς (μετρό, ηλεκτρικός, τραμ, προαστιακός) καθώς και στα πλοία.\n 24ωρη απεργία στα ταξί – Στο επίκεντρο η ηλεκτροκίνηση\n Χωρίς ταξί θα μείνει η Αττική από τις 06:00 το πρωί της Τρίτης έως τις 06:00 το πρωί της Τετάρτης (16/12). Οι επαγγελματίες οδηγοί έχουν προγραμματίσει συγκέντρωση διαμαρτυρίας με τα οχήματά τους στις 10:00 στη συμβολή της οδού Σπύρου Πάτση με τη Λεωφόρο Αθηνών.\n Αιχμή του δόρατος των διεκδικήσεων του ΣΑΤΑ αποτελεί η υποχρεωτική αντικατάσταση των συμβατικών οχημάτων με ηλεκτρικά.\n Όπως επισημαίνει το συνδικάτο, το μέτρο προωθείται χωρίς κρατική χρηματοδότηση, τις απαιτούμενες υποδομές φόρτισης και ένα ρεαλιστικό χρονοδιάγραμμα, μετακυλίοντας ένα κόστος δεκάδων χιλιάδων ευρώ στους αυτοκινητιστές.\n Ξεκαθαρίζοντας πως δεν τάσσεται κατά της τεχνολογικής εξέλιξης και της προστασίας του περιβάλλοντος, ο κλάδος ζητά την άμεση αναστολή και επανεξέταση της υποχρεωτικότητας.\n Παράλληλα, στη λίστα των αιτημάτων των οδηγών περιλαμβάνονται:\n • Η κατάργηση της τεκμαρτής φορολόγησης και η καθιέρωση αφορολόγητου ορίου 12.000 ευρώ.\n • Η αντιμετώπιση του αθέμιτου ανταγωνισμού από πολυεθνικές εφαρμογές και ΙΧ.\n • Η ελεύθερη διέλευση των έμφορτων ταξί στις λεωφορειολωρίδες.\n • Η θωράκιση του θεσμικού πλαισίου του επαγγέλματος και η θέσπιση ενός δικαιότερου Κώδικα Οδικής Κυκλοφορίας (ΚΟΚ).\n Στάση εργασίας στο Δημόσιο και κλειστά δημαρχεία\n Στον χορό των κινητοποιήσεων μπαίνει και ο δημόσιος τομέας, καθώς η ΑΔΕΔΥ έχει προκηρύξει πανελλαδική στάση εργασίας από τις 12:00 το μεσημέρι έως τις 15:00. Στο πλαίσιο των δράσεων, τα δημαρχεία σε ολόκληρη τη χώρα θα παραμείνουν συμβολικά κλειστά.\n Απογευματινό συλλαλητήριο στο Σύνταγμα\n Η κορύφωση των κινητοποιήσεων αναμένεται το απόγευμα, στις 18:30, οπότε και έχει προγραμματιστεί συλλαλητήριο συνδικάτων στην πλατεία Συντάγματος. Κεντρικά αιτήματα των εργαζομένων αποτελούν οι ουσιαστικές αυξήσεις στους μισθούς, καθώς και η επαναφορά του 13ου και του 14ου μισθού.\n Σχόλια\n Περισσότερα σχόλια ( ) \n Headlines: Βρετανία: Η Ρωσία βρίσκεται πίσω από την κυβερνοεπίθεση σε ενεργειακές υποδομές, δήλωσε ο Μπέρναμ καθ’ οδόν προς τη G20 \n Η νέα στέγη του Επιμελητηρίου Λακωνίας στη Σπάρτη \n Παιανία: Στον εισαγγελέα ο πατέρας και ο αδελφός του οδηγού που παρέσυρε και σκότωσε 29χρονο \n Ο Χέις-Ντέιβις τα «έσπασε» στα μπουζούκια μαζί με τον Νόα (vid) \n Σκάνδαλο υποκλοπών: Κρίσιμη δικάσιμος στις 21 Δεκεμβρίου \n Σπερς – Κλίπερς 111-106: Μυθικό σόου Γουεμπανιάμα με 46άρα και ανατροπάρα για το Σαν Αντόνιο \n Απεργία: Χειρόφρενο στα ταξί, στάση εργασίας στο Δημόσιο και συλλαλητήριο στο Σύνταγμα αύριο Τρίτη \n Κωνσταντινούπολη: Φωτιά σε 12ώροφο κτίριο – Απεγκλωβίστηκαν 30 άτομα \n Δείτε όλες τις Τελευταίες Ειδήσεις από την Ελλάδα και τον Κόσμο, στο in.gr \n Ακολουθήστε το in.gr στο Google News και μάθετε πρώτοι όλες τις ειδήσεις\n Προσθήκη του in.gr στην Google",
+      "issues": [],
+      "el": {
+        "title": "Απεργίες στην Ελλάδα: Ακινητοποιημένα τα ταξί στην Αθήνα και προγραμματισμένες κινητοποιήσεις στον δημόσιο τομέα",
+        "dek": "Τα ταξί στην Αθήνα θα σταματήσουν τη λειτουργία τους για 24 ώρες, οι εργαζόμενοι στον δημόσιο τομέα θα πραγματοποιήσουν στάση εργασίας και μια μεγάλη συγκέντρωση είναι προγραμματισμένη στην πλατεία Συντάγματος.",
+        "tldr": [
+          "Τα ταξί στην Αθήνα θα πραγματοποιήσουν 24ωρη απεργία από το πρωί της Τρίτης.",
+          "Οι εργαζόμενοι στον δημόσιο τομέα θα πραγματοποιήσουν στάση εργασίας από τις 12:00 έως τις 15:00.",
+          "Κεντρική συλλογική διαδήλωση είναι προγραμματισμένη στην πλατεία Συντάγματος το απόγευμα."
+        ]
+      },
+      "notified": true
     }
   },
   "sourceStatus": {
@@ -1479,13 +1615,13 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-14T06:34:00.074Z",
+      "at": "2026-12-14T07:43:40.007Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-14T06:34:00.861Z",
-      "items": 5
+      "at": "2026-12-14T07:43:40.528Z",
+      "items": 6
     },
     "civilprotection": {
       "ok": false,
@@ -1495,27 +1631,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-14T06:34:02.423Z",
+      "at": "2026-12-14T07:43:41.258Z",
       "items": 0
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-14T06:34:02.544Z",
+      "at": "2026-12-14T07:43:41.633Z",
       "items": 4
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-14T06:34:03.698Z",
+      "at": "2026-12-14T07:43:42.265Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-14T06:34:04.561Z",
-      "items": 5
+      "at": "2026-12-14T07:43:42.773Z",
+      "items": 6
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-14T06:34:05.257Z",
+      "at": "2026-12-14T07:43:43.462Z",
       "items": 10
     },
     "toi-greece": {
@@ -1526,22 +1662,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-14T06:34:05.870Z",
+      "at": "2026-12-14T07:43:43.855Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-14T06:34:05.968Z",
+      "at": "2026-12-14T07:43:43.931Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-14T06:34:06.068Z",
-      "items": 12
+      "at": "2026-12-14T07:43:44.122Z",
+      "items": 9
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-14T06:34:06.603Z",
+      "at": "2026-12-14T07:43:44.268Z",
       "items": 4
     },
     "ynet-greece": {
@@ -1551,12 +1687,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-14T06:34:01.478Z",
+      "at": "2026-12-14T07:43:40.718Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-14T06:34:07.291Z",
+      "at": "2026-12-14T07:43:44.710Z",
       "items": 0
     },
     "hcg": {
@@ -1567,33 +1703,34 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-14T06:34:09.037Z",
+      "at": "2026-12-14T07:43:46.172Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-14T06:34:09.231Z",
-      "items": 1
+      "at": "2026-12-14T07:43:46.366Z",
+      "items": 0
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-14T06:34:09.372Z",
+      "at": "2026-12-14T07:43:46.530Z",
       "items": 2
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-14T06:34:09.627Z",
+      "at": "2026-12-14T07:43:46.766Z",
       "items": 2
     },
     "gn-kathimerini": {
-      "ok": true,
-      "at": "2026-12-14T06:34:09.989Z",
-      "items": 7
+      "ok": false,
+      "at": "2026-12-14T07:43:47.216Z",
+      "error": "HTTP 429",
+      "fails": 1
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-14T06:34:10.300Z",
-      "items": 9
+      "at": "2026-12-14T07:43:47.622Z",
+      "items": 11
     }
   },
   "tgOffset": 829774786,
@@ -1928,40 +2065,29 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-14T06:34:11.834Z",
-    "considered": 40,
-    "picked": 4,
+    "at": "2026-12-14T07:43:48.642Z",
+    "considered": 19,
+    "picked": 1,
     "items": [
-      "✓ gct | Storms to Hit Southern Greece as Temperatures Drop to -12C",
-      "· gct | St Barbara Association Marks 63 Years With Sold-Out Feast Day Dinner Dance in Parramatta",
-      "· naftemporiki | ΟΛΘ: Παρακολούθηση της ποιότητας του αέρα σε 24ωρη βάση",
-      "· gct | Elon Musk’s Cryptic Warning of Tensions Over a Country Starting With ‘T’ Sparks Debate, Fr",
-      "· ingr | Τα σκάνδαλα και η θεσμική παραβατικότητα της κυβέρνησης και τα εισοδήματα μειώνουν και την",
-      "✓ ert | Σε 24ωρη απεργία προχωρούν τα ταξί αύριο – Σήμερα οι ανακοινώσεις για το πώς θα κινηθούν Μ",
-      "✓ gct | US Travellers Crown Greece Best Tourism Destination",
-      "· gct | Four Greek Mirage 2000-5s Replace F-16s at Paphos Air Base in Cyprus",
-      "· gct | 14 December: Saint Arrianos, the Persecutor Who Became a Martyr Drowned at Sea for His Fai",
-      "· gct | Greece to Surpass Italy and France in Public Debt Reduction",
-      "· ert | Σεισμός 5,8 Ρίχτερ στη βορειοδυτική Κίνα: Στους 61 οι νεκροί, δεκάδες εγκλωβισμένοι",
-      "· ingr | Σεισμός 5,8 Ρίχτερ στην Κίνα: Δεκάδες νεκροί και τραυματίες – Μάχη για την ανεύρεση επιζών",
-      "· gct | Meta Global Outage Hits Instagram, Facebook, WhatsApp, Messenger and Threads",
-      "· gct | John Paganis Celebrates Clarinda Victory with Greek Glendi in Heatherton",
-      "· gct | Marie Constantinidis’ Eight-Hour Wait During Miscarriage at Blacktown Hospital Sparks Call",
-      "· gct | NSW Remembers Bondi One Year On: “We Will Never Forget Those We Lost”",
-      "· gn-kathimerini | Κίνα: Σεισμός 5,8 βαθμών στην Γκανσού σκότωσε τουλάχιστον 61 ανθρώπους - Kathimerini",
-      "· gct | ASD warns of fake IT support scams on Microsoft Teams as Microsoft rushes fix for exploite",
-      "✓ naftemporiki | 12 SOS για τις 120 δόσεις για τα χρέη στην εφορία: Τα «μυστικά» και οι παγίδες",
-      "· ert | Ρωσία: Πυρκαγιά σε βιομηχανική μονάδα μετά από επίθεση με drones",
-      "· naftemporiki | Κίνα: Τουλάχιστον 61 νεκροί από σεισμό 5,8 Ρίχτερ – Χιλιάδες σπίτια κατέρρευσαν, μάχη σε σ",
-      "· ingr | Ξεθωριάζει το όραμα της επιμήκυνσης της τουριστικής περιόδου",
-      "· gct | US Spy Plane Bound for Souda Bay, Crete, Diverts After Apparent French Airspace Refusal",
-      "· gct | Greece Leads the EU in Sheep and Goat Milk, Eurostat Figures Show",
-      "· ingr | Στενά του Ορμούζ: Πυρκαγιά σε δεξαμενόπλοιο που επλήγη από άγνωστο βλήμα",
-      "· ingr | Κίνα: Δεκάδες οι νεκροί από τον σεισμό των 5,8 ρίχτερ – Καταρρεύσεις κτιρίων",
-      "· gct | Larissa’s Leonidas Taliadouros Named on Forbes List of Top Greeks Under 30",
-      "· ert | Ισραήλ: Τη σύσταση εξεταστικής επιτροπής για την 7η Οκτωβρίου θα εγκρίνει σήμερα ο Άιζενκο",
-      "· ingr | Ινδία: Τουλάχιστον 2 νεκροί και δεκάδες παγιδευμένοι εξαιτίας έκρηξης σε ανθρακωρυχείο",
-      "· ingr | Σερβία: Ημέρα εθνικού πένθους στη Βόρεια Μακεδονία σε ένδειξη αλληλεγγύης προς τον σερβικό"
+      "· naftemporiki | Φωτιά σε κτίριο 12 ορόφων στην Κωνσταντινούπολη: 16 άτομα μεταφέρθηκαν στο νοσοκομείο",
+      "· migration | 31.12.2026. Λίστα υποθέσεων ασύλου των οποίων οι άδειες διαμονής είναι έτοιμες προς παράδο",
+      "· migration | 30.12.2026. Λίστα υποθέσεων ασύλου των οποίων οι άδειες διαμονής είναι έτοιμες προς παράδο",
+      "· migration | 29.12.2026. Λίστα υποθέσεων ασύλου των οποίων οι άδειες διαμονής είναι έτοιμες προς παράδο",
+      "· migration | 28.12.2026. Λίστα υποθέσεων ασύλου των οποίων οι άδειες διαμονής είναι έτοιμες προς παράδο",
+      "· migration | 24.12.2026. Λίστα υποθέσεων ασύλου των οποίων οι άδειες διαμονής είναι έτοιμες προς παράδο",
+      "· migration | 23.12.2026. Λίστα υποθέσεων ασύλου των οποίων οι άδειες διαμονής είναι έτοιμες προς παράδο",
+      "· gct | Haut Mazw Productions Sues Giorgos Mazonakis’ Heirs as Legal Battle Over His Legacy Begins",
+      "· ert | Το Ισραήλ αλλάζει στάση προς τη Γάζα και μιλά για «ανθρώπινη τραγωδία» – «Ξέπλυμα των εγκλ",
+      "✓ ingr | Απεργία: Χειρόφρενο στα ταξί, στάση εργασίας στο Δημόσιο και συλλαλητήριο στο Σύνταγμα αύρ",
+      "· ingr | Κωνσταντινούπολη: Φωτιά σε 12ώροφο κτίριο – Απεγκλωβίστηκαν 30 άτομα",
+      "· gn-iefimerida | Φωτιά σε 12ώροφη πολυκατοικία στην Κωνσταντινούπολη - Δεκάδες ένοικοι απεγκλωβίστηκαν από ",
+      "· naftemporiki | Κλειδί τα δίκτυα δορυφόρων για την ασφάλεια της Ευρώπης",
+      "· ingr | Επιτόκια: Νέα αύξηση από την ΕΚΤ – Οι επιπτώσεις στα δάνεια",
+      "· naftemporiki | Κίριλ Ντμιτρίεφ: Ο εκπρόσωπος του Κρεμλίνου συμμετείχε σε φόρουμ επενδυτών της G20 στο Μαϊ",
+      "· ert | Κωνσταντινούπολη: Φωτιά σε 12ώροφο κτίριο – Απεγκλωβίστηκαν 30 άτομα, 16 στο νοσοκομείο",
+      "· ingr | Από την πύλη του Ναού της Αναστάσεως στην κορυφή του ΟΗΕ; – Η άνοδος και οι «σκιές» της Λά",
+      "· gn-iefimerida | Φονικός σεισμός 5,8 Ρίχτερ στην Κίνα -Τουλάχιστον 61 νεκροί, δεκάδες εγκλωβισμένοι στα συν",
+      "· gn-iefimerida | Συγκέντρωση του Ρουβίκωνα έξω από το Μέγαρο Μαξίμου για την ακρίβεια - iefimerida.gr"
     ]
   },
   "evergreenDone": [
