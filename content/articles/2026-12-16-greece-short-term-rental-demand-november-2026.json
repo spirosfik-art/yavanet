@@ -1,0 +1,56 @@
+{
+  "slug": "greece-short-term-rental-demand-november-2026",
+  "section": "real-estate",
+  "publishedAt": "2026-12-16T03:03:11+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": "Greece",
+  "sources": [
+    {
+      "name": "Greek City Times",
+      "url": "https://greekcitytimes.com/2026/12/16/short-term-rental-demand/"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/28589000/pexels-photo-28589000.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Charming view of residential buildings in Athens, Greece along a tranquil street and railway.",
+    "credit": "Photo: Uiliam Nörnberg / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/street-view-of-residential-apartments-in-athens-28589000/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "ירידה בביקוש לדירות נופש ביוון בחודש נובמבר",
+    "dek": "נתוני חברת AirDNA מראים צניחה של 12.7 אחוזים בלילות שנסגרו בהשוואה לתקופה המקבילה אשתקד, כאשר באיים נרשמו הפגיעות הגדולות ביותר.",
+    "tldr": [
+      "ירידה של 12.7% בביקוש לדירות נופש ביוון בנובמבר.",
+      "באים כמו קורפו והקיקלאדות נרשמו ירידות חדות של עשרות אחוזים.",
+      "הערים הגדולות אתונה וסלוניקי שמרו על יציבות יחסית בהשוואה לאיים."
+    ],
+    "means": "הנתונים מעידים על העמקת העונתיות בשוק השכרת הדירות לטווח קצר ביוון, מה שעשוי לעניין משקיעים המחפשים נתונים על תשואות באזורים השונים.",
+    "body": "נתונים חדשים שפרסמה חברת האנליטיקה AirDNA מעלים כי הביקוש לדירות נופש ביוון ירד ב-12.7 אחוזים בחודש נובמבר בהשוואה לתקופה המקבילה אשתקד. מספר הלילות שהוזמנו במסגרת זו ירד ל-654 אלף. האיים הפופולריים ספגו את הפגיעות המשמעותיות ביותר, ובראשם קורפו עם ירידה של 35.1 אחוזים והקיקלאדות עם ירידה של 28.1 אחוזים. מנגד, הערים הגדולות הציגו נתונים מתונים יותר: בסלוניקי ירד הביקוש ב-8.4 אחוזים, ובאתונה נרשמה ירידה של 11.5 אחוזים, כאשר הבירה אף רשמה עלייה קלה בהכנסות בזכות עלייה במחיר הממוצע ללילה."
+  },
+  "en": {
+    "title": "Greece Short-Term Rental Demand Falls in November",
+    "dek": "Data from AirDNA shows a 12.7 per cent drop in booked nights across Greece compared to the previous year, led by steep declines on the islands.",
+    "tldr": [
+      "Short-term rental demand in Greece dropped 12.7% in November.",
+      "Corfu and the Cyclades recorded the sharpest declines in stays.",
+      "Athens and Thessaloniki held up better than the popular islands."
+    ],
+    "means": "The figures highlight deeper seasonality in the Greek short-term rental market, providing key performance data for property investors.",
+    "body": "New data from analytics firm AirDNA shows that short-term rental demand in Greece fell 12.7 per cent in November compared with a year earlier, with booked nights dropping to 654,000. Popular islands took the heaviest blow, as stays on Corfu dropped 35.1 per cent and nights in the Cyclades fell 28.1 per cent. In contrast, the two largest cities held up better, with Thessaloniki recording an 8.4 per cent drop and Athens seeing an 11.5 per cent decrease in nights, while the capital managed to maintain revenue growth through higher average daily rates."
+  },
+  "meta": {
+    "itemId": "490ad993ef42",
+    "imageQuery": "Athens apartments",
+    "sourceHash": "a57a477c69a0",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-16T01:03:12.108Z",
+    "official": false
+  }
+}
