@@ -1,0 +1,59 @@
+{
+  "slug": "athens-air-pollution-eu-fines",
+  "section": "living",
+  "publishedAt": "2026-12-17T09:11:51+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": {
+    "lat": 37.9838,
+    "lon": 23.7275
+  },
+  "sources": [
+    {
+      "name": "Greek City Times",
+      "url": "https://greekcitytimes.com/2026/12/17/athens-air-pollution/"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/15241674/pexels-photo-15241674.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "View of the Parthenon at the Acropolis in Athens, Greece, surrounded by scaffolding during restoration work.",
+    "credit": "Photo: Diego F. Parra / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/hill-of-parthenon-in-athens-15241674/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "אתונה: הנציבות האירופאית מזהירה מפני קנסות עקב זיהום אוויר",
+    "dek": "הנציבות האירופאית העבירה אזהרה חדשה לממשלה ונתנה חודשיים להגיב לפסיקת בית הדין משנת 2023.",
+    "tldr": [
+      "הנציבות האירופאית פנתה לממשלה בנושא זיהום האוויר באתונה.",
+      "ניתנו חודשיים לתגובה רשמית טרם צעדים משפטיים נוספים.",
+      "המקרה מתרכז בחריגות ערכי חנקן דו-חמצני מאז 2010."
+    ],
+    "means": "לתושבים ולשוהים באתונה חשוב להכיר את העדכונים הרשמיים על תקנות איכות הסביבה וההליכים המשפטיים מול האיחוד האירופי.",
+    "body": "הנציבות האירופאית שלחה מכתב אזהרה חדש לממשלת יוון ודרשה צעדים בנושא זיהום האוויר באתונה בתוך חודשיים. הפנייה מגיעה בעקבות פסיקת בית הדין האירופי לצדק מיום 16 בפברואר 2023, שקבעה כי יוון חרגה ממגבלות האיחוד האירופי לגבי גז חנקן דו-חמצני. לפי נתונים שהעבירו הרשויות ביוון לבריסל, החריגות נמשכו מדי שנה עד שנת 2025. במידה שהמענה היווני לא יספק את הנציבות, התיק עשוי לחזור לבית הדין האירופי בדרישה להטלת קנסות כספיים. בנוסף, הנציבות מקדמת הליכים נגד יוון בנושאים נוספים הכוללים מערכות תחבורה חכמות, ביצועי אנרגיה בבניינים וחסמים רגולטוריים בתחום האנרגיה המתחדשת."
+  },
+  "en": {
+    "title": "Athens faces possible EU fines over air pollution standards",
+    "dek": "The European Commission gave the government two months to respond following a 2023 court ruling on nitrogen dioxide limits.",
+    "tldr": [
+      "The European Commission sent a new warning letter regarding Athens air pollution.",
+      "Greek authorities have two months to comply with the 2023 European Court of Justice ruling.",
+      "Discussions center on nitrogen dioxide breaches dating back to 2010."
+    ],
+    "means": "Residents and stakeholders in Athens should follow official updates regarding EU environmental regulations and compliance procedures.",
+    "body": "The European Commission has sent a new warning letter to Greece, giving the government two months to comply with a 2023 court ruling regarding air pollution in Athens. The case centers on nitrogen dioxide breaches that the European Court of Justice found to have violated EU limits. According to data provided by Greek authorities to Brussels, the breaches continued annually through 2025. If the Commission finds the official response unsatisfactory, it may refer Greece back to the EU's top court and seek financial penalties. In parallel, the Commission has advanced separate legal steps concerning intelligent transport systems, building energy performance, and renewable energy installation services."
+  },
+  "meta": {
+    "itemId": "7686c41df183",
+    "imageQuery": "Athens air pollution Acropolis",
+    "sourceHash": "0f41bb7d3f92",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-17T07:11:52.690Z",
+    "official": false
+  }
+}

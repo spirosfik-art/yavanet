@@ -1,0 +1,60 @@
+{
+  "slug": "us-house-eastern-mediterranean-gateway-act",
+  "section": "israelis",
+  "publishedAt": "2026-12-17T09:11:42+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": {
+    "lat": 37.9838,
+    "lng": 23.7275,
+    "name": "אתונה"
+  },
+  "sources": [
+    {
+      "name": "Greek City Times",
+      "url": "https://greekcitytimes.com/2026/12/17/us-house-passes-eastern-mediterranean-gateway-act/"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/20417783/pexels-photo-20417783.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "A striking view of the US Capitol dome with flag and blue sky in Washington, DC.",
+    "credit": "Photo: Ivan Dražić / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/us-capitol-in-washington-dc-20417783/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "יוון וישראל כלולות בחקיקה חדשה של בית הנבחרים בארה\"ב",
+    "dek": "בית הנבחרים האמריקאי אישר את חוק שער המזרח התיכון והים התיכון, המעניק עדיפות אזורית לשיתופי פעולה באנרגיה וביטחון בהשתתפות יוון, קפריסין וישראל.",
+    "tldr": [
+      "בית הנבחרים בארה\"ב אישר את חוק שער הים התיכון המזרחי.",
+      "החקיקה מגדירה את יוון, קפריסין, ישראל ומצרים כמדינות באזור המוקד.",
+      "הצעד דורש עדיין את אישור הסנאט וחתימת נשיא ארצות הברית."
+    ],
+    "means": "החקיקה עשויה לחזק את שיתופי הפעולה האזוריים באנרגיה ובתשתיות בין ישראל, יוון וקפריסין במסגרת מדיניות החוץ של ארצות הברית.",
+    "body": "בית הנבחרים של ארצות הברית אישר בהצבעה קולית את חוק שער הים התיכון המזרחי (Eastern Mediterranean Gateway Act), הצעת חוק דו-מפלגתית שנועדה להציב את אזור הים התיכון המזרחי בראש סדר העדיפויות של מדיניות החוץ האמריקאית. כך דיווחה כתבת העיתון קאתמריני, לנה ארגירי.\n\nעל פי נוסח הצעת החוק, אזור הים התיכון המזרחי יזכה לעדיפות בתחומי ביטחון אנרגטי ושיתוף פעולה ביטחוני. ההגדרה הרשמית של המדינות הכלולות בחוק כוללת את יוון, קפריסין, ישראל ומצרים.\n\nהחקיקה מתייחסת גם למסגרות אזוריות קיימות, בהן פורמט \"3+1\" הכולל את יוון, קפריסין, ישראל וארצות הברית, פורום הגז של הים התיכון והסכמי אברהם, וכן תומכת בחיבורי תשתיות אנרגיה כמו כבל החשמל התת-ימי בין יוון, קפריסין וישראל.\n\nכדי שהצעת החוק תהפוך לחוק רשמי, עליה לעבור אישור בסנאט האמריקאי ולאחר מכן חתימה של נשיא ארצות הברית דונלד טראמפ."
+  },
+  "en": {
+    "title": "US House Passes Eastern Mediterranean Gateway Act",
+    "dek": "The US House of Representatives approved a bipartisan bill prioritizing the Eastern Mediterranean, officially including Greece, Cyprus, Israel, and Egypt.",
+    "tldr": [
+      "The US House passed the Eastern Mediterranean Gateway Act by voice vote.",
+      "The legislation lists Greece, Cyprus, Israel, and Egypt in its regional framework.",
+      "The bill still requires approval by the US Senate and the signature of the President."
+    ],
+    "means": "The legislative framework aims to prioritize energy security and defense cooperation in the region, impacting joint infrastructure initiatives involving Greece and Israel.",
+    "body": "The US House of Representatives has passed the Eastern Mediterranean Gateway Act, a bipartisan bill designed to make the Eastern Mediterranean a priority in United States foreign policy. Kathimerini correspondent Lena Argiri reported the approval on X, noting that the measure passed by voice vote.\n\nUnder the legislation, the Secretary of State is directed to prioritize the Eastern Mediterranean region with a focus on energy security and defense cooperation. The bill explicitly defines Greece, the Republic of Cyprus, Israel, and Egypt as the countries covered by the act.\n\nThe measure also references existing regional frameworks, including the Greece-Cyprus-Israel-US 3+1 format, the East Mediterranean Gas Forum, and the Abraham Accords. It highlights key energy infrastructure projects, such as the Great Sea Interconnector linking Greece, Cyprus, and Israel.\n\nTo become law, the legislation must still pass the United States Senate and be signed by President Donald Trump."
+  },
+  "meta": {
+    "itemId": "fe69778f6dc7",
+    "imageQuery": "US Capitol building Washington DC",
+    "sourceHash": "4c4487a2d34b",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-17T07:11:43.530Z",
+    "official": false
+  }
+}
