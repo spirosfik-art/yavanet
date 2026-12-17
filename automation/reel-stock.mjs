@@ -76,7 +76,7 @@ async function pickTtsModel() {
 function durOf(f) { return Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]).toString().trim()) || 0; }
 async function transcribe(wav, i) {
   try {
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GK}`, { method: "POST", headers: { "content-type": "application/json" }, signal: AbortSignal.timeout(60000),
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key=${GK}`, { method: "POST", headers: { "content-type": "application/json" }, signal: AbortSignal.timeout(60000),
       body: JSON.stringify({ contents: [{ parts: [{ text: "Transcribe this audio exactly, in the original language. Output only the transcript." }, { inlineData: { mimeType: "audio/wav", data: fs.readFileSync(wav).toString("base64") } }] }] }) });
     const j = await r.json();
     log("ΑΠΟΜΑΓΝΗΤΟΦΩΝΗΣΗ", i, (j.candidates?.[0]?.content?.parts?.[0]?.text || JSON.stringify(j).slice(0, 120)).replace(/\s+/g, " ").slice(0, 220));
