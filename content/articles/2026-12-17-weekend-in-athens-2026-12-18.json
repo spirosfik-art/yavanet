@@ -9,8 +9,13 @@
   "breaking": false,
   "geo": null,
   "image": {
-    "type": "art",
-    "key": "people"
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/3892912/pexels-photo-3892912.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "A bustling crowd fills the stadium under a clear evening sky, creating a vibrant atmosphere.",
+    "credit": "Photo: Luis Quintero / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/photo-of-stadium-during-dawn-3892912/",
+    "license": "Pexels License",
+    "fallbackKey": "people"
   },
   "sources": [
     {
@@ -67,6 +72,7 @@
     "itemId": "weekend-2026-12-18",
     "auto": "weekend",
     "imageQuery": "Athens evening concert crowd",
-    "checkedAt": "2026-12-17T15:57:55+02:00"
+    "checkedAt": "2026-12-17T15:57:55+02:00",
+    "photoTried": true
   }
 }
