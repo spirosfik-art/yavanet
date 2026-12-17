@@ -9,6 +9,8 @@ const DAILY = [
   ["20:40", null, "ig-stories.yml", { kind: "evening", publish: "yes", sched: "1" }],
   // 3D reel «בונים את יוון»: φτιάχνεται Δευ/Τετ/Παρ και στέλνεται στο Telegram· ανεβαίνει μόνο με έγκριση
   ["10:20", [1, 3, 5], "build3d.yml", { notify: "yes" }],
+  // 17/12/2026: ξανά 1 reel την ημέρα αυτόματα (από οδηγό του site), βράδυ που πάει καλύτερα
+  ["19:05", null, "meta.yml", { task: "reel", mode: "guide" }],
 ];
 function athens(d) {
   const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Athens", hour: "2-digit", minute: "2-digit", hour12: false, weekday: "short" }).formatToParts(d).map((x) => [x.type, x.value]));
