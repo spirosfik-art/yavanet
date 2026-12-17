@@ -1190,39 +1190,59 @@
     "2c559ef37694": 1797457202266,
     "49d6d34c9a0e": 1797457202266,
     "d78d7f37f051": 1797457202266,
-    "0a62e3baa5d9": 1797457202266
+    "0a62e3baa5d9": 1797457202266,
+    "af0dd189d0b1": 1797469359303,
+    "d60bf0535592": 1797469359303,
+    "fe69778f6dc7": 1797469359303,
+    "2f16264aa8f6": 1797469359303,
+    "381f775044e0": 1797469359303,
+    "9d9a1ab294d5": 1797469359303,
+    "4b57957f7aff": 1797469359303,
+    "7ac99aa7c014": 1797469359303,
+    "2931282f44eb": 1797469359303,
+    "8e00ae9ddfe8": 1797469359303,
+    "ee5d8fb5d2bf": 1797469359303,
+    "7c7b1394a96a": 1797469359303,
+    "f0c92c5e91b7": 1797469359303,
+    "7686c41df183": 1797469359303,
+    "da7d9dcec4ec": 1797469359303,
+    "1675e7f5c063": 1797469359303,
+    "ea1ccd0bb21f": 1797469359303,
+    "93a900672011": 1797469359303,
+    "077a9b342203": 1797469359303,
+    "3b100468d7c7": 1797469359303
   },
   "pending": {
-    "a0792e": {
-      "createdAt": 1797450150301,
+    "c633a0": {
+      "createdAt": 1797469393886,
       "item": {
-        "title": "Προαστιακός: Διακοπή κυκλοφορίας στο τμήμα Άνω Λιόσια -Νέα Πέραμος λόγω πυρκαγιάς στον Ασπρόπυργο - iefimerida.gr",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9seU5YWlFxQVozUnZwSUUzYU1BWG5pcWZfdmlBV3VuMVpuWlBRWnE4M3dtVXFnZWVDWVJiV2o0T3I4LWN0NmdrR09iQURaYzBVN0t2Q3RCbG0tOGp5b2ZPRmZzbFk0a2ZBSUMxR2x6ZnNBR3RVNDREaGFMcXhId00?oc=5",
-        "summary": "Προαστιακός: Διακοπή κυκλοφορίας στο τμήμα Άνω Λιόσια -Νέα Πέραμος λόγω πυρκαγιάς στον Ασπρόπυργο &nbsp;&nbsp; iefimerida.gr",
-        "published": "Wed, 16 Dec 2026 17:00:00 GMT",
-        "id": "5d53c14b4fc9",
-        "sourceId": "gn-iefimerida",
-        "sourceName": "iefimerida (μέσω Google News)",
+        "title": "US House Passes Eastern Mediterranean Gateway Act Backing Greece and Cyprus",
+        "url": "https://greekcitytimes.com/2026/12/17/us-house-passes-eastern-mediterranean-gateway-act/",
+        "summary": "The US House of Representatives has passed the Eastern Mediterranean Gateway Act, a bipartisan bill that would make the Eastern Mediterranean a priority of US foreign policy.\n The post US House Passes Eastern Mediterranean Gateway Act Backing Greece and Cyprus appeared first on Greek City Times .",
+        "published": "Thu, 17 Dec 2026 00:48:56 +0000",
+        "id": "fe69778f6dc7",
+        "sourceId": "gct",
+        "sourceName": "Greek City Times",
         "official": false,
         "emergency": false,
         "sectionHint": "politics",
         "strike": false
       },
       "pick": {
-        "id": "5d53c14b4fc9",
-        "section": "breaking",
-        "priority": 9,
+        "id": "fe69778f6dc7",
+        "section": "israelis",
+        "priority": 8,
         "sensitive": true,
-        "breaking": true,
-        "reason": "Forest fire near Aspropyrgos causing major disruption to the Proastiakos suburban railway network, affecting travellers.",
+        "breaking": false,
+        "reason": "The US House passed the Eastern Mediterranean Gateway Act, a bipartisan bill enhancing security and strategic cooperation between the US, Greece, Cyprus, Israel, and Egypt.",
         "item": {
-          "title": "Προαστιακός: Διακοπή κυκλοφορίας στο τμήμα Άνω Λιόσια -Νέα Πέραμος λόγω πυρκαγιάς στον Ασπρόπυργο - iefimerida.gr",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9seU5YWlFxQVozUnZwSUUzYU1BWG5pcWZfdmlBV3VuMVpuWlBRWnE4M3dtVXFnZWVDWVJiV2o0T3I4LWN0NmdrR09iQURaYzBVN0t2Q3RCbG0tOGp5b2ZPRmZzbFk0a2ZBSUMxR2x6ZnNBR3RVNDREaGFMcXhId00?oc=5",
-          "summary": "Προαστιακός: Διακοπή κυκλοφορίας στο τμήμα Άνω Λιόσια -Νέα Πέραμος λόγω πυρκαγιάς στον Ασπρόπυργο &nbsp;&nbsp; iefimerida.gr",
-          "published": "Wed, 16 Dec 2026 17:00:00 GMT",
-          "id": "5d53c14b4fc9",
-          "sourceId": "gn-iefimerida",
-          "sourceName": "iefimerida (μέσω Google News)",
+          "title": "US House Passes Eastern Mediterranean Gateway Act Backing Greece and Cyprus",
+          "url": "https://greekcitytimes.com/2026/12/17/us-house-passes-eastern-mediterranean-gateway-act/",
+          "summary": "The US House of Representatives has passed the Eastern Mediterranean Gateway Act, a bipartisan bill that would make the Eastern Mediterranean a priority of US foreign policy.\n The post US House Passes Eastern Mediterranean Gateway Act Backing Greece and Cyprus appeared first on Greek City Times .",
+          "published": "Thu, 17 Dec 2026 00:48:56 +0000",
+          "id": "fe69778f6dc7",
+          "sourceId": "gct",
+          "sourceName": "Greek City Times",
           "official": false,
           "emergency": false,
           "sectionHint": "politics",
@@ -1230,103 +1250,101 @@
         }
       },
       "draft": {
-        "slug": "proastiakos-train-halt-aspropyrgos-fire",
-        "section": "breaking",
+        "slug": "us-house-passes-eastern-mediterranean-gateway-act",
+        "section": "israelis",
         "sensitive": true,
-        "breaking": true,
-        "geo": {
-          "lat": 38.07,
-          "lng": 23.58
-        },
+        "breaking": false,
+        "geo": null,
         "strike": null,
         "alert": {
-          "he": "שריפה באתונה",
-          "fire in athens": "Fire in Athens"
+          "he": "שיתוף פעולה אזורי",
+          "en": "Regional Cooperation"
         },
-        "imageKey": "fire",
-        "imageQuery": "fire smoke greece train tracks",
+        "imageKey": "politics",
+        "imageQuery": "us congress building architecture",
         "he": {
-          "title": "שריפה באספרופירגוס: הפסקת תנועת הרכבות בקו אנו ליאוסיה-נאה פראמוס",
-          "seoTitle": "שריפה באתונה: הפסקת רכבות בקו אנו ליאוסיה-נאה פראמוס",
-          "seoDesc": "עדכון לטסים לאתונה: שריפה באספרופירגוס עצרה את תנועת רכבות הפרואוסטיאקוס בקטע שבין אנו ליאוסיה לנאה פראמוס. בדקו עדכונים לפני נסיעה.",
+          "title": "בית הנבחרים בארה\"ב אישר את חוק השער למזרח התיכון",
+          "seoTitle": "חוק השער למזרח התיכון באישור בית הנבחרים בארה\"ב\",\n    seoDesc: \"בית הנבחרים בארה\"ב אישר את חוק השער למזרח התיכון הכולל את ישראל, יוון וקפריסין. גלו את הפרטים המרכזיים על שיתופי הפעולה האזוריים.",
           "keywords": [
-            "שריפה ביוון",
-            "אתונה היום",
-            "רכבת באתונה",
-            "חדשות יוון"
+            "יוון",
+            "ישראל",
+            "ארהב",
+            "מזרח התיכון",
+            "שיתוף פעולה"
           ],
-          "dek": "שריפה שפרצה באספרופירגוס הובילה להפסקת תנועת הרכבות בקו הפרואוסטיאקוס בקטע שבין אנו ליאוסיה לנאה פראמוס.",
+          "dek": "בית הנבחרים האמריקאי אישר הצעת חוק המעניקה עדיפות מדינית למזרח התיכון ומציינת במפורש את שיתוף הפעולה בין ישראל, יוון, קפריסין וארה\"ב.",
           "tldr": [
-            "שריפה פרצה באזור אספרופירגוס שבאתונה",
-            "תנועת רכבות הפרואוסטיאקוס הופסקה זמנית",
-            "השיבושים חלים בקטע שבין אנו ליאוסיה לנאה פראמוס"
+            "בית הנבחרים בארה\"ב אישר את חוק השער למזרח התיכון.",
+            "החוק מגדיר את יוון, קפריסין, ישראל ומצרים כמדינות היעד.",
+            "כדי להיכנס לתוקף, החוק דורש אישור סנאט וחתימת נשיא."
           ],
-          "means": "אם אתם מתכננים נסיעה ברכבת הפרברית באזור אתונה, שימו לב לעדכונים על שיבושים ותנועת רכבות. מומלץ לבדוק מראש את מצב הקווים ולבחור באמצעי תחבורה חלופיים במידת הצורך.",
-          "body": "## מה קרה באספרופירגוס\nשריפה שפרצה באזור אספרופירגוס הובילה להחלטה על הפסקת תנועת הרכבות בקו הפרברי (פרואוסטיאקוס). מדובר באירוע מקומי שמשפיע באופן ישיר על רשת התחבורה באזור המטרופולין של אתונה.\n\n## אילו קווים מושפעים מההפסקה\nהפסקת התנועה חלה בקטע המסילה שבין אנו ליאוסיה לבין נאה פראמוס. הרשויות נדרשו לצעד זה כדי לאפשר טיפול בשריפה ושמירה על בטיחות הנוסעים והצוותים בשטח.\n\n## הנחיות לנוסעים בקווי הרכבת\nנוסעים הנמצאים באזור או מתכננים נסיעות המסתמכות על קו זה נדרשים להתעדכן בשינויים מול רשויות התחבורה המקומיות. מומלץ להישאר מעודכנים בפרסומים הרשמיים.\n\n## שאלות נפוצות\n**האם תנועת הרכבות פועלת בין אנו ליאוסיה לנאה פראמוס?**\nלא, התנועה בקטע זה הופסקה עקב שריפה שהתפתחה באזור אספרופירגוס.\n\n**איפה אפשר לבדוק עדכונים על חזרת הרכבות לפעילות?**\nיש לבדוק את ההודעות העדכניות של חברות הרכבות והתחבורה המקומיות ביוון."
+          "means": "עבור ישראלים המתעניינים בקשרים האזוריים או בפרויקטי תשתית משותפים כמו חיבורי חשמל ואנרגיה בין ישראל, יוון וקפריסין, מדובר בצעד נוסף המהדק את הבסיס האסטרטגי באזור. אין כרגע השפעה ישירה ומיידית על תיירים או תושבים, אך כדאי לעקוב אחר התקדמות החקיקה בסנאט האמריקאי.",
+          "body": "## מהו חוק השער למזרח התיכון?\n\nבית הנבחרים של ארצות הברית אישר השבוע את חוק השער למזרח התיכון (Eastern Mediterranean Gateway Act), הצעת חוק דו-מפלגתית שמטרתה להציב את אזור מזרח הים התיכון בעדיפות עליונה במדיניות החוץ האמריקאית. החוק נועד להניח את היסודות לאסטרטגיה של ארצות הברית בנוגע למסדרון הכלכלי המחבר בין הודו, המזרח התיכון ואירופה (IMEC).\n\nהצעת החוק הוגשה במקור במאי 2025 על ידי חברי הקונגרס בראד שניידר וגัส ביליראקיס, וזכתה לאישור ועדת החוץ של בית הנבחרים בינואר 2026. הכתבת לנה ארגירי דיווחה מוושינגטון כי השלב הבא שעומד בפני הצעת החוק הוא אישור בסנאט האמריקאי.\n\n## מעמדן של ישראל, יוון וקפריסין בחוק\n\nאחד ההיבטים המרכזיים עבור אתונה וניקוסיה הוא הגדרת האזור הגיאוגרפי במסגרת החקיקה. החוק מגדיר במפורש את יוון, קפריסין, ישראל ומצרים כמדינות השוכנות במזרח הים התיכון שנכללות במסגרת זו.\n\nהחוק מעניק גיבוי למסגרות שיתוף פעולה אזוריות קיימות, ובראשן פורמט \"3+1\" המשלב את יוון, קפריסין, ישראל וארצות הברית, לצד פורום גז מזרח הים התיכון והסכמי אברהם. הנוסח קובע כי יש לחדש את פגישות פורמט ה3+1 ברמת מזכיר המדינה של ארה\"ב ושרות החוץ של המדינות המשתתפות.\n\n## תשתיות אנרגיה ופרויקטים משותפים\n\nתשתיות אנרגיה ואספקה תופסות מקום בולט בהצעת החוק. במסמך מצוין כי פרויקטים כמו כבל החשמל התת-ימי היוצר חיבור בין יוון, קפריסין ישראל (Great Sea Interconnector), חיבור החשמל בין יוון למצרים (GREGY), וצינורות גז שונים משחקים תפקיד מפתח בביטחון האנרגיה של אירופה.\n\nפרויקטים אלו מתוארים כשלד המרכזי שנועד לחבר בין הודו, המפרץ הפרסי ואירופה דרך מזרח הים התיכון. חברי הקונגרס מציינים כי מסדרון IMEC מהווה אלטרנטיבה אסטרטגית ליוזמת \"החגורה והדרך\" של צ׳ינא.\n\n## שלבים הבאים בחקיקה\n\nכדי שהצעת החוק תהפוך לחוק רשמי בארצות הברית, היא נדרשת לעבור את אישור הסנאט ולאחר מכן לקבל את חתימתו של נשיא ארצות הברית, דונלד טראמפ. חלק מהסעיפים הכלולים בחוק כבר שולבו בטקסט המוסכם של חוק ההגנה הלאומית האמריקאי לשנת הכספים 2027.\n\n## שאלות נפוצות\n\n**האם החוק כבר אושר סופית בארצות הברית?**\nלא, החוק אושר בינתיים בבית הנבחרים בלבד, וצפוי לעבור להצבעה ולאישור בסנאט טרם הגעתו לחתימת הנשיא.\n\n**אילו מדינות נכללות בהגדרת האזור בחוק?**\nהחוק מגדיר במפורש את יוון, קפריסין, ישראל ומצרים כמדינות המזרח הים התיכון המכוסות בחקיקה זו.\n\n**היכן ניתן לבדוק את סטטוס החקיקה המלא?**\nניתן לעקוב אחר דיווחים רשמיים מקומיים או פלטפורמות חדשות המכסות את פעילות הקונגרס האמריקאי ויחסי החוץ."
         },
         "en": {
-          "title": "Aspropyrgos fire halts Proastiakos trains between Ano Liosia and Nea Peramos",
-          "seoTitle": "Athens fire: Proastiakos train halt between Ano Liosia and Nea Peramos",
-          "seoDesc": "Proastiakos train service halted between Ano Liosia and Nea Peramos due to a fire in Aspropyrgos. Check updates before traveling in Athens.",
+          "title": "US House Passes Eastern Mediterranean Gateway Act",
+          "seoTitle": "US House Passes Eastern Mediterranean Gateway Act",
+          "seoDesc": "The US House passed the Eastern Mediterranean Gateway Act, prioritizing regional cooperation between Greece, Cyprus, Israel, and Egypt.",
           "keywords": [
-            "fire in athens",
-            "proastiakos train greece",
-            "aspropyrgos fire",
-            "athens transport news"
+            "Greece",
+            "Israel",
+            "US Congress",
+            "Eastern Mediterranean",
+            "IMEC"
           ],
-          "dek": "A fire in Aspropyrgos has disrupted Proastiakos suburban train services on the section between Ano Liosia and Nea Peramos.",
+          "dek": "The US House of Representatives approved a bipartisan bill prioritizing US foreign policy in the Eastern Mediterranean, including Greece, Cyprus, and Israel.",
           "tldr": [
-            "A fire broke out in the Aspropyrgos area near Athens",
-            "Proastiakos suburban train traffic has been temporarily halted",
-            "The disruption affects the Ano Liosia to Nea Peramos section"
+            "The US House passed the Eastern Mediterranean Gateway Act.",
+            "Greece, Cyprus, Israel, and Egypt are designated as covered countries.",
+            "The bill requires Senate approval and the President's signature to become law."
           ],
-          "means": "If you are traveling around Athens and plan to use the suburban railway, check the latest updates regarding service suspensions. Consider alternative transportation options and allow extra time for your journey.",
-          "body": "## The Incident in Aspropyrgos\nA fire that broke out in the Aspropyrgos area has forced a temporary halt in Proastiakos suburban train operations. Authorities implemented the stoppage to ensure safety while managing the fire incident near the tracks.\n\nAffecting the wider transport network around the Greek capital, the situation requires close monitoring by anyone moving through the western sectors of the metropolitan area.\n\n## Affected Rail Sections\nThe traffic suspension specifically impacts the line segment connecting Ano Liosia and Nea Peramos. Trains on this route are not running through the affected zone until further notice from the transport operators.\n\nPassengers are advised to follow official announcements from railway authorities for the resumption of normal schedules.\n\n## FAQ\n**Are trains running between Ano Liosia and Nea Peramos?**\nNo, train traffic on this section has been suspended due to a fire in Aspropyrgos.\n\n**Where can travelers check for service updates?**\nUpdates should be checked directly through official Greek railway and transport announcements."
+          "means": "For Israelis following regional ties, energy infrastructure projects, and strategic partnerships, this legislation underscores continued US backing for multilateral cooperation in the Eastern Mediterranean. There is no immediate practical impact on travelers or residents, but the bill's progress through the Senate remains worth monitoring.",
+          "body": "## US House Approves Eastern Mediterranean Strategy\n\nThe United States House of Representatives has passed the Eastern Mediterranean Gateway Act, a bipartisan bill designed to make the Eastern Mediterranean a key priority in American foreign policy. The legislation aims to lay the groundwork for the United States' strategy concerning the India–Middle East–Europe Economic Corridor (IMEC).\n\nThe bill, H.R. 3307, was initially introduced in May 2025 by Representative Brad Schneider and Representative Gus Bilirakis. Kathimerini correspondent Lena Argiri reported on social media that the House approved the amended bill by voice vote, with the next legislative stop being the United States Senate.\n\n## Inclusion of Greece, Cyprus, Israel, and Egypt\n\nA central element for Athens, Nicosia, and Jerusalem is the explicit definition of the region within the text. The legislation names Greece, the Republic of Cyprus, Israel, and Egypt as the Eastern Mediterranean countries covered by the Act.\n\nFurthermore, the bill offers formal backing to existing regional frameworks, specifically mentioning the Greece–Cyprus–Israel–United States '3+1' format, the East Mediterranean Gas Forum, and the Abraham Accords. It recommends that the 3+1 dialogue resume with a meeting between the US Secretary of State and the ministers of the respective nations.\n\n## Energy Infrastructure and Strategic Corridors\n\nEnergy infrastructure features prominently in the findings of the bill. Key regional projects such as the Great Sea Interconnector linking Greece, Cyprus, and Israel, the GREGY electricity link between Greece and Egypt, and various LNG terminals are highlighted for their role in European energy security.\n\nThe legislation describes these projects as the potential backbone connecting India, the Gulf region, and Europe through the Eastern Mediterranean. Additionally, the IMEC corridor, launched at the 2023 G20 summit, is presented as a strategic alternative to China's Belt and Road Initiative, with both Greece and Cyprus seeking central roles.\n\n## Legislative Process and Next Steps\n\nTo formally become law, the Eastern Mediterranean Gateway Act must pass through the Senate and receive the signature of President Donald Trump. Certain provisions associated with the bill have already been incorporated into the agreed House–Senate text for the National Defense Authorization Act for the 2027 financial year.\n\n## FAQ\n\n**Is the Eastern Mediterranean Gateway Act already a law?**\nNo, the bill has only passed the US House of Representatives so far and must still be approved by the Senate and signed by the President.\n\n**Which countries are included in the bill's regional definition?**\nThe legislation specifically names Greece, the Republic of Cyprus, Israel, and Egypt as the Eastern Mediterranean countries covered under the Act.\n\n**Where can I check further updates on this legislation?**\nUpdates regarding the progress of congressional bills can be followed through official US legislative tracking resources and news reports."
         }
       },
-      "text": "Προαστιακός: Διακοπή κυκλοφορίας στο τμήμα Άνω Λιόσια -Νέα Πέραμος λόγω πυρκαγιάς στον Ασπρόπυργο - iefimerida.gr\nΠροαστιακός: Διακοπή κυκλοφορίας στο τμήμα Άνω Λιόσια -Νέα Πέραμος λόγω πυρκαγιάς στον Ασπρόπυργο &nbsp;&nbsp; iefimerida.gr",
+      "text": "0 \n 0 \n 0 \n The US House of Representatives has passed the Eastern Mediterranean Gateway Act, a bipartisan bill that would make the Eastern Mediterranean a priority of US foreign policy and lay the groundwork for America’s strategy on the India–Middle East–Europe Economic Corridor (IMEC).\n Kathimerini correspondent Lena Argiri reported on X that the House had approved the bill, adding: “Next stop the Senate.” The House passed the amended bill by voice vote, without a recorded roll call, according to Kathimerini .\n The House bill, H.R. 3307 , was introduced in May 2025 by Democratic Representative Brad Schneider of Illinois, with Republican Representative Gus Bilirakis of Florida. Representatives Nicole Malliotakis, Dina Titus and Chris Pappas were original co-sponsors. It cleared the House Foreign Affairs Committee by a 45–2 vote in January 2026, and a Senate companion bill, S. 4443, sponsored by Senators Cory Booker and David McCormick, was approved by the Senate Foreign Relations Committee in June.\n Read more: Bilirakis, Schneider Press Rubio Over Turkey-Libya Maritime Deal \n Under the bill, the Secretary of State “shall prioritize the Eastern Mediterranean region in United States foreign policy, focusing on energy security and defense cooperation”. It also allows the Secretary to set up multilateral strategic dialogues between the United States and IMEC countries, including dedicated formats for the Eastern Mediterranean.\n For Athens and Nicosia, the most important detail is the definition of the region. The bill names Greece, the Republic of Cyprus, Israel and Egypt as the Eastern Mediterranean countries covered by the legislation.\n The bill also backs existing regional formats. It says the significance of the Greece–Cyprus–Israel–US “3+1” format, the East Mediterranean Gas Forum and the Abraham Accords should be recognised, and that the 3+1 “should resume with a meeting of the Secretary of State with the Ministers of Israel, Greece, and Cyprus”. It also points to the Eastern Mediterranean Security and Energy Partnership Act of 2019 as a guide for promoting connectivity between India, the Middle East and Europe.\n Energy infrastructure features prominently. The bill’s findings say projects such as the Great Sea Interconnector between Greece, Cyprus and Israel, the GREGY electricity link between Greece and Egypt, the Greece–Bulgaria gas interconnector and LNG terminals in the region “play a key role in European energy security”. It says they could form the backbone for linking India, the Gulf and Europe through the Eastern Mediterranean.\n The bill describes IMEC, launched at the G20 summit in 2023, as a strategic alternative to China’s Belt and Road Initiative. Greece and Cyprus have both sought a central role in the corridor.\n Two of the bill’s main provisions have already been written into the agreed House–Senate text of the National Defense Authorization Act for the 2027 financial year, Kathimerini reported earlier this month.\n To become law, the Eastern Mediterranean Gateway Act must still pass the Senate and be signed by President Donald Trump.\n Sources: Lena Argiri on X ,\n Stay connected to Greek City Times for Free on Google News\n Click NOW\n Stay updated with the latest news from Greece and around the world on greekcitytimes.com .\nContact our newsroom to share your updates, stories, photos, or videos. Follow GCT on WhatsApp , Google News and Apple News .\n Related coverage\n Greek-American Group Opposes F-35 Sale to Turkey, Even Without S-400s \n Turkish Media Focus on Greece, Libya Deal and Washington \n US Lawmakers Warn Rubio Over Turkey-Libya Maritime Deal \n Greek Americans Secure Key Victories in US Midterm Elections \n Advertising\n Alex Constantine \n Alex Constantine is a contributor at Greek City Times, writing on Greek lifestyle, travel, culture, food, and entertainment, as well as selected national news stories.\n Previous Article \n Mitsotakis Warns AI Deepfakes and 90-Second Voice Clones Threaten Greek Elections\n No Newer Articles \n 0 \n 0 \n 0",
       "issues": [],
       "el": {
-        "title": "Φωτιά στον Ασπρόπυργο διακόπτει τα δρομολόγια του Προαστιακού μεταξύ Άνω Λιοσίων και Νέας Περάμου",
-        "dek": "Πυρκαγιά στον Ασπρόπυργο έχει προκαλέσει προβλήματα στα δρομολόγια του Προαστιακού σιδηροδρόμου στο τμήμα μεταξύ Άνω Λιοσίων και Νέας Περάμου.",
+        "title": "Η Βουλή των Αντιπροσώπων των ΗΠΑ ενέκρινε τον Νόμο για την Πύλη της Ανατολικής Μεσογείου",
+        "dek": "Η Βουλή των Αντιπροσώπων των ΗΠΑ ενέκρινε ένα δικομματικό νομοσχέδιο που δίνει προτεραιότητα στην εξωτερική πολιτική των ΗΠΑ στην Ανατολική Μεσόγειο, συμπεριλαμβανομένης της Ελλάδας, της Κύπρου και του Ισραήλ.",
         "tldr": [
-          "Φωτιά ξέσπασε στην περιοχή του Ασπροπύργου κοντά στην Αθήνα",
-          "Η κυκλοφορία των συρμών του Προαστιακού έχει διακοπεί προσωρινά",
-          "Η διακοπή επηρεάζει το τμήμα από τα Άνω Λιόσια έως τη Νέα Πέραμο"
+          "Η Βουλή των ΗΠΑ ενέκρινε τον Νόμο για την Πύλη της Ανατολικής Μεσογείου.",
+          "Η Ελλάδα, η Κύπρος, το Ισραήλ και η Αγίπτος (Egypt) ορίζονται ως καλυπτόμενες χώρες.",
+          "Το νομοσχέδιο απαιτεί την έγκριση της Γερουσίας και την υπογραφή του Προέδρου για να γίνει νόμος."
         ]
       },
       "notified": true
     },
-    "c2acb6": {
-      "createdAt": 1797450164341,
+    "36032e": {
+      "createdAt": 1797469429786,
       "item": {
-        "title": "Τροχαίο με ανατροπή αυτοκινήτου κοντά στην Ισραηλινή Πρεσβεία -Ελαφρά τραυματισμένος ο οδηγός - iefimerida.gr",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdDlHdVZWRUtjMWUtODB5TW1Ddm91bTFLdGI0MEsxWUVNNWttbE1lSklLX2piTXBfUXRFSEVRTUNhWl9aV2lJQThYYWhuVm9XaDA3VHFSc1ppWWU2N3hZUW5xcUY1ZTNWSHdlQTdTQXhBSF9KQ2ZFdUo1NGpUWEJUNg?oc=5",
-        "summary": "Τροχαίο με ανατροπή αυτοκινήτου κοντά στην Ισραηλινή Πρεσβεία -Ελαφρά τραυματισμένος ο οδηγός &nbsp;&nbsp; iefimerida.gr",
-        "published": "Wed, 16 Dec 2026 15:51:00 GMT",
-        "id": "4a9949982fbb",
-        "sourceId": "gn-iefimerida",
-        "sourceName": "iefimerida (μέσω Google News)",
+        "title": "Athens Air Pollution Lands Greece a Two-Month EU Deadline",
+        "url": "https://greekcitytimes.com/2026/12/17/athens-air-pollution/",
+        "summary": "Brussels gives Greece two months to act on Athens air pollution or risk EU fines, more than three years after a court ruling on nitrogen dioxide.\n The post Athens Air Pollution Lands Greece a Two-Month EU Deadline appeared first on Greek City Times .",
+        "published": "Wed, 16 Dec 2026 22:10:49 +0000",
+        "id": "7686c41df183",
+        "sourceId": "gct",
+        "sourceName": "Greek City Times",
         "official": false,
         "emergency": false,
         "sectionHint": "politics",
         "strike": false
       },
       "pick": {
-        "id": "4a9949982fbb",
-        "section": "breaking",
-        "priority": 8,
+        "id": "7686c41df183",
+        "section": "living",
+        "priority": 6,
         "sensitive": true,
-        "breaking": true,
-        "reason": "Car crash and vehicle rollover near the Israeli Embassy in Athens, causing street closures and safety concerns.",
+        "breaking": false,
+        "reason": "Brussels gave Greece a two-month deadline to tackle Athens air pollution or face EU fines, affecting residents' health and urban environmental standards.",
         "item": {
-          "title": "Τροχαίο με ανατροπή αυτοκινήτου κοντά στην Ισραηλινή Πρεσβεία -Ελαφρά τραυματισμένος ο οδηγός - iefimerida.gr",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdDlHdVZWRUtjMWUtODB5TW1Ddm91bTFLdGI0MEsxWUVNNWttbE1lSklLX2piTXBfUXRFSEVRTUNhWl9aV2lJQThYYWhuVm9XaDA3VHFSc1ppWWU2N3hZUW5xcUY1ZTNWSHdlQTdTQXhBSF9KQ2ZFdUo1NGpUWEJUNg?oc=5",
-          "summary": "Τροχαίο με ανατροπή αυτοκινήτου κοντά στην Ισραηλινή Πρεσβεία -Ελαφρά τραυματισμένος ο οδηγός &nbsp;&nbsp; iefimerida.gr",
-          "published": "Wed, 16 Dec 2026 15:51:00 GMT",
-          "id": "4a9949982fbb",
-          "sourceId": "gn-iefimerida",
-          "sourceName": "iefimerida (μέσω Google News)",
+          "title": "Athens Air Pollution Lands Greece a Two-Month EU Deadline",
+          "url": "https://greekcitytimes.com/2026/12/17/athens-air-pollution/",
+          "summary": "Brussels gives Greece two months to act on Athens air pollution or risk EU fines, more than three years after a court ruling on nitrogen dioxide.\n The post Athens Air Pollution Lands Greece a Two-Month EU Deadline appeared first on Greek City Times .",
+          "published": "Wed, 16 Dec 2026 22:10:49 +0000",
+          "id": "7686c41df183",
+          "sourceId": "gct",
+          "sourceName": "Greek City Times",
           "official": false,
           "emergency": false,
           "sectionHint": "politics",
@@ -1334,71 +1352,66 @@
         }
       },
       "draft": {
-        "slug": "car-accident-near-israeli-embassy-athens",
-        "section": "breaking",
+        "slug": "eu-warning-athens-air-pollution",
+        "section": "living",
         "sensitive": true,
-        "breaking": true,
-        "geo": {
-          "lat": 37.9753,
-          "lng": 23.7261
-        },
+        "breaking": false,
+        "geo": null,
         "strike": null,
         "alert": {
-          "he": "עדכון מבזק",
-          "en": "Breaking Update"
+          "he": "אזהרת זיהום אוויר",
+          "en": "Air pollution warning"
         },
         "imageKey": "athens",
-        "imageQuery": "athens street car traffic",
+        "imageQuery": "Athens city skyline smog",
         "he": {
-          "title": "תאונת דרכים באתונה: רכב התהפך סמוך לשגרירות ישראל",
-          "seoTitle": "תאונת דרכים באתונה: רכב התהפך ליד שגרירות ישראל",
-          "seoDesc": "תאונת דרכים קשה שכללה התהפכות רכב התרחשה סמוך לשגרירות ישראל באתונה. הנהג פונה עם פציעות קלות בלבד. כל הפרטים המעודכנים לטסים ליוון.",
+          "title": "האיחוד האירופי מזהיר את יוון בשל זיהום האוויר באתונה",
+          "seoTitle": "זיהום אוויר באתונה: האיחוד האירופי מאיים בקנסות",
+          "seoDesc": "האיחוד האירופי הציב ליוון אולטימטום של חודשיים לטיפול בזיהום האוויר באתונה. מה זה אומר על איכות האוויר בבירה ועל הצעדים הבאים?",
           "keywords": [
-            "אתונה",
-            "שגרירות ישראל באתונה",
-            "תאונת דרכים באתונה",
-            "חדשות יוון",
-            "עדכונים מאתונה"
+            "זיהום אוויר באתונה",
+            "יוון חדשות",
+            "האיחוד האירופי יוון",
+            "אתונה איכות סביבה"
           ],
-          "dek": "רכב פרטי התהפך הבוקר סמוך למתחם שגרירות ישראל באתונה. נהג הרכב נפצע באורח קל ופונה לקבלת טיפול רפואי.",
+          "dek": "הנציבות האירופית שלחה מכתב אזהרה רשמי לממשלת יוון, בדרישה לפעול להפחתת רמות החנקן הדו-חמצני באתונה, אחרת יוטלו קנסות כספיים.",
           "tldr": [
-            "רכב פרטי התהפך סמוך לשגרירות ישראל באתונה",
-            "הנהג שהיה ברכב נפצע באורח קל בלבד",
-            "כוחות הרפואה הגיעו למקום ופינו את הפצוע"
+            "הנציבות האירופית דורשת מיוון לעמוד בתקני איכות האוויר שנקבעו ב-2023.",
+            "רמות החנקן הדו-חמצני באתונה חורגות מהמותר מאז שנת 2010.",
+            "לממשלת יוון ניתנו חודשיים להציג תוכנית פעולה לפני פנייה לערכאות משפטיות."
           ],
-          "means": "נמצאים באתונה או מתכננים הגעה לאזור השגרירות? מומלץ להתעדכן בעומסי תנועה ולבחור בדרכים חלופיות אם אתם נעים במרכז העיר. במקרה חירום יש לפנות לכוחות ההצלה המקומיים.",
-          "body": "## מה התרחש סמוך לשגרירות ישראל באתונה\n\nתאונת דרכים חריגה התרחשה באתונה, כאשר רכב פרטי התהפך על צידו בקרבת מתחם שגרירות ישראל בעיר. האירוע מוקם במוקד מרכזי יחסית והביא להגעת כוחות ההצלה למקום במהירות.\n\n## מצבו של הנהג המעורב בתאונה\n\nעל פי הדיווחים הרשמיים מהשטח, נהג הרכב שהתהפך נפצע באורח קל בלבד כתוצאה מהתאונה. הוא קיבל טיפול ראשוני מיד עם הגעת הצוותים ופונה להמשך בדיקות וטיפול רפואי בבית החולים.\n\n## השפעה על התנועה במרכז העיר\n\nאירועים מסוג זה באזורים רגישים ומרכזיים עלולים ליצור עיכובים זמניים ועומסי תנועה בסביבה הקרובה. ישראלים המבקרים באתונה או מתגוררים בסמוך מתבקשים לשים לב לשינויים בהסדרי התנועה המקומיים במידת הצורך.\n\n## שאלות נפוצות\n\n**האם היו נפגעים נוספים בתאונה ליד השגרירות באתונה?**\nמהדיווחים עולה כי רק נהג הרכב נפצע, באורח קל בלבד.\n\n**האם יש שינויים בפעילות שגרירות ישראל באתונה בעקבות התאונה?**\nהדיווח מתייחס לתאונת דרכים בקרבת מקום ואינו מציין פגיעה בפעילות השגרירות. ניתן להתעדכן מול הרשויות המקומיות במידת הצורך."
+          "means": "עבור ישראלים המתגוררים באתונה או מתכננים ביקור ממושך, מדובר בעניין סביבתי מתמשך. אין הנחיות מיוחדות לתיירים, אך מומלץ לעקוב אחר דיווחי איכות האוויר המקומיים בימים של עומס תחבורתי כבד.",
+          "body": "## מה קרה?\nהנציבות האירופית העבירה השבוע מכתב אזהרה רשמי לממשלת יוון בנוגע לזיהום האוויר באתונה. הבעיה המרכזית עליה מצביעים בבריסל היא רמות גבוהות של חנקן דו-חמצני (NO₂), שחורגות מהתקנים האירופיים מאז שנת 2010. למרות פסיקה של בית הדין האירופי לצדק בפברואר 2023 שקבעה כי יוון לא נקטה בצעדים יעילים לטיפול בבעיה, הנתונים מראים כי החריגות נמשכו גם בשנים שלאחר מכן.\n\n## מהן ההשלכות?\nהאיחוד האירופי הציב ליוון אולטימטום של חודשיים להשיב למכתב ולהציג תוכנית פעולה ממשית לשיפור איכות האוויר. אם התשובה היוונית לא תספק את הנציבות, המקרה עשוי לחזור לבית הדין האירופי לצדק, הפעם עם דרישה להטלת קנסות כספיים משמעותיים. במקביל, יוון ניצבת בפני אתגרים נוספים מול האיחוד בנושאי תחבורה חכמה, יעילות אנרגטית של מבנים וחסמים בירוקרטיים בתחום האנרגיה המתחדשת.\n\n## מה זה אומר עבורכם?\nעבור ישראלים החיים ביוון או מתכננים רילוקיישן, הנושא משקף את המאמצים של המדינה להתאים את התשתיות לתקנים אירופיים מחמירים. נכון לעכשיו, אין הנחיות בטיחות מיוחדות לתיירים, אך מומלץ להיות מודעים לכך שאיכות האוויר באזורים אורבניים צפופים באתונה עשויה להיות מושפעת מעומסי תנועה. מי שמתכנן השקעות בנדל\"ן ביוון עשוי לראות השפעה עתידית של רגולציות סביבתיות על דרישות התכנון והבנייה.\n\n## שאלות נפוצות\n**האם יש סכנה בריאותית לתיירים באתונה?**\nהדיווח מתמקד בחריגות מתמשכות מהתקנים האירופיים לאורך שנים, אך אין הנחיות בטיחות מיוחדות לתיירים המבקרים בעיר.\n**האם צפויים שינויים בתחבורה הציבורית בעקבות האזהרה?**\nהנציבות האירופית דורשת מיוון לאמץ תקנים של תחבורה חכמה, אך לא פורסמו שינויים מיידיים בלוחות הזמנים או בדרכי הפעולה של התחבורה הציבורית באתונה."
         },
         "en": {
-          "title": "Car Overturns Near Israeli Embassy in Athens: Driver Injured",
-          "seoTitle": "Car Accident Near Israeli Embassy in Athens",
-          "seoDesc": "A car overturned near the Israeli Embassy in Athens, leaving the driver with minor injuries. Emergency services responded to the scene.",
+          "title": "EU warns Greece over persistent air pollution in Athens",
+          "seoTitle": "Athens air pollution: EU warns Greece of potential fines",
+          "seoDesc": "The European Commission has given Greece two months to address air pollution in Athens or face potential financial penalties.",
           "keywords": [
-            "athens car accident",
-            "israeli embassy athens",
-            "greece news",
-            "athens traffic",
-            "athens update"
+            "Athens air pollution",
+            "Greece EU warning",
+            "European Commission Greece",
+            "Athens environment"
           ],
-          "dek": "A vehicle overturned earlier today near the Israeli Embassy in Athens, resulting in minor injuries to the driver. Emergency crews responded promptly.",
+          "dek": "The European Commission has issued a formal warning to Greece, demanding compliance with 2023 court rulings regarding nitrogen dioxide levels in the capital.",
           "tldr": [
-            "A car overturned near the Israeli Embassy in Athens",
-            "The driver sustained only minor injuries in the incident",
-            "Emergency services arrived at the scene and evacuated the driver"
+            "The EU has given Greece two months to address air pollution breaches in Athens.",
+            "Nitrogen dioxide levels in the capital have exceeded EU limits since 2010.",
+            "Failure to provide a satisfactory plan could lead to financial penalties at the EU's top court."
           ],
-          "means": "Travelers and residents in central Athens near the embassy area should expect minor traffic disruptions. Always follow local police and emergency instructions in case of road incidents.",
-          "body": "## Incident Near the Israeli Embassy in Athens\n\nA traffic accident involving an overturned vehicle took place near the Israeli Embassy in Athens. The incident drew immediate attention from local authorities and emergency responders operating in the area.\n\n## Condition of the Driver Involved\n\nAccording to official reports from the scene, the driver of the overturned car suffered minor injuries. Medical personnel provided assistance at the location before transporting the individual for further care.\n\n## Traffic and Area Updates\n\nIncidents involving overturned vehicles on city streets often cause temporary congestion. Visitors and residents in Athens should keep updated on local traffic conditions if commuting through the central districts.\n\n## FAQ\n\n**Was anyone else injured in the car accident near the embassy?**\nReports indicate that only the driver was injured, sustaining minor injuries.\n\n**Are there any travel restrictions around the Israeli Embassy in Athens?**\nThe reports focus on the traffic accident itself; check local authorities for any temporary traffic diversions in the surrounding streets."
+          "means": "For Israelis living in or visiting Athens, this is a long-term environmental issue rather than an immediate emergency. No specific travel restrictions are in place, but visitors should monitor local air quality reports during periods of heavy traffic.",
+          "body": "## What happened?\nThe European Commission has sent a new warning letter to the Greek government regarding air pollution in Athens. The case centers on nitrogen dioxide (NO₂) levels, which have consistently breached EU limits since 2010. Despite a February 2023 ruling by the European Court of Justice finding that Greece failed to take effective measures to address these breaches, the Commission reports that the problem persists, with data showing continued violations through 2025.\n\n## What are the consequences?\nGreece has been given a two-month deadline to respond to the Commission's warning and present a concrete plan to improve air quality. If the response is deemed unsatisfactory, the Commission may refer the case back to the European Court of Justice, this time requesting the imposition of financial penalties. This is part of a broader set of EU concerns regarding Greece's implementation of directives on intelligent transport systems, energy performance in buildings, and renewable energy services.\n\n## What does this mean for you?\nFor Israelis residing in Greece or planning a move, this situation highlights the ongoing pressure on the country to align its infrastructure with strict European environmental standards. There are no immediate safety warnings for tourists, though it is advisable to be aware that air quality in dense urban areas of Athens can fluctuate with traffic levels. Investors in the Greek property market should note that future environmental regulations may influence building and planning requirements.\n\n## FAQ\n**Is it safe for tourists to visit Athens?**\nThe report concerns long-term compliance with EU environmental standards; there are no specific safety warnings or health advisories for tourists visiting the city.\n**Will this affect public transport in Athens?**\nThe EU is pushing for modernized transport systems, but there are no immediate changes to public transport operations or schedules resulting from this warning."
         }
       },
-      "text": "Τροχαίο με ανατροπή αυτοκινήτου κοντά στην Ισραηλινή Πρεσβεία -Ελαφρά τραυματισμένος ο οδηγός - iefimerida.gr\nΤροχαίο με ανατροπή αυτοκινήτου κοντά στην Ισραηλινή Πρεσβεία -Ελαφρά τραυματισμένος ο οδηγός &nbsp;&nbsp; iefimerida.gr",
+      "text": "File photo: Athens air pollution seen from the Acropolis in 2008. Photo: Karol M, CC BY 2.0, via Wikimedia Commons \n 0 \n 0 \n 0 \n Greece faces possible EU fines over Athens air pollution after the European Commission sent a new warning letter on Wednesday, giving the government two months to comply with a 2023 court ruling. \n The Athens air pollution case centres on nitrogen dioxide (NO₂). Breaches of EU limits for the gas in the Greek capital date back to 2010, the Commission said.\n If the Commission finds the Greek reply unsatisfactory, it can take Greece back to the EU’s top court. This time, it would ask for financial penalties.\n In its ruling of 16 February 2023, the European Court of Justice found that Greece had broken the EU limits. The court also found that Greek authorities had failed to take effective steps to shorten the breaches.\n Read more: European Parliament Demands €288,000 Back From Ex-Golden Dawn MEP \n Athens air pollution persists\n Since then, however, Greece has not solved the problem, the Commission said.\n According to data that Greek authorities sent to Brussels, the breaches continued every year until 2025. That is the latest year with available figures.\n At the same time, Greece has not yet drawn up a plan to improve air quality, the Commission said. Nor has it taken suitable new measures to cut the breaches.\n Athens air pollution has raised alarm before. In 2025, Greek City Times reported on scientists who described why the capital’s air has become dangerous .\n Separately, the EU court ruled against Greece in 2023 over particle pollution in Thessaloniki .\n Transport and buildings cases\n In its December decisions, the Commission referred Greece, Cyprus, Croatia, Poland and Slovenia to the Court of Justice of the European Union . Brussels wants financial penalties because the five countries have not adopted EU rules on intelligent transport systems.\n That directive aims to modernise road transport through better data use, smart mobility apps and linked transport modes.\n Its deadline expired on 21 December 2025, almost a year ago. Despite Commission warnings to the five countries in January and July 2026, they did not pass the necessary laws.\n Greece also stands one step away from a court referral over the EU directive on the energy performance of buildings.\n The Commission sent reasoned opinions to Greece and nine other member states. They had until the end of May to adopt the new rules.\n That directive seeks to bring Europe’s buildings to zero emissions by 2050.\n Finally, the Commission opened a new case against Greece and six other countries. It concerns barriers that firms from other member states face in offering renewable energy installation and construction services.\n Excessive or unjustified permit demands limit competition and consumer choice, and slow the green transition, the Commission said.\n Greece now has two months to respond on Athens air pollution before Brussels decides whether to return to court.\n Source: Kathimerini \n Stay connected to Greek City Times for Free on Google News\n Click NOW\n Stay updated with the latest news from Greece and around the world on greekcitytimes.com .\nContact our newsroom to share your updates, stories, photos, or videos. Follow GCT on WhatsApp , Google News and Apple News .\n Related coverage\n ECB Picks Birds Over Maria Callas for Euro Banknote Design \n EU Clears €490 Million Hellenic Post Compensation After Years-Long Wait \n Greece Faces Court Over Aircraft Recognition Radar Technology \n PPC Profit Jumps 35% as Investment Hits €2.6 Billion \n Advertising\n Bill Giannopoulos \n Junior Editor\n Bill Giannopoulos is a Junior Editor at Greek City Times, covering Greek and international news, sport, and history.\n Previous Article \n MI5 Flags China-Linked Institute Funding Sensitive University Research Worldwide — Greece Included\n Next Article \n Greece Moves to Mark Greek Diaspora Day on Cavafy’s Anniversary\n 0 \n 0 \n 0",
       "issues": [],
       "el": {
-        "title": "Ανατροπή αυτοκινήτου κοντά στην Ισραηλινή Πρεσβεία στην Αθήνα: Τραυματίας ο οδηγός",
-        "dek": "Ένα όχημα ανετράπη νωρίτερα σήμερα κοντά στην Ισραηλινή Πρεσβεία στην Αθήνα, με αποτέλεσμα ο οδηγός να τραυματιστεί ελαφρά. Τα συνεργεία έκτακτης ανάγκης έσπευσαν άμεσα στο σημείο.",
+        "title": "Η ΕΕ προειδοποιεί την Ελλάδα για τη συνεχιζόμενη ατμοσφαιρική ρύπανση στην Αθήνα",
+        "dek": "Η Ευρωπαϊκή Επιτροπή απέστειλε επίσημη προειδοποίηση στην Ελλάδα, ζητώντας τη συμμόρφωση με τις δικαστικές αποφάσεις του 2023 σχετικά με τα επίπεδα διοξειδίου του αζώτου στην πρωτεύουσα.",
         "tldr": [
-          "Αυτοκίνητο ανετράπη κοντά στην Ισραηλινή Πρεσβεία στην Αθήνα",
-          "Ο οδηγός υπέστη μόνο ελαφρά τραύματα από το συμβάν",
-          "Υπηρεσίες έκτακτης ανάγκης έφτασαν στο σημείο και απομάκρυναν τον οδηγό"
+          "Η ΕΕ έδωσε στην Ελλάδα προθεσμία δύο μηνών για να αντιμετωπίσει τις παραβιάσεις των ορίων ατμοσφαιρικής ρύπανσης στην Αθήνα.",
+          "Τα επίπεδα διοξειδίου του αζώτου στην πρωτεύουσα ξεπερνούν τα όρια της ΕΕ από το 2010.",
+          "Η αποτυχία υποβολής ενός ικανοποιητικού σχεδίου ενδέχεται να οδηγήσει σε οικονομικές κυρώσεις από το ανώτατο δικαστήριο της ΕΕ."
         ]
       },
       "notified": true
@@ -1413,12 +1426,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-16T21:39:51.993Z",
+      "at": "2026-12-17T01:02:27.084Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-16T21:39:52.492Z",
+      "at": "2026-12-17T01:02:27.735Z",
       "items": 1
     },
     "civilprotection": {
@@ -1429,27 +1442,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-16T21:39:53.789Z",
-      "items": 2
+      "at": "2026-12-17T01:02:29.079Z",
+      "items": 1
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-16T21:39:54.092Z",
+      "at": "2026-12-17T01:02:29.491Z",
       "items": 5
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-16T21:39:54.856Z",
+      "at": "2026-12-17T01:02:30.421Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-16T21:39:55.518Z",
-      "items": 2
+      "at": "2026-12-17T01:02:31.279Z",
+      "items": 1
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-16T21:39:56.127Z",
+      "at": "2026-12-17T01:02:32.205Z",
       "items": 10
     },
     "toi-greece": {
@@ -1460,22 +1473,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-16T21:39:56.532Z",
+      "at": "2026-12-17T01:02:32.874Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-16T21:39:56.622Z",
+      "at": "2026-12-17T01:02:33.295Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-16T21:39:56.785Z",
-      "items": 1
+      "at": "2026-12-17T01:02:33.540Z",
+      "items": 3
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-16T21:39:56.903Z",
+      "at": "2026-12-17T01:02:33.993Z",
       "items": 2
     },
     "ynet-greece": {
@@ -1485,12 +1498,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-16T21:39:52.960Z",
+      "at": "2026-12-17T01:02:28.318Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-16T21:39:57.365Z",
+      "at": "2026-12-17T01:02:34.648Z",
       "items": 0
     },
     "hcg": {
@@ -1501,141 +1514,68 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-16T21:39:59.888Z",
+      "at": "2026-12-17T01:02:36.227Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-16T21:40:00.096Z",
+      "at": "2026-12-17T01:02:36.452Z",
       "items": 5
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-16T21:40:00.356Z",
+      "at": "2026-12-17T01:02:36.634Z",
       "items": 5
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-16T21:40:00.693Z",
-      "items": 4
+      "at": "2026-12-17T01:02:36.959Z",
+      "items": 3
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-16T21:40:01.026Z",
+      "at": "2026-12-17T01:02:37.359Z",
       "items": 6
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-16T21:40:01.426Z",
+      "at": "2026-12-17T01:02:37.840Z",
       "items": 5
     }
   },
   "tgOffset": 829774786,
   "today": {
-    "date": "2026-12-16",
-    "count": 10,
+    "date": "2026-12-17",
+    "count": 1,
     "published": [
       {
-        "slug": "greece-signs-air-traffic-radars-deal",
-        "title": "Greece Signs €30.86 Million Deal for Six New Air Traffic Radars",
-        "at": "2026-12-16T00:07:51+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "feta-shortage-greece-december-2026",
-        "title": "Feta Shortage in Greece: Exports to be Cut Until January",
-        "at": "2026-12-16T00:08:52+02:00",
-        "section": "living"
-      },
-      {
-        "slug": "tax-advance-abolition-greece-2027",
-        "title": "Greece: Gradual abolition of tax advance for self-employed and businesses from 2027",
-        "at": "2026-12-16T03:02:52+02:00",
-        "section": "living"
-      },
-      {
-        "slug": "greece-short-term-rental-demand-november-2026",
-        "title": "Greece Short-Term Rental Demand Falls in November",
-        "at": "2026-12-16T03:03:11+02:00",
-        "section": "real-estate"
-      },
-      {
-        "slug": "paros-hotel-restrictions-december-2026",
-        "title": "Paros municipality decides to restrict large tourism units",
-        "at": "2026-12-16T11:48:57+02:00",
-        "section": "real-estate"
-      },
-      {
-        "slug": "skiathos-hotel-bookings-2027",
-        "title": "Skiathos: Slower early bookings reported for the 2027 tourism season",
-        "at": "2026-12-16T11:49:39+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "fire-breaks-out-zakynthos-maries",
-        "title": "Fire in Greece: Forest fire breaks out in Zakynthos",
-        "at": "2026-12-16T14:18:15+02:00",
-        "section": "breaking"
-      },
-      {
-        "slug": "elpen-hiring-greece-2026",
-        "title": "Greek Pharmaceutical Giant ELPEN Expands and Hires",
-        "at": "2026-12-16T14:20:40+02:00",
-        "section": "living"
-      },
-      {
-        "slug": "iwi-acquires-swarmly",
-        "title": "IWI Acquires Controlling Stake in Cypriot Drone Maker Swarmly",
-        "at": "2026-12-16T21:41:40+02:00",
-        "section": "israelis"
-      },
-      {
-        "slug": "haidari-student-threatened-after-erasing-swastikas",
-        "title": "Athens: Student faces threats after erasing swastikas from school",
-        "at": "2026-12-16T21:41:49+02:00",
+        "slug": "car-rollover-near-israeli-embassy-athens",
+        "title": "Athens: Car rollover accident near the Israeli Embassy",
+        "at": "2026-12-17T03:02:24+02:00",
         "section": "israelis"
       }
     ],
     "rejected": [
       {
-        "title": "Greece Property Tax: Deadline for Insured Homeowners",
-        "reason": "Ουδέτερη εκδοχή: Mixed-script (broken) Hebrew words: פIA, פIA, פIA, פIA, פIA. Write every Hebrew word only in Hebrew letters.",
-        "at": "2026-12-15T22:06:47.274Z"
+        "title": "Aspropyrgos fire halts Proastiakos trains between Ano Liosia and Nea Peramos",
+        "reason": "Ουδέτερη εκδοχή: λείπει γλώσσα",
+        "at": "2026-12-17T01:02:18.860Z"
       },
       {
-        "title": "M 4.5 - 40 km W of Palaióchora, Greece",
-        "reason": "Αριθμοί που δεν υπάρχουν στην πηγή: 49",
-        "at": "2026-12-16T01:04:01.198Z"
-      },
-      {
-        "title": "Ταξί: Πορεία διαμαρτυρίας στο υπουργείο Μεταφορών -Προειδοποίηση για απεργίες και μέσα στις γιορτές - iefimerida.gr",
-        "reason": "Ίδιο θέμα με «Athens taxi strike and transport disruptions today» – δεν γράφτηκε ξανά",
-        "at": "2026-12-16T09:49:22.109Z"
-      },
-      {
-        "title": "Greece’s Short-Term Rental Demand Falls 12.7% in November, AirDNA Reports",
-        "reason": "Ίδιο θέμα με «Greece Short-Term Rental Demand Falls in November» – δεν γράφτηκε ξανά",
-        "at": "2026-12-16T09:49:26.808Z"
+        "title": "Attica Taxi Drivers Hold 24-Hour Strike and Warn of Holiday Protests",
+        "reason": "Ίδιο θέμα με «Athens taxi strike brings transport disruptions» – δεν γράφτηκε ξανά",
+        "at": "2026-12-17T01:02:45.892Z"
       }
     ],
     "errors": [],
-    "fb": [
-      {
-        "slug": "paros-hotel-restrictions-december-2026",
-        "at": "2026-12-16T09:48:58.044Z"
-      },
-      {
-        "slug": "fire-breaks-out-zakynthos-maries",
-        "at": "2026-12-16T12:18:16.344Z"
-      },
-      {
-        "slug": "iwi-acquires-swarmly",
-        "at": "2026-12-16T19:41:40.857Z"
-      }
-    ],
-    "ig": []
+    "fb": []
   },
   "history": [
+    {
+      "date": "2026-12-16",
+      "count": 10,
+      "rejected": 4
+    },
     {
       "date": "2026-12-15",
       "count": 3,
@@ -1930,31 +1870,34 @@
       "date": "2026-10-18",
       "count": 7,
       "rejected": 3
-    },
-    {
-      "date": "2026-10-17",
-      "count": 12,
-      "rejected": 2
     }
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-16T21:40:02.266Z",
-    "considered": 12,
-    "picked": 0,
+    "at": "2026-12-17T01:02:39.303Z",
+    "considered": 20,
+    "picked": 3,
     "items": [
-      "· gct | AMVER Awards Credit Greek Shipping With 376 Lives Saved",
-      "· gct | European Parliament Demands €288,000 Back From Ex-Golden Dawn MEP",
+      "· gct | Ex-CT Official Who Fled to Greece Plans Voluntary Return in January",
+      "· gct | Christmas Eve Cold Moon Set to Be Biggest Supermoon Since 2018",
+      "✓ gct | US House Passes Eastern Mediterranean Gateway Act Backing Greece and Cyprus",
+      "· gct | Mitsotakis Warns AI Deepfakes and 90-Second Voice Clones Threaten Greek Elections",
+      "· gct | Mitsotakis Hails EU–India Trade Deal for Greece",
+      "· gct | Nefeli Livieratou Shares Romantic Photo with Giannis Dalakouras",
+      "· ingr | ΗΠΑ: Η Βουλή ενέκρινε το νομοσχέδιο για την ενίσχυση της συνεργασίας με Ελλάδα, Κύπρο, Ισρ",
+      "· gct | Nearly A Billion Face Water Insecurity, Including Greeks",
+      "· gct | Oakleigh Grammar Celebrates 2026 Student Awards",
+      "· ingr | Συρία: Στους 4 οι νεκροί κυανόκρανοι από το ισραηλινό πλήγμα σε θέση της ειρηνευτικής δύνα",
+      "· gct | Jonathan Balasis Named Dux With Perfect 99.95 ATAR",
+      "· gct | Home Again: The Greeks Finding Their Future in Rural Greece",
+      "· gct | Greece Moves to Mark Greek Diaspora Day on Cavafy’s Anniversary",
+      "✓ gct | Athens Air Pollution Lands Greece a Two-Month EU Deadline",
+      "· gct | MI5 Flags China-Linked Institute Funding Sensitive University Research Worldwide — Greece ",
+      "✓ gct | Attica Taxi Drivers Hold 24-Hour Strike and Warn of Holiday Protests",
+      "· gct | Tatiana Blatnik Reveals New Athens Chapter Amid Romance Reports",
+      "· gn-kathimerini | ΗΠΑ: Ψηφίστηκε στη Bουλή το νομοσχέδιο για την Ανατολική Μεσόγειο - kathimerini",
       "· naftemporiki | Νότια Συρία: Τέσσερις οι νεκροί κυανόκρανοι μετά το ισραηλινό πλήγμα σε θέση της ειρηνευτι",
-      "· ingr | Oxfam: Πάρτι δισεκατομμυρίων για τους λίγους, ακρίβεια-φωτιά για τους πολλούς: Τα στοιχεία",
-      "· gn-pm | Δήλωση του Πρωθυπουργού Κυριάκου Μητσοτάκη κατά την άφιξή του στη Σύνοδο του Ευρωπαϊκού Συ",
-      "· strikes-naftemporiki | Βέλγιο: Πολυήμερη απεργία της αστυνομίας στο αεροδρόμιο Σαρλερουά που ξεκινά από την Πέμπτ",
-      "· naftemporiki | Βέλγιο: Πολυήμερη απεργία της αστυνομίας στο αεροδρόμιο Σαρλερουά που ξεκινά από την Πέμπτ",
-      "· gn-iefimerida | Συναγερμός στο Τέξας: Μεγάλη φωτιά σε εργοστάσιο χημικών -Μαύρος καπνός έχει καλύψει τον ο",
-      "· ert | Ισραηλινή επίθεση στη νότια Συρία – Σκοτώθηκαν τέσσερις κυανόκρανοι σε εγκατάσταση του ΟΗΕ",
-      "· gn-iefimerida | Το Hubble «έπιασε» την έκρηξη αστέρα σε άλλον γαλαξία -Δείτε φωτογραφία - iefimerida.gr",
-      "· gn-iefimerida | Ο ισραηλινός στρατός δηλώνει ότι έπληξε κατά λάθος εγκατάσταση του ΟΗΕ στη νότια Συρία - Α",
-      "· gn-hcg | Αφίξεις & Αναχωρήσεις Πλοίων - ΛΣ-ΕΛΑΚΤ"
+      "· gn-iefimerida | Φλόριντα: Συναγερμός κοντά στην έπαυλη του Τραμπ όπου έλαβε χώρα η G20 -Εντοπίστηκε ύποπτο"
     ]
   },
   "evergreenDone": [

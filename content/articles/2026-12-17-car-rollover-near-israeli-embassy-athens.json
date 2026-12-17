@@ -1,0 +1,60 @@
+{
+  "slug": "car-rollover-near-israeli-embassy-athens",
+  "section": "israelis",
+  "publishedAt": "2026-12-17T03:02:24+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": {
+    "lat": 37.9753,
+    "lng": 23.7261,
+    "place": "אתונה"
+  },
+  "sources": [
+    {
+      "name": "iefimerida (μέσω Google News)",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdDlHdVZWRUtjMWUtODB5TW1Ddm91bTFLdGI0MEsxWUVNNWttbE1lSklLX2piTXBfUXRFSEVRTUNhWl9aV2lJQThYYWhuVm9XaDA3VHFSc1ppWWU2N3hZUW5xcUY1ZTNWSHdlQTdTQXhBSF9KQ2ZFdUo1NGpUWEJUNg?oc=5"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/14355852/pexels-photo-14355852.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Colorful graffiti-covered van in an urban Athens street corner with vibrant street art.",
+    "credit": "Photo: Wendy Wei / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/photograph-of-a-van-with-graffiti-14355852/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "אתונה: תאונת דרכים והפכו רכב סמוך לשגרירות ישראל",
+    "dek": "נהג רכב ננפצע באורח קל בתאונת דרכים שכללה התהפכות רכב באזור שגרירות ישראל באתונה.",
+    "tldr": [
+      "תאונת דרכים עם התהפכות רכב אירעה באתונה.",
+      "האירוע התרחש בסמוך לשגרירות ישראל בעיר.",
+      "הנהג שהיה ברכב נפצע באורח קל ופונה לטיפול."
+    ],
+    "means": "הדיווח מבוסס על פרסומים רשמיים מכלי תקשורת ביוון ומתייחס לאירוע תחבורתי נקודתי בלבד.",
+    "body": "תאונת דרכים שאירעה היום באתונה, בסמוך למתחם שגרירות ישראל בבירה היוונית, הסתיימה בהתהפכות של כלי רכב על הכביש. על פי הדיווחים מכלי התקשורת ביוון, נהג הרכב שהיה מעורב באירוע ננפצע באורח קל בלבד. כוחות חירום והצלה הגיעו למקום האירוע כדי לטפל בזירה ולפנות את הרכב ההפוך מהנתיב. אין פרטים נוספים על נסיבות התאונה או מעורבות של כלי רכב נוספים. האירוע מובא לידיעת הישראלים הנמצאים באזור או מתכננים להגיע לבירה היוונית כעדכון שוטף בלבד."
+  },
+  "en": {
+    "title": "Athens: Car rollover accident near the Israeli Embassy",
+    "dek": "A driver sustained minor injuries in a car rollover accident near the Israeli Embassy in Athens.",
+    "tldr": [
+      "A traffic accident involving a vehicle rollover occurred in Athens.",
+      "The incident took place close to the Israeli Embassy in the city.",
+      "The driver sustained minor injuries and received medical attention."
+    ],
+    "means": "This report is based on official Greek media coverage and is provided as a factual traffic update.",
+    "body": "A traffic accident resulting in a vehicle rollover occurred earlier today in Athens, close to the Israeli Embassy in the Greek capital. According to reports from Greek media outlets, the driver of the vehicle involved sustained minor injuries only. Emergency services arrived at the scene to manage the traffic and clear the overturned vehicle from the road. No further details regarding the cause of the accident or the involvement of other vehicles have been released. The incident is reported as a routine update for Israelis currently in the area or planning travel to Athens."
+  },
+  "meta": {
+    "itemId": "4a9949982fbb",
+    "imageQuery": "Athens street traffic",
+    "sourceHash": "e520e9d5534d",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-17T01:02:24.709Z",
+    "official": false
+  }
+}
