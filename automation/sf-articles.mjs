@@ -28,7 +28,9 @@ Use 4–6 sections; "bullets" may be an empty array; 3–4 FAQ items.`;
 const allText = (a) => [a.title, a.desc, a.lead, ...(a.sections || []).flatMap((s) => [s.h2, ...(s.paras || []), ...(s.bullets || [])]), ...(a.faq || []).flat()].join("\n");
 const BAD = { el: /[\u0590-\u05FF\u0600-\u06FF\u0400-\u04FF\u3040-\u9FFF\uAC00-\uD7AF]/, en: /[\u0370-\u03FF\u0590-\u05FF\u0600-\u06FF\u0400-\u04FF\u3040-\u9FFF\uAC00-\uD7AF]/, he: /[\u0370-\u03FF\u1F00-\u1FFF\u0600-\u06FF\u0400-\u04FF\u3040-\u9FFF\uAC00-\uD7AF]/ };
 const NEED = { el: /[\u0370-\u03FF]/g, he: /[\u0590-\u05FF]/g };
-const cleanFor = (lang, t) => !BAD[lang].test(t) && (!NEED[lang] || (t.match(NEED[lang]) || []).length > t.replace(/\s/g, "").length * 0.4);
+// Ελληνικά ονόματα/διεύθυνση που επιτρέπονται και στα en/he (η επίσημη διεύθυνση γράφεται στα ελληνικά)
+const OK_GR = /Π\.\s?Π\.\s?Γερμανού|Γερμανού|Φιλοθέη|Σπύρ(?:ος|ου) Φίκια[ς]?|Σπυρίδων(?:ος)?|Φίκια[ς]?|ΓΕΜΗ|Αργυρούπολη/g;
+const cleanFor = (lang, t) => !BAD[lang].test(lang === "el" ? t : t.replace(OK_GR, "")) && (!NEED[lang] || (t.match(NEED[lang]) || []).length > t.replace(/\s/g, "").length * 0.4);
 const valid = (a) => a && typeof a.title === "string" && typeof a.lead === "string" && Array.isArray(a.sections) && a.sections.length >= 3 && Array.isArray(a.faq);
 
 // Σειρά μοντέλων: αν το ένα είναι υπερφορτωμένο, δοκιμάζουμε το επόμενο
