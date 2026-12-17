@@ -1239,9 +1239,129 @@
     "1db471af856e": 1797491526257,
     "6fc17c2faa81": 1797491526257,
     "322b802fc99a": 1797491526257,
-    "50f2efe1d0dc": 1797491526257
+    "50f2efe1d0dc": 1797491526257,
+    "c5ef424e93ce": 1797500312495,
+    "a5b13a4e645f": 1797500312495,
+    "7443d1a0f2c4": 1797500312495,
+    "8a256f18e4d9": 1797500312495,
+    "c4b35fa1eae1": 1797500312495,
+    "5fb9ecf8ff15": 1797500312495,
+    "ba1b3aee388b": 1797500312495,
+    "b40a1632909e": 1797500312495,
+    "5529961e3f30": 1797500312495,
+    "ae64f0edd5a7": 1797500312495,
+    "71b6d3600fd8": 1797500312495,
+    "11f7a7f31101": 1797500312495,
+    "02580a351edc": 1797500312495,
+    "b8dd387e5362": 1797500312495,
+    "a24bb36f5753": 1797500312495,
+    "bf3fdf595198": 1797500312495,
+    "3df932829b4a": 1797500312495,
+    "5c1b01d43066": 1797500312495
   },
-  "pending": {},
+  "pending": {
+    "e40a9b": {
+      "createdAt": 1797500359355,
+      "item": {
+        "title": "Greece Leads EU in Housing Costs as Households Spend 35% of Income",
+        "url": "https://greekcitytimes.com/2026/12/17/greece-housing-costs-highest-eu-35-percent-income/",
+        "summary": "Greece housing costs take 35% of disposable income, the highest share in the EU, while 42% of residents live in households behind on mortgage, rent or utility bills.\n The post Greece Leads EU in Housing Costs as Households Spend 35% of Income appeared first on Greek City Times .",
+        "published": "Thu, 17 Dec 2026 09:23:09 +0000",
+        "id": "8a256f18e4d9",
+        "sourceId": "gct",
+        "sourceName": "Greek City Times",
+        "official": false,
+        "emergency": false,
+        "sectionHint": "politics",
+        "strike": false
+      },
+      "pick": {
+        "id": "8a256f18e4d9",
+        "section": "real-estate",
+        "priority": 7,
+        "sensitive": true,
+        "breaking": false,
+        "reason": "Greece leads the EU in housing costs with households spending 35% of income, providing crucial market data for real estate investors.",
+        "item": {
+          "title": "Greece Leads EU in Housing Costs as Households Spend 35% of Income",
+          "url": "https://greekcitytimes.com/2026/12/17/greece-housing-costs-highest-eu-35-percent-income/",
+          "summary": "Greece housing costs take 35% of disposable income, the highest share in the EU, while 42% of residents live in households behind on mortgage, rent or utility bills.\n The post Greece Leads EU in Housing Costs as Households Spend 35% of Income appeared first on Greek City Times .",
+          "published": "Thu, 17 Dec 2026 09:23:09 +0000",
+          "id": "8a256f18e4d9",
+          "sourceId": "gct",
+          "sourceName": "Greek City Times",
+          "official": false,
+          "emergency": false,
+          "sectionHint": "politics",
+          "strike": false
+        }
+      },
+      "draft": {
+        "slug": "greece-housing-costs-highest-eu-eurostat",
+        "section": "real-estate",
+        "sensitive": true,
+        "breaking": false,
+        "geo": null,
+        "strike": null,
+        "alert": {
+          "he": "שיא ביוון",
+          "en": "EU Record"
+        },
+        "imageKey": "house",
+        "imageQuery": "apartment building house exterior greece",
+        "he": {
+          "title": "עלויות הדיור ביוון הגבוהות באיחוד האירופי: 35% מההכנסה",
+          "seoTitle": "נדל\"ן ביוון: עלויות הדיור הגבוהות באירופה לפי יורוסטאט",
+          "seoDesc": "דו\"ח יורוסטאט לשנת 2025 מעלה כי משקי הבית ביוון מוציאים 35% מההכנסה שלהם על דיור. כל הפרטים על מחירי השכירות, החשמל וההוצאות הנלוות.",
+          "keywords": [
+            "נדל\"ן ביוון",
+            "דירות באתונה",
+            "יוון יוקר מחיה",
+            "השקעה בנדל\"ן ביוון"
+          ],
+          "dek": "נתונים חדשים של יורוסטאט חושפים כי משקי הבית ביוון מתמודדים עם הוצאות הדיור הגבוהות ביותר באיחוד האירופי, ומקצים לכך למעלה משליש מהכנסתם הפנויה.",
+          "tldr": [
+            "משקי הבית ביוון הוציאו ב-2025 כ-35% מההכנסה הפנויה שלהם על דיור, פי שניים מהממוצע באיחוד האירופי.",
+            "42% מהאוכלוסייה ביוון דיווחו על פיגורים בתשלומי משכנתא, שכירות או חשבונות שירותים.",
+            "נתוני ELSTAT מראים כי מחירי הדיור עלו ב-16% בשנה שעד נובמבר 2026, כולל זינוק במחירי הגז והחשמל."
+          ],
+          "means": "עבור ישראלים המשקיעים בנדל\"ן ביוון או שוקלים רכישת נכס באתונה ובאזורים נוספים, הנתונים הללו ממחישים את הלחץ הכלכלי המקומי ואת העלויות הנלוות הכוללות אנרגיה ותחזוקה. מומלץ לבחון היטב את תזרים המזמנים, להביא בחשבון את הוצאות החשמל והחימום שרשמו עליות חדות, ולהתייעץ עם אנשי מקצוע מקומיים לפני כל צעד.",
+          "body": "עלויות הדיור ביוון ממשיכות להוות את הנטל הכבד ביותר במסגרת המדינות החברות באיחוד האירופי. על פי נתוני הדו\"ח \"Housing in Europe – 2026 edition\" של סוכנות הסטטיסטיקה יורוסטאט, משקי הבית ביוון הוציאו בשנת 2025 כ-35% מההכנסה הפנויה שלהם על הוצאות דיור שונות. נתון זה כמעט כפול מהממוצע שנרשם ברחבי האיחוד האירופי, שעמד על 19% בלבד.\n\nבטבלת המדינות המובילות בהוצאות הדיור, דנמרק תפסה את המקום השני עם 28%, ואחריה גרמניה ושוודיה עם 24% כל אחת, בעוד שקפריסין רשמה את השיעור הנמוך ביותר באיחוד עם 11% בלבד. יש לציין כי הנתונים הללו מתייחסים לסך הוצאות הדיור הכוללות, הכוללות תשלומי שכירות או משכנתא, חשבונות שירותים כמו מים וחשמל, הוצאות חימום ותחזוקה, ולא רק את העלות הישירה של רכישת נכס.\n\n## קשיי תשלום וזינוק ביוקר המחיה\n\nהלחץ הכלכלי על התושבים ניכר היטב בנתוני פיגורי התשלומים. בשנת 2025, כ-42% מהתושבים ביוון חיו במשקי בית שצברו פיגורים בתשלומי משכנתא, שכר דירה או חשבונות חשמל ומים. מדובר בשיעור הגבוה ביותר בכל האיחוד האירופי, הגבוה פי ארבעה מהממוצע האירופי העומד על 9%. במקומות הבאים אחרי יוון נמצאות רומניה עם 19% ובלגיה עם 18%.\n\nבנוסף, יוון מחזיקה בשיעור הגבוה ביותר באירופה של משקי בית המצויים תחת נטל הוצאות דיור חריג – כלומר אנשים שעלויות הדיור שלהם עולות על 40% מההכנסה הפנויה שלהם. שיעור זה עמד על 26.4% בשנת 2025, פי שלושה מהממוצע האירופי שעמד על 7.7%, על פי דיווחים שהתבססו על נתוני יורוסטאט. הלחץ הכלכלי אינו פוסח על אזורים מסוימים, והוא משפיע על כ-27% מהתושבים באזורים עירוניים ועל 26% באזורים הכפריים כאחד.\n\n## מגמות המחירים בשנה הנוכחית\n\nמגמת העלויות לא נעצרה, ונתונים רשמיים של רשות הסטטיסטיקה היוונית ELSTAT מצביעים על כך שמחירי הצרכן בתחום הדיור רשמו עלייה של 16% בשנה שעד חודש נובמבר 2026, לעומת 15.1% בחודש אוקטובר. במסגרת זו, מחירי הגז הטבעי הכפילו את עצמם, מחירי נפט לחימום עלו ב-23.7%, מחירי החשמל רשמו עלייה של 22.2%, ושכר הדירה הממוצע עלה ב-7.3%.\n\nהנתונים הלאומיים הללו מצטרפים לנתונים אזוריים שפורסמו לאחרונה, המעידים על כך שכל 13 המחוזות ביוון נמצאים בין הגרועים באיחוד האירופי מבחינת היקף הוצאות הדיור והחשבונות שלא שולמו. עבור מי שמתכנן צעדים פיננסיים או רכישת נכסים במדינה, מדובר בתמונת מצב מורכבת המחייבת מעקב צמוד אחר מחירי האנרגיה ותשלומי התחזוקה השוטפים.\n\n## שאלות נפוצות\n\n**מהו שיעור ההכנסה שמשקי בית ביוון מוציאים על דיור?**\nבשנת 2025 הוציאו משקי הבית ביוון בממוצע 35% מההכנסה הפנויה שלהם על הוצאות דיור שונות, כמעט פי שניים מהממוצע באיחוד האירופי.\n\n**האם מחירי הדיור והשכירות ממשיכים לעלות?**\nכן, נתוני רשות הסטטיסטיקה ELSTAT מעידים על עלייה של 16% במדד מחירי הדיור בשנה שעד נובמבר 2026, לצד עליות חדות במחירי החשמל, הגז והחימום.\n\n**כיצד משפיעים הנתונים על שוק השכירות והמשכנתאות?**\nנתוני יורוסטאט מצביעים על כך ש-42% מהתושבים התמודדו עם פיגורים בתשלומי משכנתא, שכירות או חשבונות שירותים במהלך 2025."
+        },
+        "en": {
+          "title": "Greece Housing Costs Remain Highest in EU, Reaching 35% of Income",
+          "seoTitle": "Greece Housing Costs Highest in EU: Eurostat Report",
+          "seoDesc": "Eurostat data shows Greek households spent 35% of disposable income on housing in 2025, the highest in the EU. Read the details on rents and energy costs.",
+          "keywords": [
+            "greece housing costs",
+            "greece real estate",
+            "eurostat greece housing",
+            "athens property market"
+          ],
+          "dek": "New Eurostat data reveals that households in Greece face the heaviest housing costs in the European Union, allocating over a third of their disposable income.",
+          "tldr": [
+            "Greek households spent 35% of their disposable income on housing in 2025, nearly double the EU average.",
+            "42% of people in Greece lived in households with arrears on mortgages, rent, or utility bills in 2025.",
+            "ELSTAT data shows consumer prices for housing rose 16% in the year to November 2026, driven by jumps in energy and rent."
+          ],
+          "means": "For Israeli investors and residents in Greece, these figures highlight significant ongoing household financial pressure, alongside sharp increases in utility and heating expenses. It is essential to carefully calculate operational costs, energy bills, and maintenance expenses, and consult local professionals before making real estate commitments.",
+          "body": "Housing costs in Greece continue to represent the heaviest burden among all European Union member states. According to Eurostat's \"Housing in Europe – 2026 edition\" report, households in Greece spent 35% of their disposable income on housing in 2025. This share is almost twice the EU average of 19%.\n\nDenmark ranked second at 28%, followed by Germany and Sweden at 24% each, while Cyprus recorded the lowest share in the EU at 11%. These figures encompass total housing costs, including rent or mortgage payments, utilities, heating, water, and maintenance, rather than just the purchase price of a home.\n\n## Payment Arrears and Cost Pressures\n\nThe financial pressure on residents is clearly reflected in payment arrears statistics. In 2025, 42% of people in Greece lived in households with arrears on mortgages, rent, or utility bills. This is the highest share in the EU and stands at more than four times the EU average of 9%. Romania and Bulgaria followed with 19% and 18% respectively.\n\nFurthermore, Greece records the EU's highest rate of housing cost overburden, defined as households where housing costs exceed 40% of disposable income. This rate stood at 26.4% in 2025, more than triple the EU average of 7.7%, as reported by Business Daily citing Eurostat. The squeeze affects both urban areas at 27% and rural areas at 26%.\n\n## Recent Price Trends in 2026\n\nThe upward trend in expenses has persisted through the current year. Data from ELSTAT shows that consumer prices for housing rose by 16% in the year leading to November 2026, up from 15.1% in October, while overall annual inflation stood at 5.4%. Within the housing category, natural gas prices doubled, heating oil increased by 23.7%, electricity rose by 22.2%, and rents increased by 7.3%.\n\nThese national figures follow regional data showing all 13 Greek regions among the EU's worst performers regarding housing costs and unpaid bills. For anyone looking at the Greek property market, these official figures underline the importance of factoring in rising utility and maintenance costs.\n\n## FAQ\n\n**What percentage of income do households in Greece spend on housing?**\nHouseholds in Greece spent 35% of their disposable income on housing in 2025, according to Eurostat data.\n\n**Are housing and utility prices continuing to rise?**\nYes, ELSTAT data shows consumer prices for housing rose 16% in the year to November 2026, alongside sharp increases in natural gas, heating oil, and electricity.\n\n**How many people in Greece experience payment arrears?**\nIn 2025, 42% of people in Greece lived in households with arrears on mortgages, rent, or utility bills, the highest rate in the EU."
+        }
+      },
+      "text": "0 \n 0 \n 0 \n Greece housing costs remain the heaviest in the European Union, with households spending 35% of their disposable income on housing in 2025, according to Eurostat’s “Housing in Europe – 2026 edition”. That is almost twice the EU average share of 19%.\n Denmark came second at 28%, followed by Germany and Sweden at 24% each, while Cyprus recorded the lowest share in the EU at 11%.\n The figures cover total housing costs, including rent or mortgage payments, utilities, heating, water and maintenance, rather than the cost of buying a home.\n Read more: Greece Has Fourth-Highest EU Inflation at 5.7%, Eurostat Confirms \n Many households are struggling to keep up with payments. In 2025, 42% of people in Greece lived in households with arrears on mortgage, rent or utility bills, the highest share in the EU and more than four times the EU average of 9%. Romania (19%) and Bulgaria (18%) came next.\n Greece also has the EU’s highest rate of housing cost overburden, which counts people living in households where housing costs exceed 40% of disposable income. That rate stood at 26.4% in 2025, more than triple the EU average of 7.7%, Business Daily reported, citing Eurostat. The pressure reaches beyond the big cities, with 27% of people in urban areas and 26% in rural areas affected.\n The squeeze has continued this year. ELSTAT data show consumer prices for housing rose 16% in the year to November 2026, up from 15.1% in October, while overall annual inflation was 5.4%. Within housing, natural gas prices doubled, heating oil rose 23.7%, electricity rose 22.2% and rents rose 7.3%.\n The national figures follow Eurostat regional data reported by Greek City Times this month, which showed all 13 Greek regions among the EU’s worst for housing costs and unpaid bills.\n With housing taking more than a third of disposable income and arrears far above the European average, keeping a roof overhead remains one of the biggest pressures on household budgets in Greece.\n Sources: Eurostat, \n Stay connected to Greek City Times for Free on Google News\n Click NOW\n Stay updated with the latest news from Greece and around the world on greekcitytimes.com .\nContact our newsroom to share your updates, stories, photos, or videos. Follow GCT on WhatsApp , Google News and Apple News .\n Related coverage\n Greek Inflation Jumps to 5.7% as One Bill Rises 80% \n Greece Tops Europe as Housing Swallows Over 40% of Income \n Greece Extends Fuel Subsidies to 7 January 2027 \n Greece Gas Prices Double in a Year, ELSTAT Data Show \n Advertising\n Bill Giannopoulos \n Junior Editor\n Bill Giannopoulos is a Junior Editor at Greek City Times, covering Greek and international news, sport, and history.\n Previous Article \n Patriarch Kirill Awards PAOK Owner Ivan Savvidis Church Order of Alexander Nevsky\n No Newer Articles \n 0 \n 0 \n 0",
+      "issues": [],
+      "el": {
+        "title": "Στην κορυφή της ΕΕ παραμένει το κόστος στέγασης στην Ελλάδα, φτάνοντας στο 35% του εισοδήματος",
+        "dek": "Νέα στοιχεία της Eurostat αποκαλύπτουν ότι τα νοικοκυριά στην Ελλάδα αντιμετωπίζουν το μεγαλύτερο κόστος στέγασης στην Ευρωπαϊκή Ένωση, διαθέτοντας πάνω από το ένα τρίτο του διαθέσιμου εισοδήματός τους.",
+        "tldr": [
+          "Τα ελληνικά νοικοκυριά ξόδεψαν το 35% του διαθέσιμου εισοδήματός τους για στέγαση το 2025, σχεδόν διπλάσιο από τον ευρωπαϊκό μέσο όρο.",
+          "Το 42% των ανθρώπων στην Ελλάδα ζούσε το 2025 σε νοικοκυριά με ληξιπρόθεσμες οφειλές σε στεγαστικά δάνεια, ενοίκια ή λογαριασμούς κοινής ωφελείας.",
+          "Στοιχεία της ΕΛΣΤΑΤ δείχνουν ότι οι τιμές καταναλωτή για τη στέγαση αυξήθηκαν κατά 16% το δωδεκάμηνο έως τον Νοέμβριο του 2026, λόγω των αυξήσεων σε ενέργεια και ενοίκια."
+        ]
+      },
+      "notified": true
+    }
+  },
   "sourceStatus": {
     "pm": {
       "ok": false,
@@ -1251,12 +1371,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-17T07:11:55.237Z",
+      "at": "2026-12-17T09:38:17.196Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-17T07:11:55.999Z",
+      "at": "2026-12-17T09:38:17.786Z",
       "items": 1
     },
     "civilprotection": {
@@ -1267,27 +1387,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-17T07:11:57.132Z",
+      "at": "2026-12-17T09:38:19.644Z",
       "items": 1
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-17T07:11:57.251Z",
+      "at": "2026-12-17T09:38:20.022Z",
       "items": 5
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-17T07:11:58.120Z",
+      "at": "2026-12-17T09:38:20.809Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-17T07:11:58.988Z",
-      "items": 5
+      "at": "2026-12-17T09:38:21.648Z",
+      "items": 0
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-17T07:11:59.715Z",
+      "at": "2026-12-17T09:38:22.411Z",
       "items": 10
     },
     "toi-greece": {
@@ -1298,23 +1418,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-17T07:12:00.499Z",
+      "at": "2026-12-17T09:38:23.164Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-17T07:12:00.573Z",
+      "at": "2026-12-17T09:38:23.274Z",
       "items": 14
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-17T07:12:00.674Z",
-      "items": 4
+      "at": "2026-12-17T09:38:23.354Z",
+      "items": 7
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-17T07:12:00.922Z",
-      "items": 8
+      "at": "2026-12-17T09:38:23.876Z",
+      "items": 2
     },
     "ynet-greece": {
       "ok": true,
@@ -1323,12 +1443,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-17T07:11:56.240Z",
+      "at": "2026-12-17T09:38:18.658Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-17T07:12:01.748Z",
+      "at": "2026-12-17T09:38:24.522Z",
       "items": 0
     },
     "hcg": {
@@ -1339,39 +1459,39 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-17T07:12:03.521Z",
+      "at": "2026-12-17T09:38:25.867Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-17T07:12:03.787Z",
+      "at": "2026-12-17T09:38:26.117Z",
       "items": 5
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-17T07:12:03.989Z",
-      "items": 6
+      "at": "2026-12-17T09:38:26.287Z",
+      "items": 5
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-17T07:12:04.255Z",
-      "items": 5
+      "at": "2026-12-17T09:38:26.584Z",
+      "items": 4
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-17T07:12:04.637Z",
-      "items": 9
+      "at": "2026-12-17T09:38:26.924Z",
+      "items": 6
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-17T07:12:05.099Z",
-      "items": 6
+      "at": "2026-12-17T09:38:27.344Z",
+      "items": 7
     }
   },
   "tgOffset": 829774786,
   "today": {
     "date": "2026-12-17",
-    "count": 5,
+    "count": 7,
     "published": [
       {
         "slug": "car-rollover-near-israeli-embassy-athens",
@@ -1402,6 +1522,18 @@
         "title": "South Aegean Named Global Region of Gastronomy for 2028",
         "at": "2026-12-17T09:12:50+02:00",
         "section": "travel"
+      },
+      {
+        "slug": "thessaloniki-metro-disruption-december-2026",
+        "title": "Thessaloniki Metro Disruption: Single-Track Operations Reported Today",
+        "at": "2026-12-17T11:38:56+02:00",
+        "section": "travel"
+      },
+      {
+        "slug": "greece-tourism-inspection-checklists-2026",
+        "title": "Greece Introduces 20 Standardized Inspection Checklists for Tourism Businesses",
+        "at": "2026-12-17T11:39:48+02:00",
+        "section": "real-estate"
       }
     ],
     "rejected": [
@@ -1421,6 +1553,10 @@
       {
         "slug": "us-house-eastern-mediterranean-gateway-act",
         "at": "2026-12-17T07:11:43.532Z"
+      },
+      {
+        "slug": "thessaloniki-metro-disruption-december-2026",
+        "at": "2026-12-17T09:38:56.808Z"
       }
     ],
     "ig": []
@@ -1729,39 +1865,28 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-17T07:12:06.257Z",
-    "considered": 29,
-    "picked": 2,
+    "at": "2026-12-17T09:38:32.495Z",
+    "considered": 18,
+    "picked": 3,
     "items": [
-      "✓ ert | Παγκόσμια Περιφέρεια Γαστρονομίας 2028 το Νότιο Αιγαίο – Η διεθνής διάκριση για Κυκλάδες κ",
-      "· ingr | Σερβία: Έσβησε έπειτα από πέντε μέρες η φωτιά στο εργοστάσιο πυρομαχικών – Στα νοσοκομεία ",
-      "· ert | Νεπάλ: «Απαράδεκτη» η επίθεση του ισραηλινού πυροβολικού που σκότωσε τέσσερις κυανόκρανους",
-      "· naftemporiki | Βέτο Τραμπ στο ν/σ για τη δημοσιοποίηση περισσότερων εγγράφων της υπόθεσης Έπσταϊν",
-      "· naftemporiki | Ελληνικές startups: Χρηματοδοτήσεις 1,2 δισ. δολαρίων, νέοι «μονόκεροι» και η Αθήνα στους ",
-      "· gn-kathimerini | Υπόθεση Επστάιν: Βέτο Τραμπ σε νομοσχέδιο για τη δημοσιοποίηση περισσότερων αρχείων - kath",
-      "· gn-kathimerini | Νέος Κόσμος: Εμπρησμός τη νύχτα σε καφετέρια – Σημειώθηκαν έκρηξη και φωτιά - kathimerini",
-      "· naftemporiki | Σερβία: Έσβησε η φωτιά στο εργοστάσιο εκρηκτικών – Στο μικροσκόπιο των αρχών ο υπουργός Άμ",
-      "· gn-iefimerida | Τσίπρας: Η κυβέρνηση θα πέσει από την ακρίβεια, όχι από τα σκάνδαλα -Γιατί βλέπει πρόωρες ",
-      "· ert | Σερβία: Τέλος στον πύρινο εφιάλτη στο εργοστάσιο «Prva iskra» – Κατέθεσε στην αστυνομία ο ",
-      "· gn-kathimerini | Συρία: Τέσσερις κυανόκρανοι του ΟΗΕ νεκροί από πυρά του Ισραήλ - kathimerini",
-      "· gct | Greece Set to Raise Flag on Third Belharra Frigate Formion",
-      "· gct | Ilias Lalaounis Jewelry Museum Showcases Greek Artistry Below the Acropolis",
-      "· naftemporiki | Σε υψηλές πτήσεις το δολάριο",
-      "· naftemporiki | Συρία: Τέσσερις κυανόκρανοι του ΟΗΕ νεκροί από ισραηλινά πυρά – Για ακούσιο πλήγμα κάνει λ",
-      "· gct | Con Makris Breaks Ground on $500M Marina Mirage Redevelopment",
-      "· naftemporiki | ΗΠΑ: Πέρασε από τη Βουλή το Eastern Mediterranean Gateway Act – Πώς αναβαθμίζεται ο στρατη",
-      "· naftemporiki | Logistics: Επένδυση 95,8 εκατ. ευρώ για ένα κέντρο με αυτόνομα ρομπότ στη Φυλή – Το σχέδιο",
-      "· gct | Relief for Greek Families as VRQA Clears 2027 Pathway for VCE Community Language Schools",
-      "· gct | Australia’s Cyber Threat Level Reaches ‘Severe’ for First Time as Woolworths Stays Offline",
-      "· ert | Ρωσία: Επίθεση με drone στη Ριαζάν – Πέντε τραυματίες, μεταξύ των οποίων δύο παιδιά",
-      "✓ naftemporiki | Ακίνητα: Πώς θα βρίσκετε την αντικειμενική αξία κάθε ακινήτου με λίγα κλικ – Χωρίς κωδικού",
-      "· ert | Νέος Κόσμος: Απόπειρα εμπρησμού σε καφετέρια – Μικρές υλικές ζημιές από έκρηξη και φωτιά",
-      "· gct | Dimitris Kokotas’ Wife on First Christmas Without Him",
-      "· ingr | Νέος Κόσμος: Πυρκαγιά σε καφέ κινητοποιεί την… αστυνομία",
-      "· gct | Sydney Label Hotel Poros Turns Greek Nostalgia Into Resort Wear",
-      "· gct | St Spyridon College Climbs 27 Places in NSW HSC Rankings",
-      "· gct | Agios Dionysios Church Draws Pilgrims to Zakynthos Every December",
-      "· gct | Greek Orthodox Church Honours Agios Dionysios of Zakynthos Today"
+      "· ingr | ΜΜΕ Ισραήλ: «Ο Ολυμπιακός ενδιαφέρεται για τον Κίτον Γουάλας» (vids)",
+      "✓ ingr | Θεσσαλονίκη: Πρόβλημα στη λειτουργία του μετρό Θεσσαλονίκης",
+      "· ingr | Υπόθεση Χωριάτικο: Το πόρισμα Βουρλιώτη και τα αποκαλυπτικά ευρήματα της Αρχής για τη δράσ",
+      "✓ gct | Greece Leads EU in Housing Costs as Households Spend 35% of Income",
+      "· naftemporiki | Το βέτο των τελευταίων 20 λεπτών: Ο Τραμπ, τα αρχεία Έπστιν και η εξέγερση στο ίδιο του το",
+      "· gct | Patriarch Kirill Awards PAOK Owner Ivan Savvidis Church Order of Alexander Nevsky",
+      "· minfin | Διακήρυξη μειοδοτικής δημοπρασίας μίσθωσης ακινήτου για τη στέγαση της Πυροσβεστικής Υπηρε",
+      "· gct | India-EU “Mother of All Deals” Gives 99.5% of Indian Exports Preferential Access to Europe",
+      "· minfin | Νίκος Παπαθανάσης: 6,44 εκατ. ευρώ για την ενεργειακή αναβάθμιση σχολείων και δημοτικών κτ",
+      "· ingr | Νέος Κόσμος: Βίντεο από τη στιγμή της έκρηξης αυτοσχέδιου εμπρηστικού μηχανισμού σε καφετέ",
+      "· gn-hcg | Αποβίβαση ασθενούς μέλους πληρώματος Φ/Γ πλοίου στη Κω – Εντοπισμός 21 αλλοδαπών και σύλλη",
+      "· ingr | Γιορτές: Η ακρίβεια «μικραίνει» τη διάρκεια των διακοπών των Ελλήνων – Ποιες πόλεις κερδίζ",
+      "· naftemporiki | Χρηματιστήριο: Σε επιφυλακή οι επενδυτές, στο επίκεντρο ο 200άρης",
+      "· ingr | Φρένο Τραμπ στις αποκαλύψεις για Έπσταϊν: Άσκησε βέτο στο παρά ένα και άναψε φωτιές στην Ο",
+      "· gtp | Holiday Travel: The Destinations Greeks Are Searching for Most",
+      "✓ gtp | Greece Introduces 20 Inspection Checklists for Tourism Businesses",
+      "· gtp | Greek Ministry Outlines Progress on Energy and Environmental Reforms",
+      "· gtp | HAPCO & DES Congress 2027 to Focus on Economic Impact of Greece’s Meetings Industry"
     ]
   },
   "evergreenDone": [
@@ -1821,6 +1946,24 @@
         "image": "https://images.pexels.com/photos/20417783/pexels-photo-20417783.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
         "post_he": "יוון וישראל כלולות בחקיקה חדשה של בית הנבחרים בארה\"ב\n\nבית הנבחרים האמריקאי אישר את חוק שער המזרח התיכון והים התיכון, המעניק עדיפות אזורית לשיתופי פעולה באנרגיה וביטחון בהשתתפות יוון, קפריסין וישראל.\n\nhttps://yavanet.gr/a/us-house-eastern-mediterranean-gateway-act/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post",
         "post_en": "US House Passes Eastern Mediterranean Gateway Act\n\nThe US House of Representatives approved a bipartisan bill prioritizing the Eastern Mediterranean, officially including Greece, Cyprus, Israel, and Egypt.\n\nhttps://yavanet.gr/en/a/us-house-eastern-mediterranean-gateway-act/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post"
+      }
+    },
+    {
+      "slug": "thessaloniki-metro-disruption-december-2026",
+      "url": "https://yavanet.gr/a/thessaloniki-metro-disruption-december-2026/",
+      "at": "2026-12-17T09:38:56.808Z",
+      "make": {
+        "url_he": "https://yavanet.gr/a/thessaloniki-metro-disruption-december-2026/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post",
+        "url_en": "https://yavanet.gr/en/a/thessaloniki-metro-disruption-december-2026/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post",
+        "title_he": "תקלה במטרו בסלוניקי: שיבושים בפעילות הקו היום",
+        "title_en": "Thessaloniki Metro Disruption: Single-Track Operations Reported Today",
+        "dek_he": "חברת ההפעלה של הרכבת התחתית בסלוניקי מדווחת על תקלה תפעולית. הרכבות פועלות באופן זמני על מסילה אחת בלבד באחד מקטעי הקו.",
+        "dek_en": "The operator of the Thessaloniki metro reports a technical issue affecting train movement. Services are temporarily operating on a single track along part of the line.",
+        "section": "travel",
+        "breaking": false,
+        "image": "https://images.pexels.com/photos/6009286/pexels-photo-6009286.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "post_he": "תקלה במטרו בסלוניקי: שיבושים בפעילות הקו היום\n\nחברת ההפעלה של הרכבת התחתית בסלוניקי מדווחת על תקלה תפעולית. הרכבות פועלות באופן זמני על מסילה אחת בלבד באחד מקטעי הקו.\n\nhttps://yavanet.gr/a/thessaloniki-metro-disruption-december-2026/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post",
+        "post_en": "Thessaloniki Metro Disruption: Single-Track Operations Reported Today\n\nThe operator of the Thessaloniki metro reports a technical issue affecting train movement. Services are temporarily operating on a single track along part of the line.\n\nhttps://yavanet.gr/en/a/thessaloniki-metro-disruption-december-2026/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post"
       }
     }
   ]
