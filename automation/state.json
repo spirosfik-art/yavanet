@@ -1267,7 +1267,20 @@
     "cdca4e7ae94a": 1797541722734,
     "1aa4a57e7a71": 1797541722734,
     "35e2abd9eff6": 1797541722734,
-    "84a0240f9538": 1797541722734
+    "84a0240f9538": 1797541722734,
+    "06b2c5a64a04": 1797547568035,
+    "e12f9fc46bf1": 1797547568035,
+    "11de11989f63": 1797547568035,
+    "3b5d8134e92f": 1797547568035,
+    "7abfba692be8": 1797547568035,
+    "b215e9ff8bfb": 1797547568035,
+    "4857025c9936": 1797547568035,
+    "6150ea5ae64b": 1797547568035,
+    "72090eda4fe6": 1797547568035,
+    "18aae68eab4e": 1797547568035,
+    "3c54a6930748": 1797547568035,
+    "4ca9e6b5239f": 1797547568035,
+    "f4b4d182df0b": 1797547568035
   },
   "pending": {
     "f006a3": {
@@ -1383,12 +1396,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-17T21:08:23.957Z",
+      "at": "2026-12-17T22:45:56.685Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-17T21:08:24.583Z",
+      "at": "2026-12-17T22:45:57.138Z",
       "items": 1
     },
     "civilprotection": {
@@ -1399,27 +1412,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-17T21:08:26.137Z",
+      "at": "2026-12-17T22:45:58.984Z",
       "items": 1
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-17T21:08:26.543Z",
+      "at": "2026-12-17T22:45:59.321Z",
       "items": 5
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-17T21:08:27.373Z",
+      "at": "2026-12-17T22:46:00.517Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-17T21:08:27.977Z",
-      "items": 4
+      "at": "2026-12-17T22:46:01.095Z",
+      "items": 6
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-17T21:08:28.387Z",
+      "at": "2026-12-17T22:46:01.612Z",
       "items": 10
     },
     "toi-greece": {
@@ -1430,23 +1443,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-17T21:08:29.133Z",
+      "at": "2026-12-17T22:46:02.164Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-17T21:08:29.260Z",
+      "at": "2026-12-17T22:46:02.530Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-17T21:08:29.637Z",
-      "items": 8
+      "at": "2026-12-17T22:46:02.621Z",
+      "items": 7
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-17T21:08:29.893Z",
-      "items": 4
+      "at": "2026-12-17T22:46:03.135Z",
+      "items": 3
     },
     "ynet-greece": {
       "ok": true,
@@ -1455,12 +1468,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-17T21:08:25.306Z",
+      "at": "2026-12-17T22:45:57.797Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-17T21:08:30.356Z",
+      "at": "2026-12-17T22:46:03.609Z",
       "items": 0
     },
     "hcg": {
@@ -1471,171 +1484,49 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-17T21:08:31.697Z",
+      "at": "2026-12-17T22:46:05.034Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-17T21:08:31.879Z",
+      "at": "2026-12-17T22:46:05.235Z",
       "items": 0
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-17T21:08:32.091Z",
+      "at": "2026-12-17T22:46:05.406Z",
       "items": 6
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-17T21:08:32.309Z",
+      "at": "2026-12-17T22:46:05.643Z",
       "items": 5
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-17T21:08:32.666Z",
-      "items": 9
+      "at": "2026-12-17T22:46:05.987Z",
+      "items": 8
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-17T21:08:33.057Z",
-      "items": 6
+      "at": "2026-12-17T22:46:06.365Z",
+      "items": 5
     }
   },
   "tgOffset": 829774786,
   "today": {
-    "date": "2026-12-17",
-    "count": 14,
-    "published": [
-      {
-        "slug": "car-rollover-near-israeli-embassy-athens",
-        "title": "Athens: Car rollover accident near the Israeli Embassy",
-        "at": "2026-12-17T03:02:24+02:00",
-        "section": "israelis"
-      },
-      {
-        "slug": "us-house-eastern-mediterranean-gateway-act",
-        "title": "US House Passes Eastern Mediterranean Gateway Act",
-        "at": "2026-12-17T09:11:42+02:00",
-        "section": "israelis"
-      },
-      {
-        "slug": "athens-air-pollution-eu-fines",
-        "title": "Athens faces possible EU fines over air pollution standards",
-        "at": "2026-12-17T09:11:51+02:00",
-        "section": "living"
-      },
-      {
-        "slug": "online-platform-property-objective-values-greece",
-        "title": "Greek Real Estate: How to Check Objective Property Values Online",
-        "at": "2026-12-17T09:12:22+02:00",
-        "section": "real-estate"
-      },
-      {
-        "slug": "south-aegean-global-gastronomy-region-2028",
-        "title": "South Aegean Named Global Region of Gastronomy for 2028",
-        "at": "2026-12-17T09:12:50+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "thessaloniki-metro-disruption-december-2026",
-        "title": "Thessaloniki Metro Disruption: Single-Track Operations Reported Today",
-        "at": "2026-12-17T11:38:56+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "greece-tourism-inspection-checklists-2026",
-        "title": "Greece Introduces 20 Standardized Inspection Checklists for Tourism Businesses",
-        "at": "2026-12-17T11:39:48+02:00",
-        "section": "real-estate"
-      },
-      {
-        "slug": "housing-costs-greece-2026",
-        "title": "Greece: Housing costs highest in the EU",
-        "at": "2026-12-17T16:17:37+02:00",
-        "section": "israelis"
-      },
-      {
-        "slug": "greek-ferry-strike-cancelled",
-        "title": "Greek ferry strike scheduled for December 21-22 cancelled",
-        "at": "2026-12-17T16:18:04+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "ethiopia-fly-detected-in-rhodes",
-        "title": "New agricultural pest detected in Rhodes: What you need to know",
-        "at": "2026-12-17T16:18:19+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "greek-bakeries-energy-costs-warning",
-        "title": "Greek Bakeries Warn of 250% Surge in Energy Costs",
-        "at": "2026-12-17T16:18:33+02:00",
-        "section": "living"
-      },
-      {
-        "slug": "lampsa-hotels-investments-athens-record-year",
-        "title": "LAMPSA Hotels Reports Record Revenues and Major Investments",
-        "at": "2026-12-17T16:18:47+02:00",
-        "section": "real-estate"
-      },
-      {
-        "slug": "greek-ferry-strike-cancelled",
-        "title": "↻ Greek ferry strike cancelled: Services to operate normally",
-        "at": "2026-12-17T18:29:27+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "greece-small-hotels-profit-study-2026",
-        "title": "Greece study: Smaller accommodation profits down in summer 2026",
-        "at": "2026-12-17T21:09:28+02:00",
-        "section": "real-estate"
-      },
-      {
-        "slug": "greek-ferry-strike-cancelled",
-        "title": "↻ Greece Update: Seamen's Strike Planned for December Cancelled",
-        "at": "2026-12-17T21:10:23+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "thessaloniki-metro-christmas-new-year-hours",
-        "title": "Thessaloniki Metro to operate 24 hours during holidays",
-        "at": "2026-12-17T21:10:49+02:00",
-        "section": "travel"
-      }
-    ],
-    "rejected": [
-      {
-        "title": "Aspropyrgos fire halts Proastiakos trains between Ano Liosia and Nea Peramos",
-        "reason": "Ουδέτερη εκδοχή: λείπει γλώσσα",
-        "at": "2026-12-17T01:02:18.860Z"
-      },
-      {
-        "title": "Attica Taxi Drivers Hold 24-Hour Strike and Warn of Holiday Protests",
-        "reason": "Ίδιο θέμα με «Athens taxi strike brings transport disruptions» – δεν γράφτηκε ξανά",
-        "at": "2026-12-17T01:02:45.892Z"
-      }
-    ],
-    "errors": [],
-    "fb": [
-      {
-        "slug": "us-house-eastern-mediterranean-gateway-act",
-        "at": "2026-12-17T07:11:43.532Z"
-      },
-      {
-        "slug": "thessaloniki-metro-disruption-december-2026",
-        "at": "2026-12-17T09:38:56.808Z"
-      },
-      {
-        "slug": "housing-costs-greece-2026",
-        "at": "2026-12-17T14:17:39.372Z"
-      },
-      {
-        "slug": "greece-small-hotels-profit-study-2026",
-        "at": "2026-12-17T19:09:29.671Z"
-      }
-    ],
-    "ig": []
+    "date": "2026-12-18",
+    "count": 0,
+    "published": [],
+    "rejected": [],
+    "errors": []
   },
   "history": [
+    {
+      "date": "2026-12-17",
+      "count": 14,
+      "rejected": 2
+    },
     {
       "date": "2026-12-16",
       "count": 10,
@@ -1930,28 +1821,27 @@
       "date": "2026-10-19",
       "count": 18,
       "rejected": 11
-    },
-    {
-      "date": "2026-10-18",
-      "count": 7,
-      "rejected": 3
     }
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-17T21:08:42.734Z",
-    "considered": 9,
-    "picked": 1,
+    "at": "2026-12-17T22:46:08.035Z",
+    "considered": 13,
+    "picked": 0,
     "items": [
-      "· gct | Three EU and US Moves Leave Turkey at a Disadvantage",
-      "✓ gct | Mitsotakis and Eisenkot Agree to Deepen Greece-Israel Strategic Ties",
-      "· ingr | Χάποελ Τελ Αβίβ – Ζαλγκίρις Κάουνας 109-110: Νέα ήττα για την ομάδα του… φευγάτου Ιτούδη",
-      "· ert | Ιταλία: Τηλεφωνική συνομιλία Μελόνι – Άιζενκοτ με αναφορά σε νέα πορεία των σχέσεων ΕΕ – Ι",
-      "· naftemporiki | Οι πτήσεις αμερικανικών αεροσκαφών αναγνώρισης γύρω από την Κούβα αυξήθηκαν το 2026",
-      "· ingr | ΟΗΕ: Ο Αντόνιο Γκουτέρες καταδικάζει το ισραηλινό πλήγμα που σκότωσε τέσσερις Νεπαλέζους κ",
-      "· ingr | Νέο πλήγμα για Τραμπ – Η Γερουσία ακύρωσε το βέτο στο νομοσχέδιο για τον Έπσταϊν",
-      "· gn-iefimerida | Φωτιά σε αποθήκη επιχείρησης στη Σταμάτα -Μεγάλη κινητοποίηση της Πυροσβεστικής - iefimeri",
-      "· gn-iefimerida | Θεσσαλονίκη: Φωτιά σε φανοποιείο στην Πυλαία - iefimerida.gr"
+      "· ert | Υπό έλεγχο η πυρκαγιά σε αποθηκευτικό χώρο επιχείρησης στην Σταμάτα",
+      "· gct | Greek Community of Melbourne Honours 2026 VCE High Achievers at Awards Night",
+      "· gct | ITS Australia Honours Chris Koniditsiotis with 2027 Max Lay Lifetime Achievement Award",
+      "· gct | Mainland Greece Ranks Second in TasteAtlas World’s Best Food Regions",
+      "· gct | Five Greek Cheeses Make TasteAtlas Top 12, Led by Naxos Graviera",
+      "· gct | What Greeks Do on Christmas Eve, From Carols to Christopsomo",
+      "· gct | Greece Launches Christmas Discounts on 7,988 Products From 18 December",
+      "· ingr | Υπό έλεγχο η φωτιά σε αποθήκη στη Σταμάτα",
+      "· gct | easyJet Launches Weekly Glasgow to Corfu Flights From May 2027",
+      "· ert | Άιζενκοτ και Ζελένσκι συνομίλησαν τηλεφωνικά και συμφώνησαν να συναντηθούν σύντομα",
+      "· ingr | Πρώτη επικοινωνία Μητσοτάκη–Άιζενκοτ – Συμφώνησαν να συναντηθούν σύντομα",
+      "· gct | Airlines and Airports Warn of 3-Hour Passport Queues Under EU Border System",
+      "· naftemporiki | Η μετοχή της Nvidia εκτοξεύθηκε κατά σχεδόν 12%"
     ]
   },
   "evergreenDone": [
