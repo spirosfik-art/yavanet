@@ -1,0 +1,56 @@
+{
+  "slug": "greece-cyber-security-cisco-firewall-2026-12-18",
+  "section": "israelis",
+  "publishedAt": "2026-12-18T20:50:22+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": "أתונה",
+  "sources": [
+    {
+      "name": "Keep Talking Greece",
+      "url": "https://www.keeptalkinggreece.com/2026/12/18/greece-cyber-security-urgent-action-cisco-firewall/"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Close-up view of a mouse cursor over digital security text on display.",
+    "credit": "Photo: Pixabay / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/security-logo-60504/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "אבטחת מידע ביוון: רשות הסייבר דורשת פעולה מיידית",
+    "dek": "רשות הסייבר הלאומית ביוון מפרסמת הנחיה דחופה לגופים ציבוריים ולעסקים המשתמשים במערכות אבטחה של סיסקו.",
+    "tldr": [
+      "רשות הסייבר הלאומית ביוון פרסמה הנחיית חירום.",
+      "הקריאה מיועדת לגופים ציבוריים ולעסקים המשתמשים במערכות Cisco Secure Firewall.",
+      "הצעד ננקט בעקבות ניצול פעיל של פגיעות חמורה המאפשרת עקיפת מנגנוני הגנה."
+    ],
+    "means": "למה זה חשוב לישראלים ביוון? משקיעים, בעלי עסקים ותושבים המנהלים פעילות מול גופים ביוון או מפעילים תשתיות טכנולוגיות מקומיות מתבקשים לוודא עמידה בהנחיות האבטחה המעודכנות של הרשויות.",
+    "body": "רשות הסייבר הלאומית ביוון (NCSA) קוראת לגופים ציבוריים ולעסקים המשתמשים במערכות Cisco Secure Firewall ASA ו-Secure Firewall Threat Defense (FTD) לנקוט פעולה מיידית. ההודעה פורסמה בעקבות זיהוי של ניצול פעיל של פרצת אבטחה חמורה, העלולה לאפשר לגורמים עוינים לעקוף את מנגנוני ההגנה ולקבל שליטה מלאה על המכשירים. הרשויות ממליצות למנהלי מערכות המידע ולבעלי העסקים לעדכן את המערכות באופן מיידי וליישם את כל אמצעי ההגנה הנדרשים כדי למנוע סיכונים אבטחתיים."
+  },
+  "en": {
+    "title": "Greece Cyber Security Authority Urges Action on Cisco Firewalls",
+    "dek": "Greece's National Cyber Security Authority issues an urgent alert for public bodies and businesses using Cisco firewall systems.",
+    "tldr": [
+      "Greece's NCSA issued an urgent security directive.",
+      "The warning targets users of Cisco Secure Firewall ASA and FTD systems.",
+      "Action is required following the active exploitation of a serious vulnerability."
+    ],
+    "means": "Why this matters to Israelis in Greece: Business owners, investors, and local residents utilizing Greek digital infrastructure should verify their IT systems comply with official cybersecurity directives.",
+    "body": "Greece's National Cyber Security Authority (NCSA) is urging public-sector bodies and businesses utilizing Cisco Secure Firewall ASA and Secure Firewall Threat Defense (FTD) systems to take immediate action. The directive follows the detection of active exploitation targeting a serious vulnerability. According to the authorities, the flaw could allow malicious actors to bypass security mechanisms and gain full control over affected devices. Organizations and network administrators are advised to apply all required security patches and updates immediately."
+  },
+  "meta": {
+    "itemId": "598a9e5dcd01",
+    "imageQuery": "cisco firewall security greece",
+    "sourceHash": "78377e54efea",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-18T18:50:23.275Z",
+    "official": false
+  }
+}
