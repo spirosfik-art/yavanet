@@ -1320,7 +1320,10 @@
     "2110196e5533": 1797633026094,
     "6ce615ffaa3f": 1797633026094,
     "4a0f9ca5ca1c": 1797633026094,
-    "16210df5850a": 1797633026094
+    "16210df5850a": 1797633026094,
+    "ec90c87417e5": 1797636983066,
+    "c2249494d45e": 1797636983066,
+    "aaa1ffc4caba": 1797636983066
   },
   "pending": {
     "17ed33": {
@@ -1436,12 +1439,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-18T22:30:14.733Z",
+      "at": "2026-12-18T23:36:12.563Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-18T22:30:15.556Z",
+      "at": "2026-12-18T23:36:13.088Z",
       "items": 4
     },
     "civilprotection": {
@@ -1452,27 +1455,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-18T22:30:16.764Z",
+      "at": "2026-12-18T23:36:14.402Z",
       "items": 0
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-18T22:30:17.203Z",
+      "at": "2026-12-18T23:36:14.555Z",
       "items": 5
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-18T22:30:18.125Z",
+      "at": "2026-12-18T23:36:15.291Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-18T22:30:19.118Z",
+      "at": "2026-12-18T23:36:16.010Z",
       "items": 2
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-18T22:30:19.754Z",
+      "at": "2026-12-18T23:36:16.778Z",
       "items": 10
     },
     "toi-greece": {
@@ -1483,22 +1486,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-18T22:30:20.023Z",
+      "at": "2026-12-18T23:36:17.447Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-18T22:30:20.128Z",
+      "at": "2026-12-18T23:36:17.790Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-18T22:30:20.214Z",
-      "items": 7
+      "at": "2026-12-18T23:36:18.375Z",
+      "items": 6
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-18T22:30:20.720Z",
+      "at": "2026-12-18T23:36:18.801Z",
       "items": 5
     },
     "ynet-greece": {
@@ -1508,12 +1511,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-18T22:30:15.965Z",
+      "at": "2026-12-18T23:36:13.712Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-18T22:30:21.547Z",
+      "at": "2026-12-18T23:36:19.341Z",
       "items": 0
     },
     "hcg": {
@@ -1524,33 +1527,33 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-18T22:30:23.243Z",
+      "at": "2026-12-18T23:36:20.645Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-18T22:30:23.420Z",
+      "at": "2026-12-18T23:36:20.907Z",
       "items": 1
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-18T22:30:23.557Z",
+      "at": "2026-12-18T23:36:21.090Z",
       "items": 4
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-18T22:30:23.756Z",
-      "items": 3
+      "at": "2026-12-18T23:36:21.370Z",
+      "items": 2
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-18T22:30:24.085Z",
+      "at": "2026-12-18T23:36:21.751Z",
       "items": 12
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-18T22:30:24.537Z",
-      "items": 6
+      "at": "2026-12-18T23:36:22.128Z",
+      "items": 8
     }
   },
   "tgOffset": 829774786,
@@ -1576,6 +1579,11 @@
         "title": "Athens City Council adopts “legal migrants’ vote”, triggers reactions (POLL)",
         "reason": "Rule 9 / Rule 8: The Hebrew article includes a typo/mistake in the dek ('לאפשץ' instead of 'לאפשר', 'הועלים' instead of 'עורר'), and in the tldr ('העוררה' instead of 'עוררה', 'מפלגת השליטה' instead of New Democracy translation). Wait, the prompt says: 'find every misspelled or wrong Hebrew word... l",
         "at": "2026-12-18T22:32:15.987Z"
+      },
+      {
+        "title": "Καντερές: Τέλος η καλοκαιρία από τη Δευτέρα -Δύο διαδοχικές κακοκαιρίες πριν από τα Χριστούγεννα, ψυχρή εισβολή στο τέλος του χρόνου - iefim",
+        "reason": "Ίδιο θέμα με «Greece Weather for Christmas: Storms and Rain Before Colder 2027 Entry» – δεν γράφτηκε ξανά",
+        "at": "2026-12-18T23:36:27.280Z"
       }
     ],
     "errors": [],
@@ -1885,40 +1893,13 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-18T22:30:26.094Z",
-    "considered": 30,
-    "picked": 4,
+    "at": "2026-12-18T23:36:23.066Z",
+    "considered": 3,
+    "picked": 1,
     "items": [
-      "· ert | Χιλή: Καταδίκη επτά πυροσβεστών για την πυρκαγιά στη Βίνια δελ Μαρ με 138 νεκρούς – Έβαλαν",
-      "· naftemporiki | Χιλή: Πυροσβέστες έβαλαν φωτιά για να πληρωθούν υπερωρίες – «Σκότωσαν» 138 ανθρώπους",
-      "· ingr | Κλίμα φόβου για τους Παλαιστινίους στο Ισραήλ – Προειδοποίηση Άιζενκοτ για βία που «ενδέχε",
-      "· gct | Greek Customs Seize 390 kg of Canadian Cannabis Worth €1.2 Million",
-      "· gct | OECD Ranks Greece Second in EU for Digital Investment Growth at 8.3%",
-      "· gct | Greek Defence Firm THEON and France’s Safran Launch Drone Optics Venture",
-      "✓ ingr | Καιρός: Κακοκαιρία από τη Δευτέρα, ύφεση στο ρεβεγιόν και κρύο στην Πρωτοχρονιά",
-      "· gct | Greek Deaths Nearly Doubled Births in 2025 as Demographic Crisis Deepens",
-      "✓ gct | Greek Parliament Passes Sweeping Traffic Code Overhaul With €2,000 Plate Fines",
-      "· gct | Greek Independent Theatre Signs First Collective Labour Agreement in 14 Years",
-      "· gn-iefimerida | Κυβερνοεπίθεση στη φορολογική υπηρεσία του Βελγίου -Κλάπηκαν δεδομένα 600.000 πολιτών - ie",
-      "· ert | Reuters: Παλαιστινιακές πολιτοφυλακές στη Γάζα εργάζονται για το Ισραήλ",
-      "· ingr | CNN: Οι ΗΠΑ εξετάζουν στρατιωτική επιχείρηση στην Κούβα – Τι έδειξε η ανάλυση δεδομένων πτ",
-      "· ingr | Πτώση 1,5 μονάδας για τη ΝΔ στο 25%, κόστος από τις υποκλοπές βλέπει το 57%, κάλπες το 1ο ",
-      "· naftemporiki | Κυβερνοεπίθεση χτύπησε τη βελγική φορολογική αρχή",
-      "· minfin | Νίκος Παπαθανάσης: 40 εκατ. ευρώ για νέες και υπό σύσταση μεσαίες και μεγάλες επιχειρήσεις",
-      "· gct | Christmas in Piraeus: Events Programme for Saturday 19 and Sunday 20 December",
-      "· naftemporiki | Ο νέος πρωθυπουργός του Ισραήλ δηλώνει ότι η Ινδία παραμένει κορυφαία προτεραιότητα",
-      "· ingr | Φωτιά σε εγκαταλελειμμένο αμφιθέατρο στην Πανεπιστημιούπολη Ζωγράφου",
-      "· naftemporiki | Πανεπιστημιούπολη: Μέσα σε μισή ώρα έσβησε η φωτιά στο εγκαταλελειμμένο αμφιθέατρο",
-      "· ingr | Δήμος Αθηναίων: Ο Δούκας απέναντι στην «έκρηξη μίσους» για τη ψήφο των μεταναστών – Τι προ",
-      "· gn-iefimerida | Φωτιά σε εγκαταλελειμμένο αμφιθέατρο στην Πανεπιστημιούπολη Ζωγράφου -Άμεση επέμβαση της Π",
-      "· gn-kathimerini | ΗΠΑ: Η Γερουσία ενέκρινε το νομοσχέδιο για τη στήριξη αγροτών και ευάλωτων νοικοκυριών - k",
-      "✓ ktg | Athens City Council adopts “legal migrants’ vote”, triggers reactions (POLL)",
-      "· gn-kathimerini | Δεύτερη σόλο πτήση Τούρκου πιλότου με Eurofighter στη Βρετανία - kathimerini",
-      "· gn-kathimerini | Αϊζενκοτ: Ο ισραηλινός στρατός δεν θα φύγει από τη Γάζα στο εγγύς μέλλον - kathimerini",
-      "· ktg | Contract killers active in Greece: Police arrests 7 people",
-      "· gn-civilprotection | Ευάγγελος Τουρνάς στην αποφοίτηση 600 Πυροσβεστών Επί Θητεία: «Έχουμε ήδη εξασφαλίσει την ",
-      "· ktg | Mysterious “Heart” in the sky in S. Greece & Cyprus (VIDEOs)",
-      "✓ gct | New EU Rules Will Let Greek Shoppers Withdraw €150 Cash Without Buying Anything"
+      "· gct | City of Thessaloniki Plans More Stray Animal Sterilisations",
+      "✓ gn-iefimerida | Καντερές: Τέλος η καλοκαιρία από τη Δευτέρα -Δύο διαδοχικές κακοκαιρίες πριν από τα Χριστο",
+      "· gn-iefimerida | Μείωση 1,1% σε αφίξεις και 1% σε διανυκτερεύσεις στα τουριστικά καταλύματα τον Οκτώβριο -Α"
     ]
   },
   "evergreenDone": [
