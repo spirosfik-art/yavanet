@@ -1333,39 +1333,50 @@
     "5fe3d54fc61e": 1797711749168,
     "5403c7751045": 1797711749168,
     "363d6ff927de": 1797711749168,
-    "23039b487d10": 1797711749168
+    "23039b487d10": 1797711749168,
+    "668b487fac62": 1797721054210,
+    "8cfd8bf23cbe": 1797721054210,
+    "ceffcabfea1f": 1797721054210,
+    "c6a392410af5": 1797721054210,
+    "6f9550e4428b": 1797721054210,
+    "4c84eb7531d0": 1797721054210,
+    "f92ce41f232a": 1797721054210,
+    "ac198b5c38f6": 1797721054210,
+    "0cc4df601545": 1797721054210,
+    "69d92ec8aa82": 1797721054210,
+    "ca47a3884e12": 1797721054210
   },
   "pending": {
-    "d6c6ff": {
-      "createdAt": 1797709580179,
+    "f9a994": {
+      "createdAt": 1797721080984,
       "item": {
-        "title": "Υποκλοπές: Επιμένει ο Ντίλιαν – «Η ΕΥΠ αγόρασε και χρησιμοποίησε το λογισμικό»",
-        "url": "https://www.naftemporiki.gr/politics/2205551/ypoklopes-epimenei-o-ntilian-i-eyp-agorase-kai-chrisimopoiise-to-logismiko/?utm_source=rss&utm_medium=rss&utm_campaign=ypoklopes-epimenei-o-ntilian-i-eyp-agorase-kai-chrisimopoiise-to-logismiko",
-        "summary": "Νέα επίθεση κατά της Εθνικής Υπηρεσίας Πληροφοριών (ΕΥΠ) και του πρώην διοικητή της εξαπέλυσε ο Ισραηλινός επιχειρηματίας Ταλ Ντίλιαν, με φόντο τη διαδικασία εκδίκασης της έφεσης στην Ελλάδα, μετά την…\n Υποκλοπές: Επιμένει ο Ντίλιαν – «Η ΕΥΠ αγόρασε και χρησιμοποίησε το λογισμικό» - Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
-        "published": "Sat, 19 Dec 2026 17:29:06 +0000",
-        "id": "2ef808f39097",
-        "sourceId": "naftemporiki",
-        "sourceName": "Ναυτεμπορική",
+        "title": "Swiss Flight Lands Safely in Athens After Passengers Report Fumes",
+        "url": "https://greekcitytimes.com/2026/12/20/swiss-flight-zurich-athens-fumes-lands-safely/",
+        "summary": "A Swiss flight from Zurich landed safely at Athens airport on Saturday after passengers noticed fumes in the cabin shortly before arrival.\n The post Swiss Flight Lands Safely in Athens After Passengers Report Fumes appeared first on Greek City Times .",
+        "published": "Sat, 19 Dec 2026 22:19:01 +0000",
+        "id": "4c84eb7531d0",
+        "sourceId": "gct",
+        "sourceName": "Greek City Times",
         "official": false,
         "emergency": false,
         "sectionHint": "politics",
         "strike": false
       },
       "pick": {
-        "id": "2ef808f39097",
-        "section": "politics",
-        "priority": 6,
+        "id": "4c84eb7531d0",
+        "section": "travel",
+        "priority": 8,
         "sensitive": true,
         "breaking": false,
-        "reason": "Israeli businessman Tal Dilian reiterates claims regarding the Greek intelligence service (EYP) and spyware usage, maintaining high-profile legal and political relevance.",
+        "reason": "A Swiss flight landed safely in Athens after passengers reported fumes, relevant to tourist safety and flights to Greece.",
         "item": {
-          "title": "Υποκλοπές: Επιμένει ο Ντίλιαν – «Η ΕΥΠ αγόρασε και χρησιμοποίησε το λογισμικό»",
-          "url": "https://www.naftemporiki.gr/politics/2205551/ypoklopes-epimenei-o-ntilian-i-eyp-agorase-kai-chrisimopoiise-to-logismiko/?utm_source=rss&utm_medium=rss&utm_campaign=ypoklopes-epimenei-o-ntilian-i-eyp-agorase-kai-chrisimopoiise-to-logismiko",
-          "summary": "Νέα επίθεση κατά της Εθνικής Υπηρεσίας Πληροφοριών (ΕΥΠ) και του πρώην διοικητή της εξαπέλυσε ο Ισραηλινός επιχειρηματίας Ταλ Ντίλιαν, με φόντο τη διαδικασία εκδίκασης της έφεσης στην Ελλάδα, μετά την…\n Υποκλοπές: Επιμένει ο Ντίλιαν – «Η ΕΥΠ αγόρασε και χρησιμοποίησε το λογισμικό» - Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
-          "published": "Sat, 19 Dec 2026 17:29:06 +0000",
-          "id": "2ef808f39097",
-          "sourceId": "naftemporiki",
-          "sourceName": "Ναυτεμπορική",
+          "title": "Swiss Flight Lands Safely in Athens After Passengers Report Fumes",
+          "url": "https://greekcitytimes.com/2026/12/20/swiss-flight-zurich-athens-fumes-lands-safely/",
+          "summary": "A Swiss flight from Zurich landed safely at Athens airport on Saturday after passengers noticed fumes in the cabin shortly before arrival.\n The post Swiss Flight Lands Safely in Athens After Passengers Report Fumes appeared first on Greek City Times .",
+          "published": "Sat, 19 Dec 2026 22:19:01 +0000",
+          "id": "4c84eb7531d0",
+          "sourceId": "gct",
+          "sourceName": "Greek City Times",
           "official": false,
           "emergency": false,
           "sectionHint": "politics",
@@ -1373,65 +1384,66 @@
         }
       },
       "draft": {
-        "slug": "tal-dilian-eyp-intellexa-surveillance-scandal",
-        "section": "politics",
+        "slug": "swiss-flight-zurich-athens-fumes",
+        "section": "travel",
         "sensitive": true,
         "breaking": false,
         "geo": null,
         "strike": null,
-        "alert": null,
-        "imageKey": "politics",
-        "imageQuery": "greek parliament athens building",
+        "alert": {
+          "he": "טיסות ליוון",
+          "en": "Flights to Greece"
+        },
+        "imageKey": "plane",
+        "imageQuery": "airplane landing athens airport",
         "he": {
-          "title": "פרשת האזנות הסתר ביוון: טל דיליאן מגלגל את האחריות על המודיעין",
-          "seoTitle": "פרשת האזנות ביוון: טל דיליאן מגיב על עסקת התוכנה",
-          "seoDesc": "היזם הישראלי טל דיליאן טוען בראיון כי שירות הביטחון הלאומי ביוון רכש והשתמש בתוכנת הריגול, ודוחה מעורבות אישית באיסוף מידע.",
+          "title": "טיסת סוויס מציריך לאתונה נחתה בשלום אחרי דיווח על עשן בקבינה",
+          "seoTitle": "טיסות לאתונה: טיסת סוויס נחתה בשלום אחרי עשן במטוס",
+          "seoDesc": "טיסת סוויס מציריך לאתונה נחתה בבטחה בשלום בשבת לאחר שנוסעים הבחינו בעשן בתא הנוסעים רגע לפני ההגעה. כל הפרטים על האירוע בנמל התעופה.",
           "keywords": [
-            "יוון",
-            "פרשת האזנות ביוון",
-            "טל דיליאן",
-            "מודיעין יוון",
-            "intellexa"
+            "טיסות לאתונה",
+            "טיסות ליוון",
+            "שדה תעופה אתונה",
+            "חדשות יוון"
           ],
-          "dek": "איש העסקים הישראלי טל דיליאן חזר ותקף את שירות הביטחון הלאומי של יוון בהליך המשפטי המתנהל, וטען כי סוכנות הביון רכשה והפעילה את הטכנולוגיה.",
+          "dek": "מטוס של חברת סוויס שהגיע מציריך נחת בשלום בנמל התעופה באתונה, לאחר שנוסעים דיווחו על ריח עשן בקבינה זמן קצר לפני הנחיתה.",
           "tldr": [
-            "טל דיליאן האשים את שירות הביטחון הלאומי של יוון ברכישת תוכנת הריגול.",
-            "היזם טוען כי חברתו שימשה כספקית טכנולוגיה בלבד ולא אספה נתונים.",
-            "ההצהרות ניתנו במסגרת הליך משפטי והתייחסות פומבית חדשה בפרשה."
+            "טיסת סוויס מציריך לאתונה נחתה בשלום ביום שבת.",
+            "הנוסעים הבחינו בעשן בתא הנוסעים רגע לפני ההגעה ליעד.",
+            "המטוס השלים את הנחיתה בנמל התעופה באתונה ללא נפגעים נוספים שדווחו."
           ],
-          "means": "למרות שהאירוע פוליטי ומשפטי בעיקרו, ישראלים המתעניינים במערכת הפוליטית והמשפטית ביוון עוקבים אחר ההתפתחויות. אין השפעה ישירה על תיירים או משקיעים בנדל\"ן, אך מומלץ להתעדכן באמצעי התקשורת המקומיים לגבי פסיקות עתידיות.",
-          "body": "## הרקע להצהרות החדשות של טל דיליאן ביוון\n\nהיזם הישראלי טל דיליאן שב והתבטא בפומבי בנוגע לפרשת האזנות הסתר ביוון, תוך כדי הליך הערעור על פסק הדין שניתן נגדו בערכאה הראשונה. בראיון שהעניק לתקשורת, הפנה דיליאן אצבע מאשימה כלפי שירות הביטחון הלאומי של יוון (EYP) וכלפי ראש השירות לשעבר, פנאיוטיס קונטולאון, על רקע השימוש שנעשה בטכנולוגיית המעקב.\n\n## טענות על תפקיד טכנולוגי בלבד ללא איסוף מידע\n\nבמהלך דבריו, הדגיש דיליאן כי החברה שבבעלותו פעלה אך ורק כספקית של פתרונות טכנולוגיים, באמצעות Intellexa BVI. לדבריו, הגורמים הרשמיים ביוון היו אלו שרכשו והפעילו את התוכנה בפועל. דיליאן ציין במפורש כי אנשיו לא השתתפו בשום פעילות של איסוף מודיעין, לא בחרו מטרות, לא ביצעו מעקבים ולא נחשפו לנתונים שנאספו בפועל.\n\n## עימות משפטי והאשמות הדדיות\n\nבמסגרת ההצהרות, טען דיליאן כי ראש השירות לשעבר מסר הצהרות שאינן אמת בפני ועדת החקירה של בית המשפט העליון ובפרלמנט. כמו כן, הוא התייחס לטענות שהועלו נגדו בנוגע לפעילות לכאורה בקפריסין, והבהיר כי מעולם לא היו לו קשרים עם גורמים פוליטיים או ביטחוניים באי.\n\n## שאלות נפוצות\n\n**האם הפרשה משפיעה על תיירים הישראלים המבקרים באתונה?**\nמדובר בסוגיה פוליטית ומשפטית פנימית שאינה פוגעת בשגרת התיירות, בטיסות או בפעילות העסקית השוטפת במדינה.\n\n**האם יש השפעה על משקיעי נדל\"ן זרים ביוון?**\nלא ידוע על השפעה כלשהי על שוק הנדל\"ן או על משקיעים זרים הפועלים ביוון בעקבות ההתפתחויות המשפטיות הללו."
+          "means": "אם אתם טסים בזמן הקרוב לאתונה או מתכננים טיסות קונקשן דרך אירופה, מומלץ תמיד להתעדכן מול חברת התעופה שלכם על לוח הטיסות. במקרה של תקלות טכניות, חברות התעופה מעדכנות ישירות את הנוסעים, ולכן כדאי לוודא שפרטי הקשר שלכם מעודכנים בהזמנה.",
+          "body": "## מה קרה בטיסת סוויס לאתונה\n\nטיסת חברת סוויס שעשתה את דרכה מציריך אל נמל התעופה באתונה חוותה תקרית חריגה, כאשר נוסעים שהיו על המטוס הבחינו בעשן בתוך תא הנוסעים. האירוע התרחש זמן קצר לפני שהמטוס היה צפוי לנחות ביעד.\n\nלמרות החשש הראשוני, צוות הטיסה פעל כמצופה והמטוס המשיך בנחיתה והגיע לקרקע בצורה בטוחה לחלוטין ביום שבת. רשויות התעופה והגורמים המוסמכים בנמל התעופה באתונה טיפלו באירוע עם נחיתת המטוס.\n\n## מי נפגע ומה מצב הנוסעים\n\nעל פי הדיווחים הרשמיים, הטיסה הסתיימה ללא נפגעים והמטוס נחת בשלום. הנוסעים ירדו מהמטוס כמקובל בנמל התעופה באתונה, ולא דווח על נפגעים בנפש כתוצאה מהעשן שהורגש בקבינה רגע לפני ההגעה.\n\nמקרים מעין אלו נבדקים לרוב לעומק על ידי צוותי הקרקע וחברות התעופה כדי לוודא את תקינות המערכות במטוסים לפני שהם חוזרים לפעילות מלאה בקווי הטיסה.\n\n## ההשפעה על נוסעים ישראלים בדרך ליוון\n\nעבור ישראלים רבים שבוחרים לטוס לאתונה ישירות או דרך יעדים שונים באירופה כמו ציריך, אירועים נקודתיים מעין אלו מזכירים את חשיבות הבטיחות בתעופה האזרחית. חשוב לזכור שמדובר במקרה נקודתי בלבד שהסתיים ללא פגע.\n\nמומלץ תמיד לעקוב אחר הודעות חברות התעופה השונות ולוודא מולם את סטטוס הטיסות שלכם בזמן אמת, במיוחד כאשר טסים בתקופות עמוסות.\n\n## שאלות נפוצות\n\n**האם הטיסות לאתונה ממשיכות סדיר אחרי האירוע?**\nכן, נמל התעופה באתונה פועל כסדרו והטיסות נוחתות וממריאות ללא שינוי בעקבות האירוע הנקודתי של חברת סוויס.\n\n**האם היו נפגעים בטיסת סוויס מציריך?**\nלא, המטוס נחת בשלום ולא דווח על נפגעים מקרב הנוסעים או אנשי הצוות שהיו על הסיפון."
         },
         "en": {
-          "title": "Greek Wiretapping Case: Tal Dilian Points Finger at National Intelligence",
-          "seoTitle": "Greece Wiretapping: Tal Dilian Comments on Software Use",
-          "seoDesc": "Israeli businessman Tal Dilian stated in an interview that Greece's intelligence service purchased and used spyware, denying any personal involvement.",
+          "title": "Swiss Flight from Zurich to Athens Lands Safely After Fumes Reported",
+          "seoTitle": "Swiss Flight to Athens Lands Safely After Cabin Fumes",
+          "seoDesc": "A Swiss flight from Zurich to Athens landed safely on Saturday after passengers noticed fumes in the cabin just before arrival. Read the details.",
           "keywords": [
-            "Greece wiretapping",
-            "Tal Dilian",
-            "EYP intelligence",
-            "Intellexa",
-            "Greece politics"
+            "flights to athens",
+            "swiss flight athens",
+            "athens airport news",
+            "greece travel updates"
           ],
-          "dek": "Israeli entrepreneur Tal Dilian renewed his criticism of Greece's National Intelligence Service amid ongoing legal proceedings, claiming the agency operated the tracking software.",
+          "dek": "A Swiss flight arriving from Zurich touched down safely at Athens airport on Saturday after passengers reported noticing fumes in the cabin shortly before landing.",
           "tldr": [
-            "Tal Dilian accused Greece's intelligence service of purchasing spyware.",
-            "The entrepreneur insists his company served strictly as a technology vendor.",
-            "The statements were made during appeal proceedings regarding the wiretapping case."
+            "A Swiss flight from Zurich to Athens landed safely on Saturday.",
+            "Passengers noticed fumes inside the cabin right before arrival.",
+            "The aircraft completed its landing at Athens airport without reported injuries."
           ],
-          "means": "While this is a high-profile political and legal matter, it does not directly impact tourists or real estate investors. Those following local governance should monitor official reports for updates.",
-          "body": "## Context of Tal Dilian's Statements in Greece\n\nIsraeli businessman Tal Dilian has publicly addressed the ongoing wiretapping scandal in Greece as appeal proceedings continue following his initial conviction. In a recent media statement, Dilian targeted Greece's National Intelligence Service (EYP) and its former head, Panagiotis Kontoleon, regarding the deployment of surveillance technology.\n\n## Claims of Technology Supply Without Data Collection\n\nDilian maintained that the intelligence agency acquired and utilized the software through Intellexa BVI, emphasizing that his firm acted strictly as a technology supplier. According to his statements, neither he nor his company participated in intelligence-gathering operations, selected targets, conducted surveillance, or maintained access to the collected data.\n\n## Legal Dispute and Official Denials\n\nDuring his remarks, Dilian accused the former intelligence chief of providing false testimonies to the Supreme Court's inquiry committee and the Greek parliament. Additionally, he addressed allegations connecting him to surveillance activities in Cyprus, stating he never maintained professional ties with political figures or security agencies on the island.\n\n## FAQ\n\n**Does this wiretapping case affect Israeli tourists in Athens?**\nThis is an internal political and legal matter that does not disrupt tourism, flights, or everyday travel routines in Greece.\n\n**Are foreign real estate investors in Greece impacted by these developments?**\nThere is no known impact on the local property market or foreign investors operating within the country due to these legal proceedings."
+          "means": "If you are flying to Athens or connecting through European hubs, always stay in touch with your airline for real-time updates regarding your flight schedule. Ensure your contact details are up to date with the airline in case of any operational changes.",
+          "body": "## What Happened on the Swiss Flight to Athens\n\nAn unusual incident occurred on a Swiss flight traveling from Zurich to Athens airport, when passengers onboard noticed fumes inside the cabin. The situation was reported shortly before the aircraft was scheduled to complete its journey.\n\nDespite the initial concern, the flight crew handled the situation and the plane landed safely on Saturday. Airport authorities and ground teams in Athens managed the arrival as standard protocol.\n\n## Passenger Safety and Status\n\nAccording to official reports, the flight concluded without any injuries and the plane touched down securely. Passengers disembarked at Athens airport normally, and no injuries were reported following the presence of fumes in the cabin prior to arrival.\n\nIncidents of this nature are typically reviewed thoroughly by airline technical teams and aviation authorities to ensure aircraft systems meet all required standards before returning to regular service.\n\n## What This Means for Travelers\n\nFor travelers heading to Greece, either directly or via connecting European cities like Zurich, such isolated events highlight the strict safety protocols in commercial aviation. This was a singular incident that concluded safely on the ground.\n\nIt is always advisable to check directly with your airline for any updates regarding your specific flight schedule, especially when traveling during peak seasons.\n\n## FAQ\n\n**Are flights to Athens operating normally following the incident?**\nYes, Athens airport continues to operate as usual with flights landing and departing according to schedule.\n\n**Were there any injuries reported on the Swiss flight?**\nNo, the aircraft landed safely and no injuries were reported among passengers or crew members onboard."
         }
       },
-      "text": "Νέα επίθεση κατά της Εθνικής Υπηρεσίας Πληροφοριών (ΕΥΠ) και του πρώην διοικητή της, Παναγιώτη Κοντολέοντα, εξαπέλυσε ο Ισραηλινός επιχειρηματίας Ταλ Ντίλιαν, με φόντο τη διαδικασία εκδίκασης της έφεσης στην Ελλάδα, μετά την πρωτόδικη καταδίκη του για την υπόθεση των υποκλοπών.\n Σε δήλωσή του στον Alpha Κύπρου, ο επιχειρηματίας επανέλαβε τους ισχυρισμούς του για τον ρόλο της ΕΥΠ στη χρήση του λογισμικού παρακολούθησης, απορρίπτοντας κάθε εμπλοκή της δικής του πλευράς στις επιχειρήσεις συλλογής πληροφοριών.\n Ειδικότερα, υποστήριξε ότι η ΕΥΠ αγόρασε και χρησιμοποίησε το λογισμικό μέσω της Intellexa BVI, επιμένοντας ότι ο ίδιος και η εταιρεία του είχαν αποκλειστικά τον ρόλο του προμηθευτή τεχνολογίας.\n «Δεν συμμετείχαμε σε επιχειρήσεις συλλογής πληροφοριών»\n «Δεν συμμετείχαμε σε επιχειρήσεις συλλογής πληροφοριών. Δεν επιλέγαμε στόχους. Δεν πραγματοποιούσαμε παρακολουθήσεις ούτε είχαμε πρόσβαση στα δεδομένα που συλλέγονταν», ανέφερε σύμφωνα με τον Alpha Κύπρου.\n Ο Ταλ Ντίλιαν στράφηκε, παράλληλα, κατά του τότε επικεφαλής της ΕΥΠ, Παναγιώτη Κοντολέοντα, τον οποίο κατηγόρησε για ψευδορκία. Όπως ισχυρίστηκε, ο πρώην διοικητής της Υπηρεσίας «είπε απροκάλυπτα ψέματα στην ανακριτική επιτροπή του Ανώτατου Δικαστηρίου, στο Κοινοβούλιο και σε ολόκληρη την Ελλάδα».\n ΔΙΑΒΑΣΤΕ ΕΠΙΣΗΣ \n Νέο επίτευγμα στις έρευνες για τη δημιουργία εμπορικών μονάδων πυρηνικής σύντηξης \n Ο επιχειρηματίας επέμεινε επίσης ότι επιχειρήθηκε να εμποδιστεί η δυνατότητά του να μιλήσει για την υπόθεση.\n Στην ίδια δήλωση, απάντησε και σε αναφορές που τον συνδέουν με παρακολουθήσεις και πολιτικές επαφές στην Κύπρο. Όπως τόνισε, στην Κύπρο δεν είχε ποτέ επαφές με πολιτικά πρόσωπα ή υπηρεσίες ασφαλείας.\n Προτιμώμενη πηγή στην Google \nΓια να εμφανίζονται περισσότερα άρθρα της Ναυτεμπορικής στις αναζητήσεις σας εύκολα και γρήγορα, πρέπει να προσθέσετε το site στις προτιμώμενες πηγές σας. Μπορείτε να το κάνετε πηγαίνοντας εδώ .\n Share: \n Share via Facebook \n Share via Twitter \n Share via LinkedIn \n Share via Email \n Share via WhatsApp \n Copy Link \nΠαρακολουθήστε ζωντανά εδώ το Naftemporiki TV\nΑκολουθήστε μας στο Messenger και μάθετε πρώτοι όλες τις ειδήσεις!\nΑκολουθήστε μας στο Google News και μάθετε πρώτοι όλες τις ειδήσεις!\nΚάντε λήψη της εφαρμογής της «Ν» στο App Store!\nΚάντε λήψη της εφαρμογής της «Ν» στο Google Play!\nΑκολουθήστε μας στο επίσημο κανάλι της «Ν» στο Viber\nΑκολουθήστε μας στο επίσημο κανάλι της «Ν» στο Youtube\n Δημοφιλή\n Προτεινόμενα για εσάς \n 19/12/2026 - 7:16 \n Στο τραπέζι η αλλαγή εκλογικού νόμου: Επαναφορά μπόνους 50 εδρών και όριο εισόδου 5% στη Βουλή\n 19/12/2026 - 4:26 \n Αλ. Τσίπρας: Με την ταινία «Δημόσιος Κίνδυνος» στέλνει μήνυμα στον Κ. Μητσοτάκη για τις υποκλοπές\n 19/12/2026 - 2:05 \n Ρένα Δούρου: Ο πρωθυπουργός ακολουθεί τακτικές μαφίας – Επίθεση στον Παύλο Πολάκη\n 19/12/2026 - 1:18 \n Άνω κάτω ο ΣΥΡΙΖΑ από τις ενστάσεις Πολάκη – Δούρου: Μερικοί έχουμε γίνει πιο γραφικοί από το Μέτσοβο\n 19/12/2026 - 1:10 \n Ν. Ανδρουλάκης: Επίσκεψη στο Παλαιοβιβλιοπωλείο των Αστέγων – Κάλεσμα στήριξης της πρωτοβουλίας\n 19/12/2026 - 12:09 \n Νέα Δημοκρατία: Ορίστηκαν επτά νέοι επικεφαλείς Γραμματειών\n 19/12/2026 - 11:04 \n Κ. Μητσοτάκης: Τρία καλά νέα για ελεύθερους επαγγελματίες και μικρομεσαίους το 2027\n 18/12/2026 - 9:26 \n «Πόλεμος» Μητσοτάκη-Δούκα για το ψήφισμα για τους μετανάστες: «Βαθιά γελασμένοι» – «Δεν με εξέπληξε η ταύτιση με Πλεύρη»\n 18/12/2026 - 8:55 \n Δημοσκόπηση Pulse: Νέες απώλειες για τη ΝΔ- Εκλογές έως τον Φεβρουάριο θέλει ένας στους δύο πολίτες\n 18/12/2026 - 7:55 \n Δούκας για Μητσοτάκη: Δεν με εξέπληξε η ταύτισή του με τις ακροδεξιές απόψεις του κ. Πλεύρη\n 18/12/2026 - 7:26 \n Αλέξης Τσίπρας: Πέντε δεσμεύσεις για την θεσμική εγγύηση της διαφάνειας\n 18/12/2026 - 6:25 \n Κ. Μητσοτάκης στην Κυψέλη για ψήφισμα Δούκα: Βαθιά γελασμένοι όσοι πιστεύουν ότι θα δώσουμε δικαίωμα ψήφου σε όποιον δεν είναι Έλληνας πολίτης\n Περισσότερα",
+      "text": "Swiss Flight Lands Safely in Athens After Passengers Report Fumes\nA Swiss flight from Zurich landed safely at Athens airport on Saturday after passengers noticed fumes in the cabin shortly before arrival.\n The post Swiss Flight Lands Safely in Athens After Passengers Report Fumes appeared first on Greek City Times .",
       "issues": [],
       "el": {
-        "title": "Υπόθεση Υποχωρήσεων στην Ελλάδα: Ο Τال Ντιλιάν δείχνει την ΕΥΠ",
-        "dek": "Ο Ισραηλινός επιχειρηματής Ταλ Ντιλιάν επανέλαβε την κριτική του κατά της Εθνικής Υπηρεσίας Πληροφοριών της Ελλάδας εν μέσω συνεχιζόμενων δικαστικών διαδικασιών, υποστηρίζοντας ότι η υπηρεσία διαχειριζόταν το λογισμικό παρακολούθησης.",
+        "title": "Ασφαλής προσγείωση πτήσης της Swiss από Ζυρίχη στην Αθήνα μετά από αναφορές για καπνό",
+        "dek": "Μια πτήση της Swiss από τη Ζυρίχη προσγειώθηκε με ασφάλεια στο αεροδρόμιο της Αθήνας το Σάββατο, αφότου επιβάτες ανέφεραν ότι παρατήρησαν αναθυμιάσεις στην καμπίνα λίγο πριν από την προσγείωση.",
         "tldr": [
-          "Ο Ταλ Ντιλιάν κατηγόρησε την ελληνική υπηρεσία πληροφοριών ότι αγόρασε λογισμικό κατασκοπείας.",
-          "Ο επιχειρηματής επιμένει ότι η εταιρεία του λειτούργησε αυστηρά ως προμηθευτής τεχνολογίας.",
-          "Οι δηλώσεις έγιναν κατά τη διάρκεια διαδικασίας έφεσης για την υπόθεση των υποκλοπών."
+          "Πτήση της Swiss από Ζυρίχη προς Αθήνα προσγειώθηκε με ασφάλεια το Σάββατο.",
+          "Οι επιβάτες παρατήρησαν αναθυμιάσεις μέσα στην καμπίνα λίγο πριν από την άφιξη.",
+          "Το αεροσκάφος ολοκλήρωσε την προσγείωσή του στο αεροδρόμιο της Αθήνας χωρίς να αναφερθούν τραυματισμοί."
         ]
       },
       "notified": true
@@ -1446,12 +1458,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-19T20:22:20.685Z",
+      "at": "2026-12-19T22:57:20.645Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-19T20:22:21.229Z",
+      "at": "2026-12-19T22:57:21.232Z",
       "items": 4
     },
     "civilprotection": {
@@ -1462,27 +1474,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-19T20:22:22.386Z",
+      "at": "2026-12-19T22:57:25.599Z",
       "items": 0
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-19T20:22:22.572Z",
+      "at": "2026-12-19T22:57:25.981Z",
       "items": 6
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-19T20:22:23.258Z",
+      "at": "2026-12-19T22:57:26.729Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-19T20:22:23.849Z",
-      "items": 2
+      "at": "2026-12-19T22:57:27.526Z",
+      "items": 5
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-19T20:22:24.501Z",
+      "at": "2026-12-19T22:57:28.057Z",
       "items": 10
     },
     "toi-greece": {
@@ -1493,23 +1505,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-19T20:22:25.007Z",
+      "at": "2026-12-19T22:57:28.688Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-19T20:22:25.071Z",
+      "at": "2026-12-19T22:57:29.002Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-19T20:22:25.140Z",
-      "items": 5
+      "at": "2026-12-19T22:57:29.762Z",
+      "items": 4
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-19T20:22:25.275Z",
-      "items": 2
+      "at": "2026-12-19T22:57:29.934Z",
+      "items": 3
     },
     "ynet-greece": {
       "ok": true,
@@ -1518,12 +1530,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-19T20:22:21.862Z",
+      "at": "2026-12-19T22:57:21.731Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-19T20:22:25.931Z",
+      "at": "2026-12-19T22:57:30.564Z",
       "items": 0
     },
     "hcg": {
@@ -1534,170 +1546,57 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-19T20:22:27.252Z",
+      "at": "2026-12-19T22:57:31.989Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-19T20:22:27.456Z",
-      "items": 1
+      "at": "2026-12-19T22:57:32.248Z",
+      "items": 2
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-19T20:22:27.616Z",
+      "at": "2026-12-19T22:57:32.427Z",
       "items": 2
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-19T20:22:27.793Z",
+      "at": "2026-12-19T22:57:32.700Z",
       "items": 9
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-19T20:22:28.105Z",
+      "at": "2026-12-19T22:57:33.003Z",
       "items": 6
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-19T20:22:28.473Z",
-      "items": 14
+      "at": "2026-12-19T22:57:33.387Z",
+      "items": 13
     }
   },
   "tgOffset": 829774786,
   "today": {
-    "date": "2026-12-19",
-    "count": 7,
+    "date": "2026-12-20",
+    "count": 1,
     "published": [
       {
-        "slug": "greece-weather-christmas-storm-2026",
-        "title": "Greece Weather for Christmas: Storms and Rain Before Colder 2027 Entry",
-        "at": "2026-12-19T00:31:17+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "eu-rules-cash-withdrawals-stores-greece",
-        "title": "New EU Rules Will Allow Cash Withdrawals at Stores in Greece Without a Purchase",
-        "at": "2026-12-19T00:31:47+02:00",
-        "section": "living"
-      },
-      {
-        "slug": "jet2-expands-greece-flights-summer-2027",
-        "title": "Jet2 Expands Greece Network and Adds London-Santorini Route for Summer 2027",
-        "at": "2026-12-19T08:46:02+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "aade-tax-audits-greece",
-        "title": "Greece tax authority announces 51,700 audits",
-        "at": "2026-12-19T12:40:33+02:00",
-        "section": "living"
-      },
-      {
-        "slug": "greece-weather-christmas-storm-2026",
-        "title": "↻ Storms and Strong Winds Hit Greece Ahead of Christmas",
-        "at": "2026-12-19T12:42:00+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "three-greek-hotels-conde-nast-gold-list-2027",
-        "title": "Three Greek Hotels Named to Condé Nast Traveller Gold List 2027",
-        "at": "2026-12-19T14:48:23+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "cybercrime-scam-bitcoin-athens",
-        "title": "Athens: Scammers Pose as Cybercrime Officers",
-        "at": "2026-12-19T17:50:32+02:00",
-        "section": "living"
-      },
-      {
-        "slug": "athens-metro-line-2-omonoia-incident",
-        "title": "Athens Metro Line 2 Disrupted Following Emergency at Omonoia Station",
-        "at": "2026-12-19T21:46:05+02:00",
-        "section": "breaking"
+        "slug": "intellexa-eyp-statement-dec-2026",
+        "title": "Greece: New statements issued in Athens wiretapping case",
+        "at": "2026-12-20T00:57:18+02:00",
+        "section": "israelis"
       }
     ],
-    "rejected": [
-      {
-        "title": "Athens City Council adopts “legal migrants’ vote”, triggers reactions (POLL)",
-        "reason": "Rule 9 / Rule 8: The Hebrew article includes a typo/mistake in the dek ('לאפשץ' instead of 'לאפשר', 'הועלים' instead of 'עורר'), and in the tldr ('העוררה' instead of 'עוררה', 'מפלגת השליטה' instead of New Democracy translation). Wait, the prompt says: 'find every misspelled or wrong Hebrew word... l",
-        "at": "2026-12-18T22:32:15.987Z"
-      },
-      {
-        "title": "Καντερές: Τέλος η καλοκαιρία από τη Δευτέρα -Δύο διαδοχικές κακοκαιρίες πριν από τα Χριστούγεννα, ψυχρή εισβολή στο τέλος του χρόνου - iefim",
-        "reason": "Ίδιο θέμα με «Greece Weather for Christmas: Storms and Rain Before Colder 2027 Entry» – δεν γράφτηκε ξανά",
-        "at": "2026-12-18T23:36:27.280Z"
-      },
-      {
-        "title": "Greece Overhauls Traffic Code: Tougher Fines and Driving Test Cameras",
-        "reason": "Ουδέτερη εκδοχή: The Hebrew title and keywords mention tourists, but the source article makes no mention of tourists, only general drivers, young drivers, and candidates.",
-        "at": "2026-12-19T01:30:02.480Z"
-      },
-      {
-        "title": "Trump Administration Approves Nearly $7B Arms Sale to Israel",
-        "reason": "Ουδέτερη εκδοχή: Rule 12 violation: The article is about US foreign policy, arms sales, and Trump's administration decisions regarding Israel. According to Rule 12, 'Israel's diplomacy with other countries (e.g. another country moving its embassy) is NOT for us.' This story about US arms sales does ",
-        "at": "2026-12-19T10:40:25.082Z"
-      },
-      {
-        "title": "Property Tax Changes in Greece: Who Might Pay Less in 2027",
-        "reason": "Ουδέτερη εκδοχή: Mixed-script (broken) Hebrew words: פIA, פIA, פIA, פIA. Write every Hebrew word only in Hebrew letters.",
-        "at": "2026-12-19T10:40:40.713Z"
-      },
-      {
-        "title": "Supermarket Spending in Greece: How Inflation Affects Household Budgets",
-        "reason": "Ουδέτερη εκδοχή: The Hebrew dek contains a character encoding error ('האיภาพח' instead of 'האיภาพח' or 'האיחוד').",
-        "at": "2026-12-19T10:40:47.977Z"
-      },
-      {
-        "title": "Golden Visa: Απόβαση Τούρκων στο ελληνικό real estate",
-        "reason": "Σφάλμα: Μη έγκυρη απάντηση AI: Unexpected token '}', ...\" 1, 2027.\"}}\" is not valid JSON",
-        "at": "2026-12-19T10:41:29.767Z"
-      },
-      {
-        "title": "Δύο σεισμοί 4 και 4,1 Ρίχτερ μέσα σε δύο ώρες στα Δωδεκάνησα",
-        "reason": "Αριθμοί που δεν υπάρχουν στην πηγή: 40",
-        "at": "2026-12-19T10:42:20.503Z"
-      },
-      {
-        "title": "Ο Τραμπ παράκαμψε το Κογκρέσο και ενέκρινε την πώληση όπλων αξίας 7,7 δισεκατομμυρίων δολαρίων στο Ισραήλ - iefimerida.gr",
-        "reason": "Violation of Rule 12: The article is about US arms sales to Israel reported in Greek media. Rule 12 states that 'Israelis in Greece' is only for stories that happen in Greece or directly involve Greece (such as Israelis in Greece, Greece-Israel relations, flights between the two, Jewish life in Gree",
-        "at": "2026-12-19T12:47:40.366Z"
-      },
-      {
-        "title": "Ακίνητα: Τα παλιά διαμερίσματα του κέντρου κάνουν την ανατροπή -Πού εκτοξεύονται οι τιμές, γιατί τα μικρά σπίτια έγιναν «χρυσά - iefimerida.",
-        "reason": "Ίδιο θέμα με «Greece: Housing costs highest in the EU» – δεν γράφτηκε ξανά",
-        "at": "2026-12-19T12:47:44.510Z"
-      },
-      {
-        "title": "Greece Fraud Warning: Scammers Posing as Cybercrime Police",
-        "reason": "fetch failed",
-        "at": "2026-12-19T15:50:33.666Z"
-      }
-    ],
-    "errors": [
-      "Μη έγκυρη απάντηση AI: Unexpected token '}', ...\" 1, 2027.\"}}\" is not valid JSON"
-    ],
-    "fb": [
-      {
-        "slug": "jet2-expands-greece-flights-summer-2027",
-        "at": "2026-12-19T06:46:03.051Z"
-      },
-      {
-        "slug": "aade-tax-audits-greece",
-        "at": "2026-12-19T10:40:34.418Z"
-      },
-      {
-        "slug": "three-greek-hotels-conde-nast-gold-list-2027",
-        "at": "2026-12-19T12:48:23.721Z"
-      },
-      {
-        "slug": "cybercrime-scam-bitcoin-athens",
-        "at": "2026-12-19T15:50:33.411Z"
-      }
-    ],
-    "ig": []
+    "rejected": [],
+    "errors": [],
+    "fb": []
   },
   "history": [
+    {
+      "date": "2026-12-19",
+      "count": 7,
+      "rejected": 11
+    },
     {
       "date": "2026-12-18",
       "count": 6,
@@ -1992,23 +1891,25 @@
       "date": "2026-10-21",
       "count": 3,
       "rejected": 12
-    },
-    {
-      "date": "2026-10-20",
-      "count": 10,
-      "rejected": 8
     }
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-19T20:22:29.168Z",
-    "considered": 4,
-    "picked": 0,
+    "at": "2026-12-19T22:57:34.210Z",
+    "considered": 11,
+    "picked": 1,
     "items": [
-      "· gn-hcg | Εντοπισμός σορού γυναίκας (α.λ.σ.) στην Ικαρία - Προσάραξη σκάφους και τραυματισμός του κυ",
-      "· ingr | Αποκαταστάθηκε η κυκλοφορία στη Γραμμή 2 του Μετρό",
-      "· ert | Χαλάνδρι: Νεκρός 85χρονοας από πυρκαγιά σε μονοκατοικία",
-      "· gn-kathimerini | Ρωσία: Επτά νεκροί από πυρκαγιά σε στρατιωτικό νοσοκομείο στο Βόλγκογκραντ - kathimerini"
+      "· gct | Thessaloniki Unveils Rare Fred Boissonnas Photos of Lost Greece",
+      "· gct | US Intelligence Links Russia’s GRU to Serbian Explosives Factory Blasts",
+      "· ert | Θεσσαλονίκη: Νεκρή ηλικιωμένη μετά από φωτιά σε διαμέρισμα στην Άνω Πόλη",
+      "· gct | Turkey Seeks Russian Approval to Transfer S-400s Before F-35 Return",
+      "· gct | Firefighters Recover Body in Search for Missing Karditsa Soldier",
+      "✓ gct | Swiss Flight Lands Safely in Athens After Passengers Report Fumes",
+      "· ert | Ισραήλ: Χιλιάδες υποστηρικτές του Νετανιάχου διαδηλώνουν κατά της κυβέρνησης Άιζενκοτ – Επ",
+      "· ert | Τουρκία: Σεισμός 5,5 Ρίχτερ έπληξε την επαρχία Βαν στην ανατολική περιοχή της χώρας",
+      "· naftemporiki | Ισραήλ: Επεισόδια στις διαδηλώσεις υποστηρικτών του Νετανιάχου κατά της κυβέρνησης Άιζενκο",
+      "· gn-iefimerida | Διαδηλώσεις και επεισόδια στο Ισραήλ: Χιλιάδες υποστηρικτές του Νετανιάχου διαδήλωσαν κατά",
+      "· ingr | Σερβία: Από επίθεση η τραγωδία στο εργοστάσιο Prva Iskra; Βίντεο δείχνει ιπτάμενο αντικείμ"
     ]
   },
   "evergreenDone": [

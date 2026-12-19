@@ -1,0 +1,60 @@
+{
+  "slug": "intellexa-eyp-statement-dec-2026",
+  "section": "israelis",
+  "publishedAt": "2026-12-20T00:57:18+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": {
+    "lat": 37.9838,
+    "lng": 23.7275,
+    "name": "אתונה"
+  },
+  "sources": [
+    {
+      "name": "Ναυτεμπορική",
+      "url": "https://www.naftemporiki.gr/politics/2205551/ypoklopes-epimenei-o-ntilian-i-eyp-agorase-kai-chrisimopoiise-to-logismiko/?utm_source=rss&utm_medium=rss&utm_campaign=ypoklopes-epimenei-o-ntilian-i-eyp-agorase-kai-chrisimopoiise-to-logismiko"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/16318282/pexels-photo-16318282.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Greek Presidential Guard soldier in traditional uniform at Athens monument.",
+    "credit": "Photo: George Markos / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/two-soldiers-in-a-city-16318282/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "יוון: התבטאויות חדשות בפרשת האזנות הסתר באתונה",
+    "dek": "איש עסקים שנקשר לפרשת התוכנה המסחרית באתונה התייחס בפומבי לתפקידה של שירות הביטחון הלאומי ביוון.",
+    "tldr": [
+      "התבטאות חדשה של איש עסקים בהקשר לפרשת האזנות הסתר ביוון",
+      "טענות בנוגע לרכישת תוכנה באמצעות חברה זרה",
+      "הכחשת מעורבות ישירה בפעולות איסוף מידע"
+    ],
+    "means": "למה זה מעניין ישראלים ביוון: הדיווח עוסק בהתפתחויות משפטיות וציבוריות סביב טכנולוגיה ושירותי מודיעין ביוון.",
+    "body": "על רקע ההליכים המשפטיים המתנהלים ביוון סביב פרשת האזנות הסתר, פורסמו השבוע התבטאויות חדשות של איש העסקים טל דיליאן בראיון לתקשורת. לדבריו, שירות הביטחון הלאומי של יוון (EYP) רכש והשתמש בתוכנת מעקב באמצעות חברה בבעלותו, תוך שהוא מדגיש כי תפקיד החברה היה אספקת טכנולוגיה בלבד ללא מעורבות באיסוף נתונים או בבחירת יעדים. בנוסף, הועלו טענות כלפי התנהלותו של ראש השירות לשעבר בפני הרשויות המוסמכות. הרשויות ביוון ממשיכות לבחון את ההיבטים המשפטיים של הפרשה במסגרת מערכת המשפט המקומית."
+  },
+  "en": {
+    "title": "Greece: New statements issued in Athens wiretapping case",
+    "dek": "A businessman linked to commercial spyware in Athens addresses the role of the National Intelligence Service.",
+    "tldr": [
+      "New public statements regarding the wiretapping legal proceedings in Greece",
+      "Claims concerning software acquisition through a corporate entity",
+      "Denial of direct involvement in intelligence gathering operations"
+    ],
+    "means": "Why this matters: It follows ongoing legal and public developments regarding surveillance technology and state agencies in Greece.",
+    "body": "Amid ongoing legal appeals in Greece regarding the wiretapping case, businessman Tal Dian addressed the matter in a media interview. He stated that the Greek National Intelligence Service (EYP) purchased and utilized surveillance software via Intellexa BVI, maintaining that his side acted strictly as a technology supplier without participating in intelligence gathering, target selection, or data access. He also raised allegations concerning testimony given by the former head of the agency. The legal proceedings in Greece continue to be handled by local judicial authorities."
+  },
+  "meta": {
+    "itemId": "2ef808f39097",
+    "imageQuery": "Athens Parliament Greece",
+    "sourceHash": "b4145bc86998",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-19T22:57:18.516Z",
+    "official": false
+  }
+}
