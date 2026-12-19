@@ -19,29 +19,6 @@
     "e4aa31c00218": 1798268738798,
     "c6b22e818571": 1799025881565,
     "d18f8b989441": 1799100415872,
-    "a693b8cd7955": 1796428245815,
-    "11c150aaed49": 1796428245815,
-    "4bfb8891c100": 1796428245815,
-    "b85b660816c3": 1796428245815,
-    "635975057f88": 1796428245815,
-    "d101c3fc41b6": 1796428245815,
-    "f82bb66fdbde": 1796428245815,
-    "18b90d0e8367": 1796428245815,
-    "3e5acea0dbcb": 1796428245815,
-    "e196749093a5": 1796428245815,
-    "6db81ca3a4ab": 1796428245815,
-    "80635405a1ce": 1796428245815,
-    "4f0c7240b97e": 1796428245815,
-    "230e3274005b": 1796428245815,
-    "7e0cfc613d59": 1796428245815,
-    "89193d291da4": 1796428245815,
-    "9b5d37bccb2c": 1796428245815,
-    "a65294571676": 1796428245815,
-    "44947f9ff356": 1796428245815,
-    "053cf69678ab": 1796428245815,
-    "e41f4836f39d": 1796433017945,
-    "e0f510a0a333": 1796433017945,
-    "a70cbd296928": 1796433017945,
     "52e56b74c4da": 1796455841008,
     "2174abc2867a": 1796455841008,
     "30d347a5ff4e": 1796455841008,
@@ -1323,113 +1300,12 @@
     "16210df5850a": 1797633026094,
     "ec90c87417e5": 1797636983066,
     "c2249494d45e": 1797636983066,
-    "aaa1ffc4caba": 1797636983066
+    "aaa1ffc4caba": 1797636983066,
+    "9dc85f68c3e4": 1797643815415,
+    "c9f0117a213e": 1797643815415,
+    "33235ef6f6a0": 1797643815415
   },
-  "pending": {
-    "17ed33": {
-      "createdAt": 1797633045097,
-      "item": {
-        "title": "Greek Parliament Passes Sweeping Traffic Code Overhaul With €2,000 Plate Fines",
-        "url": "https://greekcitytimes.com/2026/12/19/greek-parliament-traffic-code-overhaul-plate-fines/",
-        "summary": "Greece's Parliament has passed a traffic code overhaul that brings €2,000 fines for obscured number plates, camera-recorded driving tests and new limits on young drivers.\n The post Greek Parliament Passes Sweeping Traffic Code Overhaul With €2,000 Plate Fines appeared first on Greek City Times .",
-        "published": "Fri, 18 Dec 2026 20:48:25 +0000",
-        "id": "9ec901c3befa",
-        "sourceId": "gct",
-        "sourceName": "Greek City Times",
-        "official": false,
-        "emergency": false,
-        "sectionHint": "politics",
-        "strike": false
-      },
-      "pick": {
-        "id": "9ec901c3befa",
-        "section": "living",
-        "priority": 8,
-        "sensitive": true,
-        "breaking": false,
-        "reason": "New traffic code overhaul with €2,000 fines for obscured plates and stricter rules directly affects Israeli residents and tourists driving in Greece.",
-        "item": {
-          "title": "Greek Parliament Passes Sweeping Traffic Code Overhaul With €2,000 Plate Fines",
-          "url": "https://greekcitytimes.com/2026/12/19/greek-parliament-traffic-code-overhaul-plate-fines/",
-          "summary": "Greece's Parliament has passed a traffic code overhaul that brings €2,000 fines for obscured number plates, camera-recorded driving tests and new limits on young drivers.\n The post Greek Parliament Passes Sweeping Traffic Code Overhaul With €2,000 Plate Fines appeared first on Greek City Times .",
-          "published": "Fri, 18 Dec 2026 20:48:25 +0000",
-          "id": "9ec901c3befa",
-          "sourceId": "gct",
-          "sourceName": "Greek City Times",
-          "official": false,
-          "emergency": false,
-          "sectionHint": "politics",
-          "strike": false
-        }
-      },
-      "draft": {
-        "slug": "greece-traffic-code-reform-fines-2026",
-        "section": "living",
-        "sensitive": true,
-        "breaking": false,
-        "geo": null,
-        "strike": null,
-        "alert": {
-          "he": "עדכון חוקי תנועה ביוון",
-          "en": "Greece traffic code update"
-        },
-        "imageKey": "key",
-        "imageQuery": "car keys traffic sign greece",
-        "he": {
-          "title": "רפורמה בחוקי התנועה ביוון: קנסות כבדים ושינויים במבחני הנהיגה",
-          "seoTitle": "רפורמה בחוקי התנועה ביוון: קנסות חדשים ונהלים ביוון",
-          "seoDesc": "הפרלמנט ביוון אישר רפורמה רחבה בחוקי התנועה הכוללת החמרת קנסות על לוחיות רישוי, כפל קנסות חניה ומצלמות במבחני הנהיגה. כל הפרטים.",
-          "keywords": [
-            "חוקי תנועה ביוון",
-            "קנסות ביוון",
-            "נהיגה ביוון",
-            "רכב ביוון",
-            "תחבורה ביוון"
-          ],
-          "dek": "הפרלמנט ביוון אישר שורה של שינויים מחמירים בדיני התנועה, במטרה לשפר את הבטיחות בדרכים ולהילחם בעבירות נפוצות.",
-          "tldr": [
-            "קנס של 2,000 אירו ושלילת רישיון מיידית ל-60 יום על לוחיות רישוי מושתרות או בלתי קריאות.",
-            "קנסות החניה הפשוטים מוכפלים מ-30 ל-60 אירו, אך רישיון הנהיגה לא יושעה עוד זמנית.",
-            "חובה להתקין מצלמות 360 מעלות וטאבלטים במבחני הנהיגה המעשיים עד 1 באפריל 2027."
-          ],
-          "means": "ישראלים המתגוררים ביוון או שוכרים רכב במהלך חופשה חייבים להכיר את הכללים החדשים, ובמיוחד את ההקפדה על תקינות לוחיות הרישוי וכללי החניה המעודכנים. יש לוודא שרכב השכרה עומד בכל הדרישות ואין חסימות על הלוחיות, שכן הקנסות חמורים ביותר.",
-          "body": "## רפורמה נרחבת בדיני התנועה והבטיחות בדרכים\n\nהפרלמנט ביוון אישר רפורמה מקיפה בקוד התנועה של המדינה, שנוסחה על ידי משרד התשתיות והתחבורה בשיתוף עם משטרת יוון וגורמים נוספים. המטרה המרכזית, לדברי סגן שר התשתיות והתחבורה יורגוס קוציራስ, היא להפחית את מספר תאונות הדרכים וההרוגים בכבישים, תוך שילוב הנחיות האיחוד האירופי למערכות תחבורה חכמות.\n\nהחוק החדש מטפל בשורה של תחומים, החל מחומרת הענישה על עבירות נפוצות וכלה בשקיפות במבחני הנהיגה ובפיקוח על רכבים כבדים ותחבורה ציבורית.\n\n## החמרת קנסות על לוחיות רישוי ושינויים בקנסות החניה\n\nאחד הסעיפים הבולטים ביותר נוגע ללוחיות רישוי שאינן גלויות או שאינן ניתנות לקריאה על ידי ציוד טכני. נהגים שיימצאו במצב זה יחטפו קנס כבד של 2,000 אירו לצד שלילת רישיון נהיגה מיידית ל-60 יום. כלל זה חל גם אם רק לוחית אחת אינה ניתנת לזיהוי מכל סיבה שהיא.\n\nבמקביל, חלו שינויים בקנסות החניה: עבירות חניה פשוטות לא יגררו עוד תפיסה זמנית של רישיון הנהיגה ל-10 ימים, אך סכום הקנס יוכפל מ-30 אירו ל-60 אירו. כמו כן, נקבע קנס קבוע של 350 אירו על אוטובוסים ציבוריים או פרטיים הנוסעים בתפוסה חורגת מעבר למותר ברישום.\n\n## מצלמות 360 מעלות ומגבלות על נהגים צעירים\n\nהחוק החדש מכניס מהפכה למבחני הנהיגה המעשיים: החל מ-1 באפריל 2027, כל מבחן יצולם באמצעות טאבלט של הבוחן ומצלמת 360 ניידת המתמקדת בדוושות ובעמדת המורה. ההקלטות יישמרו למשך עד שישה חודשים בלבד לצורך בקרת עררים, ויושמדו לאחריהן. בנוסף, נקבעו תקנות חדשות לנהגים צעירים, לפיהן נהיגה ברכבי על מותרת רק לבני 22 ומעלה המחזיקים ברישיון מתאים לפחות שלוש שנים.\n\n## שאלות נפוצות\n\n**מהו הקנס על לוחיות רישוי שאינן קריאות ביוון?**\nנהגים שרכבם לא כולל לוחיות רישוי גלויות או קריאות למצלמות יחטפו קנס בגובה 2,000 אירו ושלילת רישיון מיידית ל-60 יום.\n\n**האם עדיין לוקחים את הרישיון על עבירות חניה פשוטות?**\nלא, המשטרה ביוון לא תתפוס עוד את רישיון הנהיגה ל-10 ימים על חניה פשוטה, אך סכום הקנס עצמו הוכפל מ-30 אירו ל-60 אירו.\n\n**מתי ייכנסו לתוקף מצלמות 360 מעלות במבחני הנהיגה?**\nעל רשויות אזוריות ובתי ספר לנהיגה לרכוש את הציוד הנדרש עד לתאריך 1 באפריל 2027."
-        },
-        "en": {
-          "title": "Greece Overhauls Traffic Code: Tougher Fines and Driving Test Cameras",
-          "seoTitle": "Greece Traffic Code Overhaul: New Fines and Rules",
-          "seoDesc": "Greece passes a sweeping traffic code overhaul with €2,000 fines for obscured plates, doubled parking fines, and mandatory 360-degree test cameras.",
-          "keywords": [
-            "greece traffic code",
-            "greece driving fines",
-            "greece road safety",
-            "greece license exams",
-            "transport law greece"
-          ],
-          "dek": "The Greek Parliament has approved a comprehensive revision of traffic regulations, introducing stricter penalties for plate violations and modern monitoring for driving tests.",
-          "tldr": [
-            "A €2,000 fine and immediate 60-day license suspension apply for unreadable or obscured number plates.",
-            "Simple parking fines double from €30 to €60, while temporary 10-day license seizures for parking are abolished.",
-            "Practical driving tests will feature mandatory 360-degree cameras and tablets starting by April 1, 2027."
-          ],
-          "means": "Israelis driving or renting cars in Greece must ensure vehicle plates are completely visible and undamaged to avoid severe penalties. Visitors and residents should also stay aware of updated parking fine structures and local driving regulations.",
-          "body": "## Major Overhaul of Greek Road Regulations\n\nGreece's Parliament has passed a sweeping reform of the country's traffic code, introduced by the Ministry of Infrastructure and Transport. According to Deputy Minister Giorgos Kotsiras, the main objective is to further reduce road accidents and fatalities while modernizing the transport sector in line with European Union directives on intelligent transport systems.\n\nThe legislation introduces stricter administrative penalties, reforms driving license examinations to increase transparency, and sets clear operating frameworks for various transport bodies and roadside assistance vehicles on motorways.\n\n## Heavier Penalties for Number Plates and Parking\n\nAmong the most notable changes are strict rules regarding vehicle identification. Drivers with number plates that are not clearly visible or cannot be read by technical recording equipment face a €2,000 fine and an immediate 60-day driver's license revocation. This applies even if only a single plate is obscured.\n\nFor parking offenses, police will no longer temporarily seize a driver's license for 10 days, but the administrative fine will double from €30 to €60. Additionally, public or private buses carrying passengers beyond their registered capacity will face a €350 fine.\n\n## High-Powered Cars and Driving Test Monitoring\n\nYoung drivers face specific restrictions under the new law: high-powered supercars can only be operated by individuals aged 22 or older who have held the appropriate license category for at least three years.\n\nFurthermore, practical driving tests will undergo a digital upgrade. Examiners will use tablets and portable 360-degree cameras focused on the pedals and instructor area, with records kept for up to six months for supervision purposes. Regional authorities and driving schools must equip themselves by April 1, 2027.\n\n## FAQ\n\n**What is the fine for unreadable license plates in Greece?**\nDrivers with obscured or unreadable plates face a €2,000 fine and an immediate 60-day license suspension.\n\n**Are licenses still seized for simple parking offenses?**\nNo, temporary 10-day license seizures for basic parking violations have been removed, but the fine has doubled from €30 to €60.\n\n**When will 360-degree cameras be required in driving tests?**\nRegional authorities and driving schools must acquire the mandatory equipment by April 1, 2027."
-        }
-      },
-      "text": "0 \n 0 \n 0 \n Greece’s Parliament has passed a sweeping overhaul of the country’s traffic code, bringing tougher penalties for drivers, changes to parking fines, limits on young drivers behind the wheel of supercars and mandatory camera recording of practical driving tests.\n The bill, tabled by the Ministry of Infrastructure and Transport, was approved by the plenary of Parliament. It also incorporates the EU directive on Intelligent Transport Systems, along with road safety measures and provisions on passenger and rail transport and the operation of transport bodies.\n Much of the focus is on reforming the driving licence examination system, with the stated aim of improving transparency and curbing irregularities.\n Read more: Greece Turns to Cameras to Keep Driving Tests Honest \n Heavier penalties for obscured number plates\n Drivers whose number plates are not clearly visible, or cannot be read by the technical equipment used to record offences, will face a €2,000 fine and have their driving licence taken away on the spot for 60 days. The same penalty applies when even one of a vehicle’s plates cannot be clearly seen or recognised, for whatever reason.\n Parking fines double, but licences stay\n For simple parking offences, police will no longer temporarily seize a driver’s licence for 10 days. The fine, however, doubles from €30 to €60.\n Driving without the right licence category\n The penalties for driving a vehicle without holding the licence required for that category are being revised. The administrative fine stays, but the licence will be withdrawn for one month instead of one year, provided the offender obtains the required extension to the relevant vehicle category.\n Supercars limited to drivers aged 22 and over\n Special rules will apply to young drivers and very high-powered vehicles, or supercars. These cars may only be driven by people aged 22 or older who have held the driving licence for that category for at least three years.\n €350 fine for overcrowded buses\n A new offence covers public or private buses carrying more passengers than the maximum number allowed on their registration. The fine is €350.\n Roadside assistance on the emergency lane\n Roadside assistance vehicles will be allowed to drive in the emergency lane to deal with incidents on motorways.\n 360-degree cameras and tablets in driving tests\n Practical driving tests for a car licence will be recorded using the examiner’s tablet and a portable 360-degree camera focused on the pedals and the instructor’s position.\n The examiner, the vehicle and the candidate’s training and examination booklet will be identified electronically through a QR code. An automated check using artificial intelligence will confirm that the cameras are correctly positioned and working.\n The recordings will be kept for no more than six months, so they can be used to review objections and carry out supervision, and will then be deleted. Regional authorities and driving schools must buy the required equipment by 1 April 2027.\n Two-year ban for identity fraud\n Penalties will be tougher if forgery or deception about a candidate driver’s identity is found, either in a spot check or through the cameras at the entrance to the theory test. The training and examination booklets will be cancelled and any licence already issued will be revoked. The person will be barred for two years from applying for a driving licence or a Certificate of Professional Competence, and will then have to repeat both theoretical and practical training and testing.\n The bill also sets up an electronic register of driving school training vehicles, to record the cars used by driving schools and training centres, ensure they are legal and suitable, and make checks by the authorities easier.\n What the minister told Parliament\n Addressing the plenary, Deputy Minister of Infrastructure and Transport Giorgos Kotsiras said the main aim of the changes was to further reduce road accidents and deaths on the roads. He said incorporating the EU directive on Intelligent Transport Systems promoted the digital modernisation of the sector, creating a framework suited to the needs of 2027 and beyond.\n Kotsiras said the traffic code changes were drawn up in cooperation with the Hellenic Police and the relevant bodies, taking into account the proportionality of penalties. On driving tests, he said the goal was a more transparent and reliable system that ensures new drivers are properly trained and, in turn, drive safely.\n Source: Proto Thema, https://www.protothema.gr/greece/article/1929543/nees-allages-ston-kok-ti-allazei-se-prostima-kai-diplomata-me-kameres-360-kai-tablet-oi-exetaseis-odigisis/ \n Stay connected to Greek City Times for Free on Google News\n Click NOW\n Stay updated with the latest news from Greece and around the world on greekcitytimes.com .\nContact our newsroom to share your updates, stories, photos, or videos. Follow GCT on WhatsApp , Google News and Apple News .\n Related coverage\n Greece Plans Stricter Driving Tests and Tougher Penalties \n Greece to Review Traffic Fines After Admitting Some Are Excessive \n Crete Road Deaths Reach 33 as Police Log 130 Crashes \n Advertising\n Stella Mazonakis \n Stella Mazonakis is a contributor at Greek City Times, covering Greek news, community stories, sport, culture, and current affairs for readers in Greece and the diaspora.\n Previous Article \n Greek Independent Theatre Signs First Collective Labour Agreement in 14 Years\n Next Article \n Greek Deaths Nearly Doubled Births in 2025 as Demographic Crisis Deepens\n 0 \n 0 \n 0",
-      "issues": [],
-      "el": {
-        "title": "Η Ελλάδα αναθεωρεί τον ΚΟΚ: Αυστηρότερα πρόστιχα και κάμερες στις εξετάσεις οδήγησης",
-        "dek": "Το ελληνικό κοινοβούλιο ενέκρινε μια συνολική αναθεώρηση των κανόνων κυκλοφορίας, εισάγοντας αυστηρότερες ποινές για παραβάσεις πινακίδων και σύγχρονη παρακολούθηση στις εξετάσεις οδήγησης.",
-        "tldr": [
-          "Πρόστιμο 2.000 ευρώ και άμεση αφαίρεση διπλώματος για 60 ημέρες επιβάλλονται για δυσανάγνωστες ή κρυμμένες πινακίδες κυκλοφορίας.",
-          "Τα απλά πρόστιμα στάθμευσης διπλασιάζονται από 30 σε 60 ευρώ, ενώ καταργούνται οι προσωρινές αφαιρέσεις αδειών οδήγησης για 10 ημέρες λόγω παράνομου παρκαρίσματος.",
-          "Οι πρακτικές εξετάσεις οδήγησης θα περιλαμβάνουν υποχρεωτικές κάμερες 360 μοιρών και tablet έως την 1η Απριλίου 2027."
-        ]
-      },
-      "notified": true
-    }
-  },
+  "pending": {},
   "sourceStatus": {
     "pm": {
       "ok": false,
@@ -1439,12 +1315,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-18T23:36:12.563Z",
+      "at": "2026-12-19T01:30:04.254Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-18T23:36:13.088Z",
+      "at": "2026-12-19T01:30:05.076Z",
       "items": 4
     },
     "civilprotection": {
@@ -1455,27 +1331,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-18T23:36:14.402Z",
+      "at": "2026-12-19T01:30:06.503Z",
       "items": 0
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-18T23:36:14.555Z",
+      "at": "2026-12-19T01:30:06.930Z",
       "items": 5
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-18T23:36:15.291Z",
+      "at": "2026-12-19T01:30:07.661Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-18T23:36:16.010Z",
+      "at": "2026-12-19T01:30:08.365Z",
       "items": 2
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-18T23:36:16.778Z",
+      "at": "2026-12-19T01:30:09.074Z",
       "items": 10
     },
     "toi-greece": {
@@ -1486,22 +1362,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-18T23:36:17.447Z",
+      "at": "2026-12-19T01:30:09.696Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-18T23:36:17.790Z",
+      "at": "2026-12-19T01:30:09.969Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-18T23:36:18.375Z",
-      "items": 6
+      "at": "2026-12-19T01:30:10.482Z",
+      "items": 4
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-18T23:36:18.801Z",
+      "at": "2026-12-19T01:30:10.924Z",
       "items": 5
     },
     "ynet-greece": {
@@ -1511,12 +1387,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-18T23:36:13.712Z",
+      "at": "2026-12-19T01:30:05.713Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-18T23:36:19.341Z",
+      "at": "2026-12-19T01:30:11.499Z",
       "items": 0
     },
     "hcg": {
@@ -1527,32 +1403,32 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-18T23:36:20.645Z",
+      "at": "2026-12-19T01:30:13.118Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-18T23:36:20.907Z",
+      "at": "2026-12-19T01:30:13.408Z",
       "items": 1
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-18T23:36:21.090Z",
+      "at": "2026-12-19T01:30:13.600Z",
       "items": 4
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-18T23:36:21.370Z",
+      "at": "2026-12-19T01:30:13.890Z",
       "items": 2
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-18T23:36:21.751Z",
+      "at": "2026-12-19T01:30:14.228Z",
       "items": 12
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-18T23:36:22.128Z",
+      "at": "2026-12-19T01:30:14.703Z",
       "items": 8
     }
   },
@@ -1584,6 +1460,11 @@
         "title": "Καντερές: Τέλος η καλοκαιρία από τη Δευτέρα -Δύο διαδοχικές κακοκαιρίες πριν από τα Χριστούγεννα, ψυχρή εισβολή στο τέλος του χρόνου - iefim",
         "reason": "Ίδιο θέμα με «Greece Weather for Christmas: Storms and Rain Before Colder 2027 Entry» – δεν γράφτηκε ξανά",
         "at": "2026-12-18T23:36:27.280Z"
+      },
+      {
+        "title": "Greece Overhauls Traffic Code: Tougher Fines and Driving Test Cameras",
+        "reason": "Ουδέτερη εκδοχή: The Hebrew title and keywords mention tourists, but the source article makes no mention of tourists, only general drivers, young drivers, and candidates.",
+        "at": "2026-12-19T01:30:02.480Z"
       }
     ],
     "errors": [],
@@ -1893,13 +1774,13 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-18T23:36:23.066Z",
+    "at": "2026-12-19T01:30:15.415Z",
     "considered": 3,
-    "picked": 1,
+    "picked": 0,
     "items": [
-      "· gct | City of Thessaloniki Plans More Stray Animal Sterilisations",
-      "✓ gn-iefimerida | Καντερές: Τέλος η καλοκαιρία από τη Δευτέρα -Δύο διαδοχικές κακοκαιρίες πριν από τα Χριστο",
-      "· gn-iefimerida | Μείωση 1,1% σε αφίξεις και 1% σε διανυκτερεύσεις στα τουριστικά καταλύματα τον Οκτώβριο -Α"
+      "· gct | Athens Christmas Tree Honours Cyprus Missing Persons From 1974 Invasion",
+      "· gct | MrBeast Podcast Clip Sparks Outrage Over Alexander the Great",
+      "· gn-kathimerini | Κυβερνοεπίθεση στη βελγική φορολογική υπηρεσία – Κλάπηκαν δεδομένα 600.000 πολιτών - kathi"
     ]
   },
   "evergreenDone": [
