@@ -2,7 +2,7 @@
   "slug": "greece-cyber-security-cisco-firewall-2026-12-18",
   "section": "israelis",
   "publishedAt": "2026-12-18T20:50:22+02:00",
-  "updatedAt": null,
+  "updatedAt": "2026-12-19T02:10:01.461+00:00",
   "sensitive": true,
   "sponsored": false,
   "breaking": false,
@@ -32,7 +32,7 @@
       "הצעד ננקט בעקבות ניצול פעיל של פגיעות חמורה המאפשרת עקיפת מנגנוני הגנה."
     ],
     "means": "למה זה חשוב לישראלים ביוון? משקיעים, בעלי עסקים ותושבים המנהלים פעילות מול גופים ביוון או מפעילים תשתיות טכנולוגיות מקומיות מתבקשים לוודא עמידה בהנחיות האבטחה המעודכנות של הרשויות.",
-    "body": "רשות הסייבר הלאומית ביוון (NCSA) קוראת לגופים ציבוריים ולעסקים המשתמשים במערכות Cisco Secure Firewall ASA ו-Secure Firewall Threat Defense (FTD) לנקוט פעולה מיידית. ההודעה פורסמה בעקבות זיהוי של ניצול פעיל של פרצת אבטחה חמורה, העלולה לאפשר לגורמים עוינים לעקוף את מנגנוני ההגנה ולקבל שליטה מלאה על המכשירים. הרשויות ממליצות למנהלי מערכות המידע ולבעלי העסקים לעדכן את המערכות באופן מיידי וליישם את כל אמצעי ההגנה הנדרשים כדי למנוע סיכונים אבטחתיים."
+    "body": "רשות הסייבר הלאומית ביוון (NCSA) קוראת לגופים ציבוריים ולעסקים המשתמשים במערכות Cisco Secure Firewall ASA ו-Secure Firewall Threat Defense (FTD) לנקוט פעולה מיידית. ההודעה פורסמה בעקבות זיהוי של ניצול פעיל של פרצת אבטחה חמורה, העלולה לאפשר לגורמים עוינים לעקוף את מנגנוני ההגנה ולקבל שליטה מלאה על המכשירים. הרשויות ממליצות למנהלי מערכות המידע ולבעלי העסקים לעדכן את המערכות באופן מיידי וליישם את כל אמצעי ההגנה הנדרשים כדי למנוע סיכונים אבטחתיים.\n\n## מה לעשות עכשיו: בדיקת אבטחת המידע שלכם ביוון\n\nאם אתם מנהלים עסק, משקיעים בנכסים או חיים ביוון ונעזרים בתשתיות דיגיטליות מקומיות, חשוב לפעול בהתאם להנחיות הרשויות. מנהלי מערכות המידע וצוותי ה-IT שלכם צריכים לבדוק מיד האם הארגון משתמש במערכות האבטחה של סיסקו שעליהן התריעה רשות הסייבר הלאומית ביוון (NCSA). הדגש המרכזי הוא על עדכון גרסאות ויישום מיידי של טלאי האבטחה הרשמיים כדי למנוע גישה לא מורשית למכשירים. מכיוון שמדובר באירוע דינמי שמתעדכן מעת לעת, מומלץ להתעדכן ישירות מול אנשי מקצוע מוסמכים או לבדוק את ההודעות האחרונות באתר הרשמי של רשות הסייבר היוונית, ולהימנע מהסתמכות על מידע לא מאומת ברשתות החברתיות.\n\n## שאלות נפוצות\n\n**מי צריך לפעול לפי הנחיות רשות הסייבר ביוון?**\nגופים ציבוריים ועסקים ביוון המשתמשים במערכות אבטחה של סיסקו נדרשים לנקוט פעולה מיידית.\n\n**מהי הסכנה המרכזית במערכות אלו?**\nזוהה ניצול פעיל של פרצת אבטחה חמורה העלולה לאפשר לעקוף את מנגנוני ההגנה ולקבל שליטה על המכשירים.\n\n**איך יש לעדכן את המערכות?**\nמומלץ למנהלי מערכות המידע לעדכן את המערכות באופן מידי וליישם את כל אמצעי ההגנה הנדרשים."
   },
   "en": {
     "title": "Greece Cyber Security Authority Urges Action on Cisco Firewalls",
@@ -43,7 +43,7 @@
       "Action is required following the active exploitation of a serious vulnerability."
     ],
     "means": "Why this matters to Israelis in Greece: Business owners, investors, and local residents utilizing Greek digital infrastructure should verify their IT systems comply with official cybersecurity directives.",
-    "body": "Greece's National Cyber Security Authority (NCSA) is urging public-sector bodies and businesses utilizing Cisco Secure Firewall ASA and Secure Firewall Threat Defense (FTD) systems to take immediate action. The directive follows the detection of active exploitation targeting a serious vulnerability. According to the authorities, the flaw could allow malicious actors to bypass security mechanisms and gain full control over affected devices. Organizations and network administrators are advised to apply all required security patches and updates immediately."
+    "body": "Greece's National Cyber Security Authority (NCSA) is urging public-sector bodies and businesses utilizing Cisco Secure Firewall ASA and Secure Firewall Threat Defense (FTD) systems to take immediate action. The directive follows the detection of active exploitation targeting a serious vulnerability. According to the authorities, the flaw could allow malicious actors to bypass security mechanisms and gain full control over affected devices. Organizations and network administrators are advised to apply all required security patches and updates immediately.\n\n## What to do next: Checking your cybersecurity in Greece\n\nIf you run a business, invest, or live in Greece and rely on local digital infrastructure, it is essential to follow official guidelines. Your IT administrators and technical teams should immediately verify whether your organization utilizes the Cisco security systems flagged by Greece's National Cyber Security Authority (NCSA). The primary focus is on updating software versions and applying official security patches promptly to prevent unauthorized device access. Since this is an evolving situation, always consult certified IT professionals or check the official NCSA website for the latest updates, and avoid relying on unverified social media claims.\n\n## FAQ\n\n**Who needs to follow the NCSA directive in Greece?**\nPublic-sector bodies and businesses utilizing Cisco firewall systems are urged to take immediate action.\n\n**What is the main risk identified with these systems?**\nAuthorities detected active exploitation of a serious vulnerability that could allow malicious actors to gain full control over affected devices.\n\n**How should organizations update their systems?**\nNetwork administrators are advised to apply all required security patches and updates immediately."
   },
   "meta": {
     "itemId": "598a9e5dcd01",
@@ -52,5 +52,6 @@
     "model": "gemini-2.5-flash",
     "checkedAt": "2026-12-18T18:50:23.275Z",
     "official": false
-  }
+  },
+  "enrichedAt": "2026-12-19T02:10:01.461Z"
 }
