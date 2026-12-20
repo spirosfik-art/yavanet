@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:03:48+02:00",
+  "updated": "2026-12-20T12:09:38+02:00",
   "source": {
     "name": "Aviasales",
     "url": "https://www.aviasales.com"
@@ -31,12 +31,12 @@
       "dest": "HER",
       "he": "הרקליון, כרתים",
       "en": "Heraklion, Crete",
-      "price": 264,
-      "depart": "2027-01-14",
-      "ret": "2027-01-20",
-      "airline": "Aegean",
-      "transfers": 2,
-      "link": "https://www.aviasales.com/search/TLV1401HER20011?t=A317999040001799923800000330TLVATHHER18004818001800500100000305HERATHTLV_00abfee9dca9c22d322532b4000c82d0_23330&search_date=18122026&expected_price_uuid=01a28a83-c113-8030-a7a9-1126fa6f506f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SIPjcmaw3aCn49XCSbG79Q&expected_price_source=share&expected_price_currency=eur&expected_price=264&marker=782936"
+      "price": 236,
+      "depart": "2026-12-24",
+      "ret": "2026-12-26",
+      "airline": "Blue Bird",
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/TLV2412HER26121?t=BZ17981082001798114800000110TLVHER17983116001798317600000100HERTLV_f3c6765c617357fe0c81e01e1b8cf8ba_20974&search_date=19122026&expected_price_uuid=01a28fe8-df71-8031-6726-5845bb467891&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HqagpZdy8Hwh6gbxcXxY8g&expected_price_source=share&expected_price_currency=eur&expected_price=236&marker=782936"
     },
     {
       "dest": "RHO",
@@ -48,17 +48,6 @@
       "airline": "Arkia",
       "transfers": 2,
       "link": "https://www.aviasales.com/search/TLV0101RHO04011?t=IZ17987898001798837200000790TLVATHRHO17990982001799127000000480RHOATHTLV_fa66869fcf851c15d6299d0e965d5363_25951&search_date=18122026&expected_price_uuid=01a28a3d-881d-8031-6001-3e318000d729&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DBuLcwoNwI903peA_CYZOQ&expected_price_source=share&expected_price_currency=eur&expected_price=293&marker=782936"
-    },
-    {
-      "dest": "CFU",
-      "he": "קורפו",
-      "en": "Corfu",
-      "price": 299,
-      "depart": "2026-12-20",
-      "ret": "2026-12-26",
-      "airline": "Wizz Air",
-      "transfers": 3,
-      "link": "https://www.aviasales.com/search/TLV2012CFU26121?t=W417977536001797840000001440TLVLCAATHCFU17983221001798458900002280CFUATHTLV_b65c274c1bd3ab0d26cc67927c2c0748_26769&search_date=12122026&expected_price_uuid=01a26aa9-a837-8040-28f9-c407c3fecaeb&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NqPf46SiIDwUW66BkrBlXQ&expected_price_source=share&expected_price_currency=eur&expected_price=299&marker=782936"
     },
     {
       "dest": "KGS",
