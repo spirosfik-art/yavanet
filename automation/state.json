@@ -1354,7 +1354,11 @@
     "f162dfe0f8d1": 1797809143445,
     "5f8be6b1fb36": 1797809143445,
     "6d4a584e22fa": 1797809143445,
-    "ba17a9b29c26": 1797809143445
+    "ba17a9b29c26": 1797809143445,
+    "ffe016846c2d": 1797810714479,
+    "fe6df17be18e": 1797810714479,
+    "405c418ffd11": 1797810714479,
+    "23ce9cb594aa": 1797810714479
   },
   "pending": {
     "eed4f9": {
@@ -1573,12 +1577,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-20T23:25:32.231Z",
+      "at": "2026-12-20T23:51:42.316Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-20T23:25:32.750Z",
+      "at": "2026-12-20T23:51:43.108Z",
       "items": 4
     },
     "civilprotection": {
@@ -1589,27 +1593,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-20T23:25:34.362Z",
+      "at": "2026-12-20T23:51:44.650Z",
       "items": 0
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-20T23:25:34.716Z",
+      "at": "2026-12-20T23:51:45.061Z",
       "items": 6
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-20T23:25:35.564Z",
+      "at": "2026-12-20T23:51:45.983Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-20T23:25:36.203Z",
+      "at": "2026-12-20T23:51:47.015Z",
       "items": 3
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-20T23:25:36.755Z",
+      "at": "2026-12-20T23:51:47.948Z",
       "items": 10
     },
     "toi-greece": {
@@ -1620,22 +1624,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-20T23:25:37.311Z",
+      "at": "2026-12-20T23:51:48.823Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-20T23:25:37.406Z",
+      "at": "2026-12-20T23:51:49.103Z",
       "items": 14
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-20T23:25:37.857Z",
+      "at": "2026-12-20T23:51:49.512Z",
       "items": 6
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-20T23:25:38.586Z",
+      "at": "2026-12-20T23:51:49.723Z",
       "items": 7
     },
     "ynet-greece": {
@@ -1645,12 +1649,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-20T23:25:33.504Z",
+      "at": "2026-12-20T23:51:43.510Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-20T23:25:39.089Z",
+      "at": "2026-12-20T23:51:50.532Z",
       "items": 0
     },
     "hcg": {
@@ -1661,32 +1665,32 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-20T23:25:40.667Z",
+      "at": "2026-12-20T23:51:52.332Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-20T23:25:40.874Z",
+      "at": "2026-12-20T23:51:52.492Z",
       "items": 3
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-20T23:25:41.055Z",
+      "at": "2026-12-20T23:51:52.641Z",
       "items": 1
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-20T23:25:41.274Z",
+      "at": "2026-12-20T23:51:52.883Z",
       "items": 7
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-20T23:25:41.589Z",
-      "items": 7
+      "at": "2026-12-20T23:51:53.201Z",
+      "items": 9
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-20T23:25:42.032Z",
+      "at": "2026-12-20T23:51:53.553Z",
       "items": 13
     }
   },
@@ -2022,28 +2026,14 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-20T23:25:43.445Z",
-    "considered": 18,
-    "picked": 5,
+    "at": "2026-12-20T23:51:54.479Z",
+    "considered": 4,
+    "picked": 0,
     "items": [
-      "✓ gct | Greek Police Launch Holiday Breath Tests With 30% More Checks",
-      "✓ gct | Crete’s New Kastelli Airport Passes 70% Completion",
-      "· gct | Greek Hotels Kept Greece at the Top of Travellers’ Choices",
-      "· gct | Bologna Prepare €15 Million Offer for Greek Striker Fotis Ioannidis",
-      "· gct | Jet2 Adds Direct London Gatwick to Santorini Flights for Summer 2027",
-      "· gct | Greek Children in Istanbul Send Christmas Message of Peace",
-      "· naftemporiki | Axios: Ο Άιζενκοτ θέλει να αφήσει πίσω τη συγκεντρωτική διπλωματία Νετανιάχου – Επιδιώκει ",
-      "· gct | Greek Cuisine Ranks Second in the World in TasteAtlas Awards 2026/27",
-      "· ert | Axios: Ο Άιζενκοτ επιδιώκει επανεκκίνηση των αμερικανικο-ισραηλινών σχέσεων μετά την «παρά",
-      "✓ gct | Greece Passes Bed Rental Ban With Prison Terms and Fines",
-      "· ert | Πυρκαγιά σε διαμέρισμα στα Άνω Πατήσια – Απεγκλωβίστηκε ηλικιωμένη",
-      "✓ gct | Attica Pharmacists Strike on Monday as Georgiadis Hits Back",
-      "✓ gn-iefimerida | Επιδείνωση του καιρού από τη Δευτέρα -Διπλό κύμα κακοκαιρίας πριν από τα Χριστούγεννα με ι",
-      "· ingr | Άλλη μια κυβερνοεπίθεση στο Βέλγιο – Στόχος οι βελγικές ταχυδρομικές υπηρεσίες",
-      "· ingr | Ένα ντοκιμαντέρ για τον αγώνα που έδωσε ο Στίβι Γουόντερ για την θέσπιση της Ημέρας του Μά",
-      "· gct | Psarantonis Whispered “Agrimia” as He Died, Family Says",
-      "· gn-iefimerida | Γεωργιάδης για απεργία φαρμακοποιών στην Αττική: Αχάριστοι, είμαι περίεργος να δω πόσοι θα",
-      "· gn-civilprotection | Κοινή ανακοίνωση των Υπουργείων Κοινωνικής Συνοχής και Οικογένειας και Κλιματικής Κρίσης κ"
+      "· gct | Greek Orthodox Church Honours Holy Martyr Themistocles on 21 December",
+      "· gct | Samali: A Traditional Greek Semolina Cake With Mastiha",
+      "· gn-kathimerini | Φωτιά σε διαμέρισμα στα Ανω Πατήσια – Απεγκλωβίστηκε ηλικιωμένη - kathimerini",
+      "· gn-kathimerini | Γεωργιάδης για απεργία φαρμακοποιών στην Αττική: Εχει χαθεί εντελώς η λογική - kathimerini"
     ]
   },
   "evergreenDone": [
