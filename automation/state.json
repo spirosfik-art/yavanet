@@ -19,29 +19,6 @@
     "e4aa31c00218": 1798268738798,
     "c6b22e818571": 1799025881565,
     "d18f8b989441": 1799100415872,
-    "c4d83800d403": 1796694900101,
-    "adb47a78f829": 1796694900101,
-    "99a460f9c970": 1796694900101,
-    "1506a5088885": 1796694900101,
-    "ee2d5b6d8fd7": 1796694900101,
-    "959c77916ade": 1796694900101,
-    "1dd561d3265d": 1796694900101,
-    "d1bafe2b575e": 1796694900101,
-    "68b66ff46359": 1796694900101,
-    "af456d6fa9f1": 1796694900101,
-    "9d769a93ae7d": 1796694900101,
-    "e9d496c65b27": 1796694900101,
-    "efade09ec2cc": 1796694900101,
-    "f2aa2ccadbdc": 1796694900101,
-    "66859370d8fb": 1796694900101,
-    "1bc02020d9c7": 1796694900101,
-    "cbfafed7a2f9": 1796694900101,
-    "692fd845fc4c": 1796694900101,
-    "9f3d5f19447f": 1796694900101,
-    "04c964555f6e": 1796694900101,
-    "5892ae7429c7": 1796694900101,
-    "45f5ec9c71c9": 1796694900101,
-    "dbd66f8aefc4": 1796694900101,
     "54f652881ab1": 1796715417534,
     "06a5e00e7910": 1796715417534,
     "29b00b1cb006": 1796715417534,
@@ -1418,7 +1395,10 @@
     "7f8d9d5778ca": 1797904314208,
     "7363cfcf47aa": 1797904314208,
     "8defabdf07fe": 1797904314208,
-    "7449da556266": 1797904314208
+    "7449da556266": 1797904314208,
+    "42f3c64d017d": 1797911475385,
+    "6abc6c2c88b0": 1797911475385,
+    "87843b237349": 1797911475385
   },
   "pending": {},
   "sourceStatus": {
@@ -1430,12 +1410,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-22T01:51:43.129Z",
+      "at": "2026-12-22T03:51:00.372Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-22T01:51:43.902Z",
+      "at": "2026-12-22T03:51:00.995Z",
       "items": 4
     },
     "civilprotection": {
@@ -1446,27 +1426,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-22T01:51:45.737Z",
+      "at": "2026-12-22T03:51:03.941Z",
       "items": 28
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-22T01:51:45.808Z",
+      "at": "2026-12-22T03:51:04.025Z",
       "items": 6
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-22T01:51:46.823Z",
+      "at": "2026-12-22T03:51:04.949Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-22T01:51:47.757Z",
+      "at": "2026-12-22T03:51:05.890Z",
       "items": 1
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-22T01:51:48.390Z",
+      "at": "2026-12-22T03:51:06.797Z",
       "items": 10
     },
     "toi-greece": {
@@ -1477,22 +1457,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-22T01:51:48.709Z",
+      "at": "2026-12-22T03:51:07.594Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-22T01:51:48.797Z",
+      "at": "2026-12-22T03:51:07.679Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-22T01:51:49.090Z",
-      "items": 6
+      "at": "2026-12-22T03:51:07.985Z",
+      "items": 5
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-22T01:51:49.303Z",
+      "at": "2026-12-22T03:51:08.560Z",
       "items": 0
     },
     "ynet-greece": {
@@ -1502,12 +1482,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-22T01:51:44.287Z",
+      "at": "2026-12-22T03:51:01.721Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-22T01:51:50.250Z",
+      "at": "2026-12-22T03:51:09.426Z",
       "items": 0
     },
     "hcg": {
@@ -1518,32 +1498,32 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-22T01:51:51.931Z",
+      "at": "2026-12-22T03:51:11.179Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-22T01:51:52.119Z",
+      "at": "2026-12-22T03:51:11.360Z",
       "items": 3
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-22T01:51:52.305Z",
+      "at": "2026-12-22T03:51:11.510Z",
       "items": 1
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-22T01:51:52.552Z",
+      "at": "2026-12-22T03:51:11.740Z",
       "items": 5
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-22T01:51:52.918Z",
-      "items": 2
+      "at": "2026-12-22T03:51:12.076Z",
+      "items": 3
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-22T01:51:53.299Z",
+      "at": "2026-12-22T03:51:12.486Z",
       "items": 7
     }
   },
@@ -1879,30 +1859,13 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-22T01:51:54.208Z",
-    "considered": 20,
+    "at": "2026-12-22T03:51:15.385Z",
+    "considered": 3,
     "picked": 0,
     "items": [
-      "· gct | Kypseli: A Day Wandering Athens’ Beehive Neighbourhood",
-      "· gct | Lioliou Climbs to No. 2 on Greek Airplay Chart",
-      "· gct | Toquel Tops Spotify Wrapped Greece 2026 as Greek Rap Dominates",
-      "· gct | OPEKA Reopens Child Benefit A21 Platform Until Mid-January",
-      "· gct | Bank of Greece Forecasts 2% Growth as Inflation Climbs",
-      "· gct | Police Arrest Two Brothers Over Glyfada Restaurant Blasts",
-      "· gct | Corinth Pipeworks Wins Record US Gas Pipeline Contract",
-      "· gct | CrediaBank Wins Approval to Buy Most of HSBC Malta",
-      "· ingr | ΗΠΑ: Η Βουλή των Αντιπροσώπων ενέκρινε τον νόμο για τον έλεγχο των εξαγωγών μικροτσίπ – Αν",
-      "· gct | World Anti-Doping Agency Praises Greece Over Arrests",
-      "· gct | 2,700-Year-Old Bronze Horse Unearthed on Greek Island",
-      "· gct | Authorities Release All 30 Defendants In Prescription Fraud Case",
-      "· ingr | Λίβανος: Νέα πολυεθνική αποστολή μετά τη UNIFIL ζητά ο Μακρόν καθώς και την αποχώρηση των ",
-      "· gct | Emily in…Greece, Premieres this Month",
-      "· ert | ΗΠΑ: Καταιγίδες αναμένεται να προκαλέσουν ταλαιπωρία στους ταξιδιώτες",
-      "· gct | Israeli Exec Claims Greece Purchased Spyware Technology",
-      "· gct | Teenagers Arrested Over Electricity Scam Targeting the Elderly",
-      "· ingr | Στα «ΝΕΑ» της Τρίτης: Σεισμός στο Εφετείο",
-      "· gn-iefimerida | Κακοκαιρία στην Κέρκυρα: 20 κλήσεις στην Πυροσβεστική, 13 κοπές δέντρων και ζημιές από του",
-      "· gn-iefimerida | Σε εξέλιξη το πρώτο κύμα κακοκαιρίας με βροχές, καταιγίδες και θυελλώδεις ανέμους -Πώς θα "
+      "· gct | Greek Australian Guitar Virtuoso Orianthi Releases Her First Country Single",
+      "· gct | International Petition To Save Water Polo at Brisbane Olympics",
+      "· gn-kathimerini | Μετοικεσία και δασμοφορολογικές απαλλαγές - kathimerini"
     ]
   },
   "evergreenDone": [
