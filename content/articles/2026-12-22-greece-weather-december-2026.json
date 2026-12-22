@@ -1,0 +1,56 @@
+{
+  "slug": "greece-weather-december-2026",
+  "section": "breaking",
+  "publishedAt": "2026-12-22T03:51:39+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": "Greece",
+  "sources": [
+    {
+      "name": "iefimerida (μέσω Google News)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeVgyajNBelM3Z2g5SkRqT2dPWFAzT0JfWnJXWGlmaF9tRlh2TUFNM2VJajdHcTE5WTRRN2ZsZ3RoLVphenJESGtvajN0S0pfS0FtcVc1c2huMzhoQmpidEtzMXRCby0ybExVQ2UxamVWNHAydnllOVZvTTRnM2VwMF80c2xvRWI5akJiWWRvYk10Rm55?oc=5"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/10370313/pexels-photo-10370313.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Black and white image of raindrops on a window overlooking a winter landscape with trees.",
+    "credit": "Photo: German Suarez / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/grayscale-photo-of-a-glass-window-10370313/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "מזג אוויר ביוון: גל קור וסופות לקראת חג המולד",
+    "dek": "המערכת החורפית הראשונה החלה ביוון עם גשמים, סופות רעמים ורוחות חזקות בכל רחבי המדינה.",
+    "tldr": [
+      "המערכת החורפית הראשונה החלה ביוון.",
+      "צפויים גשמים, סופות רעמים ורוחות חזקות.",
+      "תחזית מזג האוויר מעודכנת לקראת חג המולד."
+    ],
+    "means": "התנאים החורפיים עשויים להשפיע על התחבורה ועל התוכניות של מטיילים השוהים במדינה בימים אלו.",
+    "body": "המערכת החורפית הראשונה של העונה החלה ביוון ומביאה עמה גשמים, סופות רעמים ורוחות עזות. הרשויות במדינה מדווחת על תנאי מזג אוויר סוערים שצפויים להמשיך ולהשפיע על אזורים שונים ביוון. מטיילים ותיירים המבקרים בימים אלו ביעדים השונים מתבקשים לעקוב אחר עדכוני התחזית הרשמיים ולהיערך לתנאי מזג אוויר משתנים לקראת חג המולד."
+  },
+  "en": {
+    "title": "Greece weather: First storm wave brings heavy rain ahead of Christmas",
+    "dek": "The first wave of severe weather is underway in Greece, bringing rain, thunderstorms, and gale-force winds.",
+    "tldr": [
+      "The first winter weather system has arrived in Greece.",
+      "Rain, thunderstorms, and strong winds are expected.",
+      "Forecast updates cover the period leading up to Christmas."
+    ],
+    "means": "Winter conditions may affect travel plans and local transportation for visitors currently in the country.",
+    "body": "The first wave of severe weather has begun in Greece, bringing rainfall, thunderstorms, and strong winds across the country. Authorities are monitoring the stormy conditions, which are expected to continue shaping the weather pattern leading up to Christmas. Travelers in Greece are advised to follow official meteorological updates and prepare for changing weather conditions during their stay."
+  },
+  "meta": {
+    "itemId": "200e84b9ee55",
+    "imageQuery": "Greece weather rain storm winter",
+    "sourceHash": "413f843a415a",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-22T01:51:40.729Z",
+    "official": false
+  }
+}
