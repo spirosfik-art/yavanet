@@ -501,3 +501,4 @@ html[lang=he] .rband{flex-direction:row-reverse}
 .asi-j span{font:400 clamp(44px,9vw,140px)/1.05 "Cormorant Garamond",Georgia,serif;color:#D9B36A;text-align:center;letter-spacing:.02em;animation:asiJ 1.2s cubic-bezier(.2,.8,.2,1) both}
 .asi-j.out{opacity:0;pointer-events:none}
 @keyframes asiJ{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+.asi-j span{direction:ltr;unicode-bidi:isolate}
