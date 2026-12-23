@@ -19,29 +19,6 @@
     "e4aa31c00218": 1798268738798,
     "c6b22e818571": 1799025881565,
     "d18f8b989441": 1799100415872,
-    "e7590126be2a": 1796794558586,
-    "3539ea193830": 1796794558586,
-    "6e41b6f1a688": 1796794558586,
-    "4795ab6c4633": 1796794558586,
-    "36311a176f11": 1796794558586,
-    "e09bb9c405a5": 1796794558586,
-    "cc505920e0c4": 1796794558586,
-    "155549d596de": 1796794558586,
-    "f1bc0f7077d3": 1796794558586,
-    "81158e23e0f0": 1796794558586,
-    "ff9c538a3d8e": 1796794558586,
-    "fb5f36e3e68b": 1796794558586,
-    "ba6fd443f675": 1796794558586,
-    "a7993b05329d": 1796794558586,
-    "44f01d81596e": 1796794558586,
-    "36b0a875f04b": 1796794558586,
-    "5d8a40e8eef5": 1796794558586,
-    "b1ca1dbf34d2": 1796794558586,
-    "eaa5de567ff3": 1796794558586,
-    "5ff2955ebeb0": 1796794558586,
-    "c3149546d6df": 1796794558586,
-    "43c8ee468833": 1796794558586,
-    "b60876641a27": 1796794558586,
     "a76d82964e37": 1796802973502,
     "9d31ba9c478b": 1796802973502,
     "553d81e0e179": 1796802973502,
@@ -1452,111 +1429,36 @@
     "a1e1f0a1e2c6": 1797988704328,
     "cea13224d429": 1797988704328,
     "4179152e16dc": 1797988704328,
-    "33ac8380827b": 1797988704328
+    "33ac8380827b": 1797988704328,
+    "734c5898cc4d": 1798009703869,
+    "670ef7586bcc": 1798009703870,
+    "0b9c2ab40731": 1798009703870,
+    "3773e60aaa30": 1798009703870,
+    "9ec10c8da3e6": 1798009703870,
+    "c6f51c3f7aa4": 1798009703870,
+    "4e78637cbcc1": 1798009703870,
+    "284ad03e33fa": 1798009703870,
+    "bb36a47d8c03": 1798009703870,
+    "bb2465903b93": 1798009703870,
+    "61c839591a90": 1798009703870,
+    "947813e5ba91": 1798009703870,
+    "3ee9a2fef5aa": 1798009703870,
+    "5dd51ef68536": 1798009703870,
+    "0586a95a5618": 1798009703870,
+    "370fb9b05981": 1798009703870,
+    "81223ff333e6": 1798009703870,
+    "948e4d56bb62": 1798009703870,
+    "fbbcd0a286df": 1798009703870,
+    "ebf125dd0f19": 1798009703870,
+    "4e59dae7eb92": 1798009703870,
+    "f32ceff83510": 1798009703870,
+    "5ba96d121781": 1798009703870,
+    "8379740926a9": 1798009703870,
+    "1562397b8988": 1798009703870,
+    "ac986908a47a": 1798009703870,
+    "a15b832ffc25": 1798009703870
   },
-  "pending": {
-    "3cd0c5": {
-      "createdAt": 1797988718381,
-      "item": {
-        "title": "Bank of Greece Proposes Four Tools to Uncover Undeclared Income",
-        "url": "https://greekcitytimes.com/2026/12/23/bank-of-greece-four-tools-undeclared-income/",
-        "summary": "The Bank of Greece wants AI, a new property registry, stronger audits and simpler rules to expose undeclared income, saying Greece's shadow economy is still above the European average.\n The post Bank of Greece Proposes Four Tools to Uncover Undeclared Income appeared first on Greek City Times .",
-        "published": "Tue, 22 Dec 2026 22:21:17 +0000",
-        "id": "587034df1e0a",
-        "sourceId": "gct",
-        "sourceName": "Greek City Times",
-        "official": false,
-        "emergency": false,
-        "sectionHint": "politics",
-        "strike": false
-      },
-      "pick": {
-        "id": "587034df1e0a",
-        "section": "real-estate",
-        "priority": 7,
-        "sensitive": true,
-        "breaking": false,
-        "reason": "Bank of Greece proposes stronger audits and property registry to uncover undeclared income, relevant for real estate investors and property owners.",
-        "item": {
-          "title": "Bank of Greece Proposes Four Tools to Uncover Undeclared Income",
-          "url": "https://greekcitytimes.com/2026/12/23/bank-of-greece-four-tools-undeclared-income/",
-          "summary": "The Bank of Greece wants AI, a new property registry, stronger audits and simpler rules to expose undeclared income, saying Greece's shadow economy is still above the European average.\n The post Bank of Greece Proposes Four Tools to Uncover Undeclared Income appeared first on Greek City Times .",
-          "published": "Tue, 22 Dec 2026 22:21:17 +0000",
-          "id": "587034df1e0a",
-          "sourceId": "gct",
-          "sourceName": "Greek City Times",
-          "official": false,
-          "emergency": false,
-          "sectionHint": "politics",
-          "strike": false
-        }
-      },
-      "draft": {
-        "slug": "bank-of-greece-tools-undeclared-income",
-        "section": "real-estate",
-        "sensitive": true,
-        "breaking": false,
-        "geo": null,
-        "strike": null,
-        "alert": {
-          "he": "נדל\"ן ביוון",
-          "en": "Greek Real Estate"
-        },
-        "imageKey": "house",
-        "imageQuery": "modern apartment building in Athens",
-        "he": {
-          "title": "בנק יוון מציע ארבעה כלים חדשים לגילוי הכנסות לא מדווחות בנדל\"ן",
-          "seoTitle": "נדל\"ן ביוון: צעדים חדשים לפיקוח על נכסים",
-          "seoDesc": "בנק יוון ממליץ על ארבעה כלים חדשים לחשיפת הכנסות שלא דווחו, בדגש על תחום הנדל\"ן. כל הפרטים החשובים למשקיעים ישראלים ביוון.",
-          "keywords": [
-            "נדל\"ן ביוון",
-            "דירה באתונה",
-            "השקעה בנדל\"ן ביוון",
-            "מיסים ביוון"
-          ],
-          "dek": "בנק יוון פרסם שורה של המלצות וכלים חדשים לאיתור הכנסות נסתרות, כולל רישום נדל\"ן חדש וחובת תשלום שכר דירה דרך הבנק.",
-          "tldr": [
-            "הבנק המרכזי ביוון הציג ארבעה כלים מרכזיים להילחם בכלכלה השחורה.",
-            "הצעדים כוללים רישום נכסים דיגיטלי חדש (MIDA) ומעבר לחשבון בנק בתשלומי שכירות החל מיולי 2027.",
-            "היוזמה נועדה להגדיל את ההכנסות הממלכתיות ולצמצם את היקף ההון הלא מדווח במדינה."
-          ],
-          "means": "מה זה אומר עליכם? אם אתם משקיעים או מחזיקים נכסים ביוון, חשוב להתעדכן בכללים החדשים, במיוחד בדרישה לתשלום שכירות דרך מערכת הבנקאות החל מקיץ 2027. מומלץ להתייעץ עם אנשי מקצוע מקומיים כדי להבטיח עמידה בכל דרישות המס והרישום החדשות.",
-          "body": "## הרקע ליוזמה הכלכלית החדשה\n\nבנק יוון פרסם דוח ביניים על מדיניות מוניטרית, ובו הצביע על כך שהכלכלה השחורה במדינה עדיין גבוהה מהממוצע האירופי. לצד זאת, צוין כי רפורמות שבוצעו מאז שנת 2010 כבר הובילו לגידול בהכנסות המדינה. הריכוז הגבוה ביותר של הכנסות לא מדווחות נמצא בענף הנדל\"ן וכן אצל עצמאים ובעלי מקצועות חופשיים שבהם השימוש במזומן נותר נרחב.\n\n## ארבעת הכלים המוצעים לגילוי הכנסות\n\nהבנק המרכזי ממליץ על ארבעה אמצעים מרכזיים לטיפול בתופעה:\n\n* **בינה מלאכותית:** שימוש רחב יותר בטכנולוגיות מתקדמות לאיתור עסקאות נסתרות.\n* **רישום נדל\"ן חדש:** הקמת מרשם בעלות וניהול נכסים (MIDA) שיעניק לרשויות תמונה דיגיטלית מלאה.\n* **אכיפה מוגברת:** הידוק הפיקוח ומניעת פרצות במערכות הדיווח של רשויות המס והביטוח הלאומי.\n* **פשטות וחינוך:** צמצום בירוקרטיה והגברת המודעות למסים בקרב הציבור.\n\n## לוחות זמנים והשלכות על שוק הדיור\n\nבמסגרת המערך החדש לרישום נכסים, נקבע כי החל מ-1 ביולי 2027 כל תשלומי שכר הדירה יחויבו להתבצע אך ורק דרך חשבונות בנק. מהלך זה צפוי לחשוף באופן מדויק יותר את פעילות השכרת הנכסים, כולל פעילות של דירות נופש וטווח קצר, ולהגביר את השקיפות בשוק הנדל\"ן המקומי.\n\n## שאלות נפוצות\n\n**מהו מועד החובה לתשלום שכר דירה דרך הבנק ביוון?**\nהחובה לשלם שכר דירה דרך חשבונות בנק תיכנס לתוקף ב-1 ביולי 2027.\n\n**מהי מטרת מרשם הנכסים החדש MIDA?**\nהמרשם החדש נועד לספק לרשות העצמאית להכנסות ציבוריות תמונה דיגיטלית מלאה ומדויקת של כלל אחזקות הנכסים במדינה.\n\n**האם מדובר בייעוץ משפטי או קחי בחשבון למיסים ביוון?**\nמידע זה הוא כללי בלבד ואינו מהווה ייעוץ משפטי או תחליף לייעוץ מקצועי בנושאי מס ונדל\"ן ביוון."
-        },
-        "en": {
-          "title": "Bank of Greece Proposes Four Tools to Detect Undeclared Income in Real Estate",
-          "seoTitle": "Greece Real Estate: New Property Registry and Tax Rules",
-          "seoDesc": "The Bank of Greece proposes four tools to curb the shadow economy, featuring a new property registry and mandatory bank rent payments.",
-          "keywords": [
-            "Greece real estate",
-            "Athens property market",
-            "Greek property taxes",
-            "investing in Greece"
-          ],
-          "dek": "The central bank has outlined measures including artificial intelligence and a new property management registry to tackle undeclared income.",
-          "tldr": [
-            "The Bank of Greece published an interim report focusing on curbing the shadow economy.",
-            "Four key tools include AI tracking, stronger audits, tax simplification, and a new property registry.",
-            "Rent payments through bank accounts will become mandatory starting July 1, 2027."
-          ],
-          "means": "What it means for you: If you own property or invest in Greece, note that mandatory bank transfers for rent payments take effect on July 1, 2027, alongside stricter digital property registries. Consult local professionals to ensure full compliance with evolving tax regulations.",
-          "body": "## Background on the Central Bank Proposals\n\nThe Bank of Greece has released its interim report on monetary policy, noting that the country's shadow economy remains above the European average. The central bank emphasizes that curbing tax evasion will generate revenue and fiscal space. According to the report, the largest concentrations of undeclared income are found in real estate and sectors dominated by the self-employed, where cash transactions remain common.\n\nThe bank's strategy builds on recent progress, such as connecting card terminals to cash registers and expanding electronic transactions, which already boosted declared business revenue and tax receipts.\n\n## The Four Proposed Measures\n\nTo further reduce hidden income, the central bank outlines four primary tools:\n\n* **Artificial Intelligence:** Wider deployment of modern technology to trace hidden transactions while reducing compliance costs for compliant taxpayers.\n* **Real Estate Oversight:** A new Property Ownership and Management Registry (MIDA) to provide tax authorities with a comprehensive digital overview of property holdings.\n* **Stronger Audits:** Fixing system links between tax administration, social security funds, and labor platforms, alongside boosting staffing levels.\n* **Simplification:** Easing administrative red tape and business licensing while promoting tax education.\n\n## Impact on the Property Sector\n\nA central component of the new framework involves the real estate market. The MIDA property registry will map holdings digitally, and the central bank noted that rent payments through bank accounts will become mandatory starting July 1, 2027. These steps aim to bring greater transparency to property rentals and transactions across the country.\n\n## FAQ\n\n**When do bank rent payments become mandatory in Greece?**\nRent payments through bank accounts become mandatory on July 1, 2027.\n\n**What is the purpose of the MIDA property registry?**\nThe Property Ownership and Management Registry (MIDA) will give public revenue authorities a full digital picture of property holdings.\n\n**Is this article legal or tax advice for investing in Greece?**\nThis is general information only and does not constitute formal legal or tax advice; consult qualified professionals for specific guidance."
-        }
-      },
-      "text": "File photo: The Ministry of National Economy and Finance in Athens in 2019. Photo: George E. Koronaios / Wikimedia Commons (CC BY-SA 4.0) \n 0 \n 0 \n 0 \n The Bank of Greece has proposed four measures to detect undeclared income: wider use of artificial intelligence, a new property registry, stronger audits and a simpler tax system. In its interim report on monetary policy, the central bank says Greece’s shadow economy remains above the European average, and that curbing evasion would raise revenue and create more fiscal space. \n Where is undeclared income concentrated in Greece?\n The bank says the largest pockets are in real estate and in sectors dominated by freelancers and the self-employed. Cash is still widely used there, and on-site inspections have limited reach. It notes that progress has been made, with reforms since 2010 delivering higher revenue alongside lower tax rates. Tax receipts, including social security contributions, rose from 33.4% of GDP in 2009, when the EU average was 39.2%, to 41.3% in 2025, above the bloc’s 40.7%.\n What are the four proposals?\n Artificial intelligence: wider use of new technologies to trace hidden income and transactions, while cutting compliance costs for law-abiding taxpayers and encouraging timely payment.\n Real estate: a new Property Ownership and Management Registry (MIDA) would give the Independent Authority for Public Revenue (AADE) a full digital picture of property holdings. Rent payments through bank accounts become mandatory on 1 July 2027.\n Stronger audits: the bank calls for immediate fixes to faulty links between the systems of AADE, the e-EFKA social security fund and the ERGANI II labour platform, which let contribution evasion and undeclared work go unnoticed. It also urges adequate staffing. In 2023, only 22.6% of Greek tax administration working time went to fighting evasion, against 32.2% in the EU.\n Simplification: less red tape, easier business licensing and financial education in schools to build tax awareness.\n What results has Greece already achieved?\n The bank’s optimism rests on gains already made by linking card terminals to cash registers, the myDATA electronic books and the spread of digital payments. AADE figures for 2024 show electronic transactions up by €8.3 billion and declared business revenue up 5.8%. VAT receipts rose 37.9% in food service, 32.9% in taxis, 19.7% in hotels and accommodation, and 19.4% in vehicle repair shops. Improved compliance generated an extra €2.7 billion, one-third of the annual increase in VAT revenue.\n Read more in our reports on French media praising Greece’s tax collection success , the €206 million tax evasion network probe and how frontmen hide Greek tax-evasion networks . Greece has also given tax debtors 10 years to pay through 120 monthly instalments.\n Sources: Bank of Greece interim report on monetary policy\n Stay connected to Greek City Times for Free on Google News\n Click NOW\n Stay updated with the latest news from Greece and around the world on greekcitytimes.com .\nContact our newsroom to share your updates, stories, photos, or videos. Follow GCT on WhatsApp , Google News and Apple News .\n Related coverage\n AADE Plans 51,700 Tax Audits and Reveals Where They Focus \n Greece Targets Taxpayers Who Failed to Declare Back Payments \n Romania Turns to Greece to Fix EU’s Biggest Deficit \n Greek Authorities Seize 8,000 Fake Luxury Fashion Items \n Advertising\n Athens Bureau \n Athens Bureau is Greek City Times’ news desk in Athens, reporting on Greek politics, society, economy, culture, and breaking national news for readers in Greece and the diaspora.\n Previous Article \n Saudi Defence Minister Meets Mitsotakis in Athens on Security Cooperation\n Next Article \n Traditional Christopsomo Recipe and the Meaning of Greek Christmas Bread\n 0 \n 0 \n 0",
-      "issues": [],
-      "el": {
-        "title": "Η Τράπεζα της Ελλάδος προτείνει τέσσερα εργαλεία για τον εντοπισμό αδήλωτων εισοδημάτων στην ακίνητη περιουσία",
-        "dek": "Η κεντρική τράπεζα παρουσίασε μέτρα που περιλαμβάνουν την τεχνητή νοημοσύνη και ένα νέο μητρώο διαχείρισης ακινήτων για την αντιμετώπιση των αδήλωτων εισοδημάτων.",
-        "tldr": [
-          "Η Τράπεζα της Ελλάδος δημοσίευσε μια ενδιάμεση έκθεση με έμφαση στον περιορισμό της παραοικονομίας.",
-          "Τα τέσσερα βασικά εργαλεία περιλαμβάνουν παρακολούθηση μέσω τεχνητής νοημοσύνης, αυστηρότερους ελέγχους, απλοποίηση της φορολογίας και ένα νέο μητρώο ακινήτων.",
-          "Οι πληρωμές ενοικίων μέσω τραπεζικών λογαριασμών θα γίνουν υποχρεωτικές από την 1η Ιουλίου 2027."
-        ]
-      },
-      "notified": true
-    }
-  },
+  "pending": {},
   "sourceStatus": {
     "pm": {
       "ok": false,
@@ -1566,12 +1468,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-23T01:18:08.955Z",
+      "at": "2026-12-23T07:08:07.700Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-23T01:18:09.747Z",
+      "at": "2026-12-23T07:08:08.332Z",
       "items": 3
     },
     "civilprotection": {
@@ -1582,27 +1484,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-23T01:18:12.439Z",
+      "at": "2026-12-23T07:08:10.330Z",
       "items": 16
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-23T01:18:12.860Z",
+      "at": "2026-12-23T07:08:10.740Z",
       "items": 6
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-23T01:18:14.117Z",
+      "at": "2026-12-23T07:08:11.948Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-23T01:18:14.935Z",
-      "items": 4
+      "at": "2026-12-23T07:08:12.753Z",
+      "items": 6
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-23T01:18:15.779Z",
+      "at": "2026-12-23T07:08:13.451Z",
       "items": 10
     },
     "toi-greece": {
@@ -1613,23 +1515,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-23T01:18:16.565Z",
+      "at": "2026-12-23T07:08:14.127Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-23T01:18:16.661Z",
+      "at": "2026-12-23T07:08:14.405Z",
       "items": 14
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-23T01:18:17.213Z",
+      "at": "2026-12-23T07:08:15.117Z",
       "items": 6
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-23T01:18:17.433Z",
-      "items": 6
+      "at": "2026-12-23T07:08:15.290Z",
+      "items": 2
     },
     "ynet-greece": {
       "ok": true,
@@ -1638,12 +1540,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-23T01:18:11.150Z",
+      "at": "2026-12-23T07:08:09.260Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-23T01:18:18.243Z",
+      "at": "2026-12-23T07:08:15.930Z",
       "items": 0
     },
     "hcg": {
@@ -1654,33 +1556,33 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-23T01:18:19.924Z",
+      "at": "2026-12-23T07:08:17.456Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-23T01:18:20.148Z",
-      "items": 4
+      "at": "2026-12-23T07:08:17.721Z",
+      "items": 5
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-23T01:18:20.305Z",
-      "items": 5
+      "at": "2026-12-23T07:08:17.904Z",
+      "items": 6
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-23T01:18:20.454Z",
+      "at": "2026-12-23T07:08:18.162Z",
       "items": 10
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-23T01:18:20.802Z",
-      "items": 9
+      "at": "2026-12-23T07:08:18.514Z",
+      "items": 8
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-23T01:18:21.251Z",
-      "items": 6
+      "at": "2026-12-23T07:08:18.896Z",
+      "items": 5
     }
   },
   "tgOffset": 829774786,
@@ -1717,6 +1619,11 @@
         "title": "Μετρό: Τι είδε ο λόρδος Μέιρ στην Κυψέλη - kathimerini",
         "reason": "The source text provided is extremely brief and does not contain the information regarding a 'Lord Mayor' visiting Kypseli. The article includes details not present in the source, violating rule 8.; The article speculates on real estate value and investment, which goes beyond the factual reporting r",
         "at": "2026-12-23T00:24:48.939Z"
+      },
+      {
+        "title": "Bank of Greece Proposes Four Tools to Detect Undeclared Income in Real Estate",
+        "reason": "Ουδέτερη εκδοχή: Rule 8 violation: The Hebrew dek introduces a false/unsupported fact by writing 'בנק ישראל המרכזי' (The Central Bank of Israel) instead of 'בנק יוון' (The Bank of Greece).",
+        "at": "2026-12-23T07:08:05.851Z"
       }
     ],
     "errors": [],
@@ -2026,21 +1933,37 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-23T01:18:24.328Z",
-    "considered": 11,
-    "picked": 1,
+    "at": "2026-12-23T07:08:23.870Z",
+    "considered": 27,
+    "picked": 0,
     "items": [
-      "· ert | Άιζενκοτ για Τραμπ: «Ο καλύτερος φίλος του Ισραήλ» – Τι είπαν στην πρώτη τους συνάντηση",
-      "· ert | Τραμπ μετά τη συνάντηση με Άιζενκοτ: «Θα ηρεμήσει» η κατάσταση στο Ισραήλ – «Δεν έχουμε άμ",
-      "✓ gct | Bank of Greece Proposes Four Tools to Uncover Undeclared Income",
-      "· gct | Saudi Defence Minister Meets Mitsotakis in Athens on Security Cooperation",
-      "· gct | Another 15,000 Greeks Gain Access to Home Loan Support",
-      "· gct | Greece Promotes Evros Through Local Customs and Traditions",
-      "· gct | Spanish Town Wins More Than €800 Million in Christmas Lottery",
-      "· gct | Greek Police Dismantle Gang Behind Explosions",
-      "· gct | Christmas Tree Honours Persons Missing Since Turkish Invasion",
-      "· gct | Greece Faces Demographic Timebomb as Labour Shortages Grow",
-      "· gct | Iran Meddles in Greece-Turkey Western Thrace Minority Dispute"
+      "· ingr | Εμπρηστική επίθεση στα γραφεία της ΝΔ στην Κυψέλη",
+      "· gct | Magnitude 3.5 earthquake strikes near Mytilene on Lesvos",
+      "· gct | Incendiary device explodes outside New Democracy offices in Kypseli",
+      "· naftemporiki | Κυψέλη: Έκρηξη εμπρηστικού μηχανισμού έξω από τα γραφεία της Νέας Δημοκρατίας",
+      "· ingr | Τσίπρας: Με διαφθορά, ακρίβεια και υποκλοπές μέχρι τις κάλπες – Tο Συνέδριο του Φλεβάρη η ",
+      "· ert | «Σπίτι μου 3»: Πότε ξεκινούν οι αιτήσεις – Δάνεια έως 230.000 ευρώ και παράδειγμα με όφελο",
+      "· ingr | Βοτανικός: Φωτιά σε εγκαταλελειμμένη αποθήκη εργοστασίου",
+      "· gct | Maria Sakkari ranks world No. 29 heading into 2027",
+      "· naftemporiki | Lamda Development: Υποδέχεται το 2027 με επενδύσεις 1,6 δισ.",
+      "· gct | Operation Aspides keeps Greece at the centre of Red Sea security",
+      "· gn-iefimerida | Σεισμός 3,5 Ρίχτερ τα ξημερώματα στη Μυτιλήνη - iefimerida.gr",
+      "· ingr | Σεισμός 3,6 Ρίχτερ στη Λέσβο",
+      "· ert | Υπό έλεγχο η πυρκαγιά σε εγκαταλελειμμένη αποθήκη στον Βοτανικό – Κατέρρευσε η στέγη",
+      "· ert | Μυτιλήνη: Σεισμική δόνηση 3,6 Ρίχτερ, αισθητή στην πόλη και τις γύρω περιοχές",
+      "· gct | Two star duos lead Athens bouzoukia season marked by big absences",
+      "· ingr | Ακίνητα: «Χρυσάφι» η στέγη στην Κρήτη – Άλμα 51,7% στις τιμές πώλησης μέσα σε πέντε χρόνια",
+      "· gct | Christian Union youth sing Christmas carols for Archbishop Makarios in Sydney",
+      "· ert | Ψηφιακή εποχή στις κατασχέσεις «εις χείρας» του Δημοσίου: Τέλος στη γραφειοκρατία και «κλε",
+      "· gct | Jennifer Lopez Announces Athens Concert as Presale Begins",
+      "· gct | Greece Welcomes 38.1 Million International Travellers in Ten Months",
+      "· gct | Papal authority still divides Orthodox and Catholics after 972 years",
+      "· gct | Australian Government Shuts Its Websites Over Cyberattack Fears",
+      "· gct | Monastiraki packs Athens history into one small square",
+      "· gct | Clint Eastwood, Oscar-Winning Actor and Director, Dies at 96",
+      "· gct | Greeks often call fasolada bean soup their national dish",
+      "· gct | Republicans Overseas Letter Removes Jonathan Constantine as Greece Chapter Chair",
+      "· gn-civilprotection | Νεότερα στοιχεία για την επιδείνωση του καιρού σήμερα Τρίτη (22-12-2026) με ισχυρές βροχές"
     ]
   },
   "evergreenDone": [
