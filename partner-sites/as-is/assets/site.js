@@ -84,6 +84,7 @@
   // sticky journey
   var st=[].slice.call(d.querySelectorAll('.j-steps li')),pics=[].slice.call(d.querySelectorAll('.j-pic > img, .j-pic > .amap'));
   if(st.length&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var n=st.indexOf(e.target);st.forEach(function(s,x){s.classList.toggle('on',x===n)});pics.forEach(function(s,x){s.classList.toggle('on',x===n)})}})},{rootMargin:'-45% 0px -45% 0px'});st.forEach(function(s){io.observe(s)})}
+  st.forEach(function(s,n){s.addEventListener('mouseenter',function(){st.forEach(function(t,x){t.classList.toggle('on',x===n)});pics.forEach(function(t,x){t.classList.toggle('on',x===n)})})});
   // hover preview on service list
   var peek=d.querySelector('.peek');
   if(peek&&matchMedia('(hover:hover) and (min-width:861px)').matches){

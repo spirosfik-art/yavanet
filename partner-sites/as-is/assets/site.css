@@ -495,3 +495,4 @@ html[lang=he] .rb-tr{animation-name:rbMoveR}
 @media (prefers-reduced-motion:reduce){.rb-tr{animation-duration:200s}}
 html[lang=he] .rband{flex-direction:row-reverse}
 .hero .sub-terms{display:block;margin-top:10px;color:#E3CB94;font-weight:500;letter-spacing:.04em}
+@media (min-width:861px){.j-steps li{opacity:.5}.j-steps li.on,.j-steps li:hover{opacity:1}.j-steps li{cursor:default}}
