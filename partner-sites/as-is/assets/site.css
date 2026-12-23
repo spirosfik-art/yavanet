@@ -474,3 +474,23 @@ html[dir=rtl] .gwin2 .gw-q{font-family:var(--serif);font-style:normal;font-size:
 [dir=rtl] .hq .gw-q,html[lang=he] .hq .gw-q{font-size:21px}
 .hq .gw-n{font-size:16px;color:#E3CB94;font-weight:500}
 @media (max-width:640px){.hq{padding:12px 16px;margin-top:24px}.hq .gw-q{font-size:19px}[dir=rtl] .hq .gw-q,html[lang=he] .hq .gw-q{font-size:17px}}
+/* hero reviews band (replaces window) */
+.hero:has(.rband) .wrap{padding-bottom:clamp(104px,11vw,132px)}
+.rband{position:absolute;z-index:3;left:0;right:0;bottom:0;display:flex;align-items:stretch;height:64px;color:#fff;text-decoration:none;background:rgba(10,20,38,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid rgba(201,165,92,.45);direction:ltr}
+.rb-tag{flex:0 0 auto;display:flex;align-items:center;padding:0 26px;background:#A07C38;color:#fff;font:600 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+html[lang=he] .rb-tag{letter-spacing:.02em;font-size:15px;direction:rtl}
+.rb-vp{flex:1;overflow:hidden;display:flex;-webkit-mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.rb-tr{flex:0 0 auto;display:flex;align-items:center;animation:rbMove 70s linear infinite}
+.rband:hover .rb-tr{animation-play-state:paused}
+.rb-i{display:inline-flex;align-items:baseline;gap:12px;padding:0 44px;white-space:nowrap;border-inline-end:1px solid rgba(201,165,92,.3)}
+.rb-st{color:#D9B36A;font-size:14px;letter-spacing:2px}
+.rb-i q{quotes:none;font:italic 400 22px/1 "Cormorant Garamond",Georgia,serif}
+html[lang=he] .rb-i{direction:rtl}
+html[lang=he] .rb-i q{font:400 19px/1 var(--serif)}
+.rb-i b{font:500 14px var(--sans);color:#E3CB94}
+@keyframes rbMove{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+html[lang=he] .rb-tr{animation-name:rbMoveR}
+@keyframes rbMoveR{from{transform:translateX(-100%)}to{transform:translateX(0)}}
+@media (max-width:640px){.rband{height:52px}.rb-tag{padding:0 14px;font-size:11px}html[lang=he] .rb-tag{font-size:13px}.rb-i{padding:0 28px}.rb-i q{font-size:18px}html[lang=he] .rb-i q{font-size:16px}.hero:has(.rband) .wrap{padding-bottom:84px}}
+@media (prefers-reduced-motion:reduce){.rb-tr{animation-duration:200s}}
+html[lang=he] .rband{flex-direction:row-reverse}
