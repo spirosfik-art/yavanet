@@ -496,3 +496,8 @@ html[lang=he] .rb-tr{animation-name:rbMoveR}
 html[lang=he] .rband{flex-direction:row-reverse}
 .hero .sub-terms{display:block;margin-top:10px;color:#E3CB94;font-weight:500;letter-spacing:.04em}
 @media (min-width:861px){.j-steps li{opacity:.5}.j-steps li.on,.j-steps li:hover{opacity:1}.j-steps li{cursor:default}}
+
+.asi-j{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;padding:24px;background:#0C182C;cursor:pointer;transition:opacity .8s}
+.asi-j span{font:400 clamp(44px,9vw,140px)/1.05 "Cormorant Garamond",Georgia,serif;color:#D9B36A;text-align:center;letter-spacing:.02em;animation:asiJ 1.2s cubic-bezier(.2,.8,.2,1) both}
+.asi-j.out{opacity:0;pointer-events:none}
+@keyframes asiJ{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
