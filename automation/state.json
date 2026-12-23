@@ -1456,7 +1456,9 @@
     "8379740926a9": 1798009703870,
     "1562397b8988": 1798009703870,
     "ac986908a47a": 1798009703870,
-    "a15b832ffc25": 1798009703870
+    "a15b832ffc25": 1798009703870,
+    "029307ac729f": 1798010706381,
+    "1226cc86e595": 1798010706381
   },
   "pending": {},
   "sourceStatus": {
@@ -1468,12 +1470,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-23T07:08:07.700Z",
+      "at": "2026-12-23T07:24:53.021Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-23T07:08:08.332Z",
+      "at": "2026-12-23T07:24:53.647Z",
       "items": 3
     },
     "civilprotection": {
@@ -1484,27 +1486,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-23T07:08:10.330Z",
+      "at": "2026-12-23T07:24:55.925Z",
       "items": 16
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-23T07:08:10.740Z",
+      "at": "2026-12-23T07:24:56.120Z",
       "items": 6
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-23T07:08:11.948Z",
+      "at": "2026-12-23T07:24:57.349Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-23T07:08:12.753Z",
+      "at": "2026-12-23T07:24:58.195Z",
       "items": 6
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-23T07:08:13.451Z",
+      "at": "2026-12-23T07:24:58.912Z",
       "items": 10
     },
     "toi-greece": {
@@ -1515,22 +1517,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-23T07:08:14.127Z",
+      "at": "2026-12-23T07:24:59.539Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-23T07:08:14.405Z",
+      "at": "2026-12-23T07:24:59.883Z",
       "items": 14
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-23T07:08:15.117Z",
+      "at": "2026-12-23T07:25:00.624Z",
       "items": 6
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-23T07:08:15.290Z",
+      "at": "2026-12-23T07:25:00.787Z",
       "items": 2
     },
     "ynet-greece": {
@@ -1540,12 +1542,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-23T07:08:09.260Z",
+      "at": "2026-12-23T07:24:54.520Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-23T07:08:15.930Z",
+      "at": "2026-12-23T07:25:01.446Z",
       "items": 0
     },
     "hcg": {
@@ -1556,33 +1558,34 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-23T07:08:17.456Z",
+      "at": "2026-12-23T07:25:04.121Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-23T07:08:17.721Z",
+      "at": "2026-12-23T07:25:04.339Z",
       "items": 5
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-23T07:08:17.904Z",
-      "items": 6
+      "at": "2026-12-23T07:25:04.514Z",
+      "items": 5
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-23T07:08:18.162Z",
+      "at": "2026-12-23T07:25:04.702Z",
       "items": 10
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-23T07:08:18.514Z",
-      "items": 8
+      "at": "2026-12-23T07:25:05.036Z",
+      "items": 9
     },
     "gn-iefimerida": {
-      "ok": true,
-      "at": "2026-12-23T07:08:18.896Z",
-      "items": 5
+      "ok": false,
+      "at": "2026-12-23T07:25:05.510Z",
+      "error": "HTTP 429",
+      "fails": 1
     }
   },
   "tgOffset": 829774786,
@@ -1933,37 +1936,12 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-23T07:08:23.870Z",
-    "considered": 27,
+    "at": "2026-12-23T07:25:06.381Z",
+    "considered": 2,
     "picked": 0,
     "items": [
-      "· ingr | Εμπρηστική επίθεση στα γραφεία της ΝΔ στην Κυψέλη",
-      "· gct | Magnitude 3.5 earthquake strikes near Mytilene on Lesvos",
-      "· gct | Incendiary device explodes outside New Democracy offices in Kypseli",
-      "· naftemporiki | Κυψέλη: Έκρηξη εμπρηστικού μηχανισμού έξω από τα γραφεία της Νέας Δημοκρατίας",
-      "· ingr | Τσίπρας: Με διαφθορά, ακρίβεια και υποκλοπές μέχρι τις κάλπες – Tο Συνέδριο του Φλεβάρη η ",
-      "· ert | «Σπίτι μου 3»: Πότε ξεκινούν οι αιτήσεις – Δάνεια έως 230.000 ευρώ και παράδειγμα με όφελο",
-      "· ingr | Βοτανικός: Φωτιά σε εγκαταλελειμμένη αποθήκη εργοστασίου",
-      "· gct | Maria Sakkari ranks world No. 29 heading into 2027",
-      "· naftemporiki | Lamda Development: Υποδέχεται το 2027 με επενδύσεις 1,6 δισ.",
-      "· gct | Operation Aspides keeps Greece at the centre of Red Sea security",
-      "· gn-iefimerida | Σεισμός 3,5 Ρίχτερ τα ξημερώματα στη Μυτιλήνη - iefimerida.gr",
-      "· ingr | Σεισμός 3,6 Ρίχτερ στη Λέσβο",
-      "· ert | Υπό έλεγχο η πυρκαγιά σε εγκαταλελειμμένη αποθήκη στον Βοτανικό – Κατέρρευσε η στέγη",
-      "· ert | Μυτιλήνη: Σεισμική δόνηση 3,6 Ρίχτερ, αισθητή στην πόλη και τις γύρω περιοχές",
-      "· gct | Two star duos lead Athens bouzoukia season marked by big absences",
-      "· ingr | Ακίνητα: «Χρυσάφι» η στέγη στην Κρήτη – Άλμα 51,7% στις τιμές πώλησης μέσα σε πέντε χρόνια",
-      "· gct | Christian Union youth sing Christmas carols for Archbishop Makarios in Sydney",
-      "· ert | Ψηφιακή εποχή στις κατασχέσεις «εις χείρας» του Δημοσίου: Τέλος στη γραφειοκρατία και «κλε",
-      "· gct | Jennifer Lopez Announces Athens Concert as Presale Begins",
-      "· gct | Greece Welcomes 38.1 Million International Travellers in Ten Months",
-      "· gct | Papal authority still divides Orthodox and Catholics after 972 years",
-      "· gct | Australian Government Shuts Its Websites Over Cyberattack Fears",
-      "· gct | Monastiraki packs Athens history into one small square",
-      "· gct | Clint Eastwood, Oscar-Winning Actor and Director, Dies at 96",
-      "· gct | Greeks often call fasolada bean soup their national dish",
-      "· gct | Republicans Overseas Letter Removes Jonathan Constantine as Greece Chapter Chair",
-      "· gn-civilprotection | Νεότερα στοιχεία για την επιδείνωση του καιρού σήμερα Τρίτη (22-12-2026) με ισχυρές βροχές"
+      "· ingr | Χανιά: Φωτιά σε σπίτι – Έρευνες για τον εντοπισμό του ενοίκου",
+      "· naftemporiki | Χρηματιστήριο: Σε επιφυλακή οι επενδυτές παρά το ανοδικό 5×5"
     ]
   },
   "evergreenDone": [
