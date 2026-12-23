@@ -494,3 +494,4 @@ html[lang=he] .rb-tr{animation-name:rbMoveR}
 @media (max-width:640px){.rband{height:52px}.rb-tag{padding:0 14px;font-size:11px}html[lang=he] .rb-tag{font-size:13px}.rb-i{padding:0 28px}.rb-i q{font-size:18px}html[lang=he] .rb-i q{font-size:16px}.hero:has(.rband) .wrap{padding-bottom:84px}}
 @media (prefers-reduced-motion:reduce){.rb-tr{animation-duration:200s}}
 html[lang=he] .rband{flex-direction:row-reverse}
+.hero .sub-terms{display:block;margin-top:10px;color:#E3CB94;font-weight:500;letter-spacing:.04em}
