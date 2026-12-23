@@ -171,6 +171,9 @@ GLOBAL.nadlanBox = GLOBAL.nadlan ? { he: nadlanBox("he", NADLAN), en: nadlanBox(
 /* Σύνδεσμοι προς τους οδηγούς του sfproperties.gr σε άρθρα ακινήτων (με ένδειξη χορηγίας) */
 const SF_GUIDES = [
   { slug: "sf-properties-athens-real-estate-company", he: "S.F. Properties: נדל״ן וניהול נכסים באתונה", en: "S.F. Properties: real estate & property management in Athens", k: /./ },
+  { path: { he: "/he/buy-property-athens/", en: "/en/buy-property-athens/" }, he: "קניית דירה באתונה: המדריך למשקיעים מישראל", en: "Buying an apartment in Athens: guide for international buyers", k: /דיר|apartment|קני|buy|אתונה|athens|השקע|invest/i },
+  { path: { he: "/he/golden-visa/", en: "/en/guides/greek-golden-visa-buying-property/" }, he: "גולדן ויזה ביוון 2027: סכומים, כללים ומס חדש", en: "Greek Golden Visa 2027: thresholds, rules and the new 15% tax", k: /golden|ויזת זהב|גולדן|ויזה|5355|15%/i },
+  { path: { he: "/he/villas/", en: "/en/villas/" }, he: "וילות למכירה ביוון", en: "Villas for sale in Greece", k: /וילה|וילות|villa/i },
   { slug: "airbnb-management-athens", he: "ניהול Airbnb באתונה: מה חברת ניהול עושה בשבילכם", en: "Airbnb management in Athens: what a manager does for you", k: /airbnb|השכרה קצרה|short-term|אירבנב/i },
   { slug: "greece-golden-visa-investment-thresholds", he: "ויזת זהב ביוון: סכומי ההשקעה לפי אזור", en: "Greece Golden Visa: investment thresholds by area", k: /golden|ויזת זהב|ויזה/i },
   { slug: "property-purchase-costs-greece", he: "כמה עולה לקנות דירה ביוון: כל ההוצאות", en: "Property purchase costs in Greece", k: /מס|tax|עלויות|cost|מחיר|price/i },
@@ -182,7 +185,7 @@ function sfGuidesBox(a, lang) {
   const pick = [SF_GUIDES[0], ...SF_GUIDES.slice(1).filter((g) => g.k.test(txt))];
   for (const g of SF_GUIDES) if (pick.length < 3 && !pick.includes(g)) pick.push(g);
   const base = he ? "https://sfproperties.gr/he/guides/" : "https://sfproperties.gr/en/guides/";
-  return `<section class="sfg" aria-label="S.F. Properties"><div class="zone-h"><h2>${he ? "מדריכים מ-S.F. Properties" : "Guides from S.F. Properties"}</h2><span class="spons">${he ? "תוכן ממומן" : "Sponsored"}</span></div><ul>${pick.slice(0, 3).map((g) => `<li><a href="${base}${g.slug}/?utm_source=yavanet&amp;utm_medium=guide_box" target="_blank" rel="noopener sponsored">${esc(g[lang])} ↗</a></li>`).join("")}</ul><p class="small">${he ? "S.F. Properties היא המו״לית של יוונט." : "S.F. Properties is Yavanet's publisher."}</p></section>`;
+  return `<section class="sfg" aria-label="S.F. Properties"><div class="zone-h"><h2>${he ? "מדריכים מ-S.F. Properties" : "Guides from S.F. Properties"}</h2><span class="spons">${he ? "תוכן ממומן" : "Sponsored"}</span></div><ul>${pick.slice(0, 3).map((g) => `<li><a href="${g.path ? "https://sfproperties.gr" + g.path[lang] : base + g.slug + "/"}?utm_source=yavanet&amp;utm_medium=guide_box" target="_blank" rel="noopener sponsored">${esc(g[lang])} ↗</a></li>`).join("")}</ul><p class="small">${he ? "S.F. Properties היא המו״לית של יוונט." : "S.F. Properties is Yavanet's publisher."}</p></section>`;
 }
 const nadlanFor = (a) => GLOBAL.nadlan && !a.partner && !a.sponsored && (a.section === "real-estate" || ["invest", "real-estate"].includes(a.guideCat));
 
