@@ -26,15 +26,7 @@
     else arm(11000);
   })();
 
-  // private joke for Asi only: opened once via ?asi, then remembered on that device (?asi=off clears)
-  (function(){
-    var on=false,q=location.search;
-    try{if(/[?&]asi=off/.test(q))localStorage.removeItem('asi_j');else if(/[?&]asi(=|&|$)/.test(q))localStorage.setItem('asi_j','1');on=localStorage.getItem('asi_j')==='1'}catch(e){on=/[?&]asi(=|&|$)/.test(q)&&!/asi=off/.test(q)}
-    if(!on)return;
-    var o=d.createElement('div');o.className='asi-j';o.innerHTML='<span>ASI EISAI MALAKAS!!</span>';
-    o.onclick=function(){o.classList.add('out')};d.body.appendChild(o);
-    setTimeout(function(){o.classList.add('out')},4000);setTimeout(function(){o.remove()},5000);
-  })();
+  try{localStorage.removeItem('asi_j')}catch(e){}
   // header
   var top=d.querySelector('.top');
   var fl=d.querySelector('.float');function onS(){if(fl)fl.classList.toggle('off',scrollY<500);if(top&&!d.body.classList.contains('plain'))top.classList.toggle('solid',scrollY>60)}
