@@ -1464,7 +1464,12 @@
     "39f4cf4ede63": 1798072514492,
     "f90fc9ae3fe5": 1798072514492,
     "d2b9015e5ebd": 1798072514492,
-    "0d518018f2fb": 1798072514492
+    "0d518018f2fb": 1798072514492,
+    "f435ccc6249d": 1798079239206,
+    "f24be5cfb024": 1798079239206,
+    "2c0a4e2eecc7": 1798079239206,
+    "0e2b362df547": 1798079239206,
+    "dc714fc40e6e": 1798079239206
   },
   "pending": {
     "d0d365": {
@@ -1580,12 +1585,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-24T00:35:02.760Z",
+      "at": "2026-12-24T02:27:05.885Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-24T00:35:03.387Z",
+      "at": "2026-12-24T02:27:06.710Z",
       "items": 3
     },
     "civilprotection": {
@@ -1596,27 +1601,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-24T00:35:05.040Z",
+      "at": "2026-12-24T02:27:08.503Z",
       "items": 0
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-24T00:35:05.465Z",
+      "at": "2026-12-24T02:27:08.906Z",
       "items": 6
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-24T00:35:06.503Z",
+      "at": "2026-12-24T02:27:10.192Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-24T00:35:07.216Z",
+      "at": "2026-12-24T02:27:11.163Z",
       "items": 1
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-24T00:35:07.936Z",
+      "at": "2026-12-24T02:27:11.811Z",
       "items": 10
     },
     "toi-greece": {
@@ -1627,22 +1632,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-24T00:35:08.737Z",
+      "at": "2026-12-24T02:27:12.593Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-24T00:35:09.045Z",
+      "at": "2026-12-24T02:27:12.672Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-24T00:35:09.142Z",
+      "at": "2026-12-24T02:27:12.763Z",
       "items": 4
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-24T00:35:09.699Z",
+      "at": "2026-12-24T02:27:12.966Z",
       "items": 5
     },
     "ynet-greece": {
@@ -1652,12 +1657,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-24T00:35:03.993Z",
+      "at": "2026-12-24T02:27:07.401Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-24T00:35:10.364Z",
+      "at": "2026-12-24T02:27:13.776Z",
       "items": 0
     },
     "hcg": {
@@ -1668,32 +1673,32 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-24T00:35:11.970Z",
+      "at": "2026-12-24T02:27:15.718Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-24T00:35:12.166Z",
+      "at": "2026-12-24T02:27:15.869Z",
       "items": 3
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-24T00:35:12.325Z",
+      "at": "2026-12-24T02:27:16.000Z",
       "items": 7
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-24T00:35:12.628Z",
+      "at": "2026-12-24T02:27:16.178Z",
       "items": 9
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-24T00:35:13.008Z",
+      "at": "2026-12-24T02:27:16.500Z",
       "items": 4
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-24T00:35:13.402Z",
+      "at": "2026-12-24T02:27:16.924Z",
       "items": 7
     }
   },
@@ -2017,24 +2022,15 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-24T00:35:14.492Z",
-    "considered": 14,
-    "picked": 2,
+    "at": "2026-12-24T02:27:19.206Z",
+    "considered": 5,
+    "picked": 0,
     "items": [
-      "· gct | Antonis Samaras Christmas Video Fuels Talk of New Political Party",
-      "· gct | Why Sleep Matters: The Third Pillar of Lifestyle Medicine",
-      "· gct | Hellenic Medical Society Marks 90 Years With $1 Million Gift for Students",
-      "· gct | Russia’s Zakharova Raises German War Reparations Owed to Greece",
-      "· gct | Yiannis Loverdos Receives Military Honours at Funeral in Peristeri",
-      "✓ gct | Airlines Schedule Fewer Seats to Greece for Early 2027",
-      "· naftemporiki | Ντάουνινγκ Στριτ: Μπέρναμ και Άιζενκοτ επιδιώκουν «πιο εποικοδομητικές» σχέσεις",
-      "· gct | Hollywood Stars Pay Tribute to Clint Eastwood After His Passing",
-      "· gct | Greek President Sends Christmas Message to Greek Diaspora",
-      "✓ ert | Ταλαιπωρία για επιβάτες λεωφορείου στο δρομολόγιο Αθήνα – Θεσσαλονίκη λόγω τεχνικού προβλή",
-      "· gn-kathimerini | ΕΕ: Συμφωνία με το Ισραήλ επί ενός «οδικού χάρτη» για την εξομάλυνση των σχέσεών τους - ka",
-      "· gn-civilprotection | Αναδημοσίευση Δελτίου Τύπου Πυροσβεστικού Σώματος Τελετή παράδοσης – παραλαβής Αρχηγίας το",
-      "· gtp | Greek Competition Commission Fines 11 Travel Agencies Over Rigged School Trip Tenders",
-      "· gn-iefimerida | Η Ελλάδα ετοιμάζεται να ζήσει τη δική της στιγμή «Emily in Paris» -Πώς η σειρά επηρέασε το"
+      "· gct | Greece Plans €7 Billion Bond Borrowing and €5.29 Billion Early Debt Repayments",
+      "· gct | Greek Police Arrest Four Over €505,000 Electronic Property Auction Fraud Against Notaries",
+      "· gct | Billionaire John Christodoulou Surveys Cypriots Before Deciding on Presidential Run",
+      "· gct | US Farm Bill Challenges EU Protections for Greek Feta Overseas",
+      "· gn-iefimerida | Πυρκαγιά σε διαμέρισμα στη Λαμία -Απεγκλωβίστηκε τριμελής οικογένεια, υπό έλεγχο τέθηκε η "
     ]
   },
   "evergreenDone": [
