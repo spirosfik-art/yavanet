@@ -1471,7 +1471,30 @@
     "266fc64fa415": 1798122066396,
     "1e4ed47d8e40": 1798122066396,
     "05bd9bfc8db3": 1798122066396,
-    "55c429bd1b52": 1798122066396
+    "55c429bd1b52": 1798122066396,
+    "63d957146d82": 1798134021112,
+    "7415845e9fc4": 1798134021112,
+    "31242ee73c5c": 1798134021112,
+    "26574738894e": 1798134021112,
+    "d5dc49285c38": 1798134021112,
+    "9e608eabd85c": 1798134021112,
+    "f727f4d96096": 1798134021112,
+    "0c3ce47983e5": 1798134021112,
+    "8cbab64d7f95": 1798134021112,
+    "d441549f7e5d": 1798134021112,
+    "5a1c74fc039b": 1798134021112,
+    "38cf449b3c9b": 1798134021112,
+    "a064e7e93649": 1798134021112,
+    "35ad50f998e6": 1798134021112,
+    "9b8ae5786513": 1798134021112,
+    "a1e2f2e300d5": 1798134021112,
+    "1b0f019e3718": 1798134021112,
+    "1aae2d5a0a6c": 1798134021112,
+    "2b9865b2c0ae": 1798134021112,
+    "1a682c6d7cc3": 1798134021113,
+    "2b04a299ab43": 1798134021113,
+    "12981bcd29fa": 1798134021113,
+    "bac6b7973472": 1798134021113
   },
   "pending": {},
   "sourceStatus": {
@@ -1483,12 +1506,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-24T14:20:50.191Z",
+      "at": "2026-12-24T17:40:07.532Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-24T14:20:51.535Z",
+      "at": "2026-12-24T17:40:08.181Z",
       "items": 3
     },
     "civilprotection": {
@@ -1499,27 +1522,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-24T14:20:53.241Z",
+      "at": "2026-12-24T17:40:10.137Z",
       "items": 20
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-24T14:20:53.660Z",
-      "items": 6
+      "at": "2026-12-24T17:40:10.526Z",
+      "items": 5
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-24T14:20:55.243Z",
+      "at": "2026-12-24T17:40:11.714Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-24T14:20:56.124Z",
-      "items": 1
+      "at": "2026-12-24T17:40:12.488Z",
+      "items": 3
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-24T14:20:56.724Z",
+      "at": "2026-12-24T17:40:13.040Z",
       "items": 10
     },
     "toi-greece": {
@@ -1530,23 +1553,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-24T14:20:57.431Z",
+      "at": "2026-12-24T17:40:13.706Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-24T14:20:57.590Z",
+      "at": "2026-12-24T17:40:14.058Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-24T14:20:58.853Z",
-      "items": 1
+      "at": "2026-12-24T17:40:14.790Z",
+      "items": 2
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-24T14:20:59.058Z",
-      "items": 5
+      "at": "2026-12-24T17:40:15.212Z",
+      "items": 7
     },
     "ynet-greece": {
       "ok": true,
@@ -1555,12 +1578,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-24T14:20:51.910Z",
+      "at": "2026-12-24T17:40:09.068Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-24T14:20:59.676Z",
+      "at": "2026-12-24T17:40:15.869Z",
       "items": 0
     },
     "hcg": {
@@ -1571,33 +1594,33 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-24T14:21:01.676Z",
+      "at": "2026-12-24T17:40:17.462Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-24T14:21:01.971Z",
-      "items": 4
+      "at": "2026-12-24T17:40:17.741Z",
+      "items": 5
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-24T14:21:02.164Z",
-      "items": 6
+      "at": "2026-12-24T17:40:17.917Z",
+      "items": 4
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-24T14:21:02.445Z",
-      "items": 8
+      "at": "2026-12-24T17:40:18.156Z",
+      "items": 7
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-24T14:21:02.792Z",
-      "items": 3
+      "at": "2026-12-24T17:40:18.484Z",
+      "items": 4
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-24T14:21:03.199Z",
-      "items": 7
+      "at": "2026-12-24T17:40:18.844Z",
+      "items": 8
     }
   },
   "tgOffset": 829774786,
@@ -1954,40 +1977,33 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-24T14:21:06.396Z",
-    "considered": 30,
+    "at": "2026-12-24T17:40:21.113Z",
+    "considered": 23,
     "picked": 0,
     "items": [
-      "· naftemporiki | Χριστουγεννιάτικη «φορολοταρία»: Από 100.000 ευρώ σε 12 τυχερούς – Δείτε αν κερδίσατε",
-      "· naftemporiki | Η Βηθλεέμ γιορτάζει τα Χριστούγεννα με την ελπίδα καλύτερων ημερών έπειτα από 1 χρόνο πολέ",
-      "· naftemporiki | Ισραήλ: Υψηλές θερμοκρασίες-ρεκόρ στα τέλη Δεκεμβρίου",
-      "· naftemporiki | Πώς διαβάζει ο τουρκικός τύπος τις αναφορές Άιζενκοτ σε Τουρκία, παρουσία Τραμπ",
-      "· gct | Australian Mainland Could See First White Christmas Since 2006",
-      "· meteoalarm | Orange Rain Warning issued for Greece - Dodekanisa Islands",
-      "· gn-pm | Κάλαντα των Χριστουγέννων στον Πρωθυπουργό Κυριάκο Μητσοτάκη - πρωθυπουργος",
-      "· gct | Mitsotakis Jokes Sakkari Has Started Dance Lessons Ahead of Wedding",
-      "· gct | Merry Christmas & a Brighter 2027 to Everyone",
-      "· meteoalarm | Orange Thunderstorm Warning issued for Greece - Dodekanisa Islands",
-      "· naftemporiki | Φέτα made in USA με υπογραφή Τραμπ",
-      "· ktg | Track SANTA tour on Christmas Eve 2026 (Live via NORAD)",
-      "· meteoalarm | Orange Rain Warning issued for Greece - Attiki",
-      "· meteoalarm | Orange Rain Warning issued for Greece - Kyklades",
-      "· meteoalarm | Orange Rain Warning issued for Greece - East Peloponnisos",
-      "· meteoalarm | Orange Rain Warning issued for Greece - East Sterea & Evvoia",
-      "· gct | Turkey Says It Has Begun Relinquishing Russian S-400 Systems",
-      "· meteoalarm | Orange Thunderstorm Warning issued for Greece - Attiki",
-      "· meteoalarm | Orange Thunderstorm Warning issued for Greece - Kyklades",
-      "· meteoalarm | Orange Thunderstorm Warning issued for Greece - East Peloponnisos",
-      "· meteoalarm | Orange Thunderstorm Warning issued for Greece - East Sterea & Evvoia",
-      "· ert | Μικρές και μεγάλες νίκες που γεννούν ελπίδα για τον πλανήτη",
-      "· gct | Mitsotakis Hears First Christmas Carols at Maximos Mansion",
-      "· gn-iefimerida | Επιμένει η κακοκαιρία με βροχές και καταιγίδες -Αυτοκίνητα «βούλιαξαν» στη Μάνδρα, δείτε β",
-      "· gct | Piraeus Bank Study Puts Greece Two Notches Above Moody’s Rating",
-      "· gn-hcg | Αίτηση εξαίρεσης για τη χρήση του πλοίου “EAS” (ΙΜΟ 7403146) σημαίας Κύπρου - ΛΣ-ΕΛΑΚΤ",
-      "· gn-hcg | Αίτηση παράτασης εξαίρεσης για τη χρήση των πλοίων “RAMFORM TETHYS” (ΙΜΟ 9676888) σημαίας ",
-      "· gct | Greece Plans €12 Million Protective Shell for Amyntaio Roman Villa",
-      "· gn-iefimerida | Χριστούγεννα με κακοκαιρία σε 40 πολιτείες στις ΗΠΑ: Χιονοθύελλες, πλημμύρες, χάος στα αερ",
-      "· gn-kathimerini | Συμφωνία Μπέρναμ και Αϊζενκοτ για βελτίωση στις σχέσεις Βρετανίας – Ισραήλ - kathimerini"
+      "· ert | Κοζάνη: Φωτιά σε αυτοκίνητο στα διόδια Σιάτιστας – Κάηκε ολοσχερώς το όχημα",
+      "· naftemporiki | Handelsblatt: Το φορολογικό θαύμα της Ελλάδας και τι μπορεί να μάθει η Γερμανία από αυτό",
+      "· gn-kathimerini | Μεγάλη φωτιά σε εταιρεία logistics στον Ασπρόπυργο – Ηχησε το 112 - kathimerini",
+      "· naftemporiki | Άιζενκοτ προς ανώτατα στελέχη της Μοσάντ: Δεν έχουμε κερδίσει σε κανένα μέτωπο, χρειαζόμασ",
+      "· naftemporiki | Συρία: Τρεις νεκροί και επτά τραυματίες από έκρηξη αυτοκινήτου στη Δαμασκό",
+      "· gtp | Tourism Awards 2027: Άνοιξαν οι υποψηφιότητες με ανανεωμένες κατηγορίες",
+      "· gtp | Το The Open Market επιστρέφει στη Δημοτική Αγορά Κυψέλης πριν από την Πρωτοχρονιά",
+      "· naftemporiki | Παράταση πληρωμής φορολογικών οφειλών για πληγέντες από πλημμύρες – Τυχόν προσαυξήσεις επι",
+      "· ert | Φωτιά σε τσιπουράδικο στην παραλία του Βόλου",
+      "· naftemporiki | Συρία: Έκρηξη σε ταξί – Τουλάχιστον 5 τραυματίες (Βίντεο)",
+      "· ert | Μαίνεται η πυρκαγιά στην εταιρεία logistics στον Ασπρόπυργο – Μήνυμα 112 για επικίνδυνους ",
+      "· ingr | Αυξημένη η στάθμη του νερού στον Κηφισό – Συνεχίζεται η κακοκαιρία, σε ποιες περιοχές χρει",
+      "· naftemporiki | Ασπρόπυργος: Στις φλόγες αποθηκευτικός χώρος εταιρείας logistics – Μήνυμα του 112",
+      "· naftemporiki | Σιν Μπετ: Το Ιράν δρα κρυφά για να «υποκινήσει βίαιες ενέργειες» στο Ισραήλ εν μέσω διαδηλ",
+      "· gn-iefimerida | Φωτιά σε εταιρεία logistics στον Ασπρόπυργο: Μεγάλη κινητοποίηση της Πυροσβεστικής, αναφορ",
+      "· ingr | Ασπρόπυργος: Μάχη με τις φλόγες στη μεγάλη φωτιά – Καίει βιομηχανική εγκατάσταση – Μήνυμα ",
+      "· gn-civilprotection | Επιδείνωση του καιρού σήμερα Πέμπτη (24-12-2026) και αύριο Παρασκευή (25-12-2026) με ισχυρ",
+      "· gn-kathimerini | F-35 στην Τουρκία, ανησυχία Ελλάδας, Ισραήλ - kathimerini",
+      "· gn-iefimerida | Τηλεφωνική επικοινωνία Δένδια με τον νέο υπουργό Άμυνας του Ισραήλ για περαιτέρω ενίσχυση ",
+      "· gn-civilprotection | Αναδημοσίευση Δελτίου Τύπου Πυροσβεστικού Σώματος - Civilprotection.gov.gr",
+      "· gtp | New UNESCO Chair in Thessaloniki to Focus on Sustainable Tourism and Heritage",
+      "· gtp | Greece Eyes Ecotourism, Silk, and Gastronomy to Revive Evros Tourism",
+      "· gtp | Mieza: Vast Mosaic Unearthed at School of Alexander the Great"
     ]
   },
   "evergreenDone": [
