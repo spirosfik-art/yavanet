@@ -1,0 +1,60 @@
+{
+  "slug": "aspropyrgos-fire-dec2026",
+  "section": "israelis",
+  "publishedAt": "2026-12-25T00:46:00+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": {
+    "lat": 38.0667,
+    "lng": 23.5833,
+    "name": "אשפרופירגוס"
+  },
+  "sources": [
+    {
+      "name": "in.gr",
+      "url": "https://www.in.gr/2026/12/24/greece/pnigike-stous-ximikous-kapnous-o-aspropyrgos-parameinete-se-esoterikous-xorous-kleiste-portes-parathyra/"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/36398125/pexels-photo-36398125.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Dramatic image of an industrial furnace with bright flames and heavy machinery at night.",
+    "credit": "Photo: Willians Huerta / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/industrial-furnace-with-intense-flames-36398125/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "אשפרופירגוס: שריפה ענקית במחסן לוגיסטי וחומרים רעילים באוויר",
+    "dek": "שריפה פרצה במחסן מזון וקירור באזור אשפרופירגוס שבמערב אטיקה, והרשויות הפעילו את מוקד החירום 112 בשל עשן רב.",
+    "tldr": [
+      "האש פרצה במחסן קירור בשטח של כדונם באזור אשפרופירגוס.",
+      "הרשויות הפעילו את מערכת 112 והורו לתושבים להישאר בבתים.",
+      "אין עובדים במקום ואין דיווחים על נפגעים או לכודים באירוע."
+    ],
+    "means": "שריפה תעשייתית גדולה במערב אטיקה עלולה ליצור מפגעי עשן באזור אתונה והסביבה.",
+    "body": "שריפה ענקית פרצה במתחם אחסון ולוגיסטיקה באזור אשפרופירגוס במערב אטיקה, וגרמה לעשן רב ולזיהום אוויר באזור. האש התפשטה במהירות בשל חומרי קירור וחומרים דליקים שהוחזקו במחסן המזון והקירור, ששטחו כדונם. סמוך לשעה 17:00 הופעלו הודעות חירום של מערכת 112 הקוראות לתושבים המקומיים להישאר בבתים ולסגור חלונות ודלתות עקב העשן הרעיל. כוחות כיבוי אש גדולים, הכוללים 42 כבאים, 10 רכבים וצוותים מיוחדים, פועלים במקום להשתלטות על הלהבות. מחברת OB Streem נמסר כי העובדים לא היו במקום בזמן פרוץ האש וכי אין נפגעים. הרשויות פתחו בחקירה לבדיקת נסיבות האירוע."
+  },
+  "en": {
+    "title": "Aspropyrgos: Major industrial fire and toxic smoke in western Attica",
+    "dek": "A large fire broke out at a logistics warehouse in Aspropyrgos, prompting emergency 112 alerts due to heavy smoke.",
+    "tldr": [
+      "A fire erupted at a food refrigeration warehouse spanning one stremma.",
+      "Authorities activated the 112 emergency service advising residents to stay indoors.",
+      "No workers were present at the facility and no injuries have been reported."
+    ],
+    "means": "A major industrial fire in western Attica creates heavy smoke and air quality concerns near Athens.",
+    "body": "A large fire broke out at a logistics and cold-storage facility in the Aspropyrgos area of western Attica, sending thick smoke across the region. The blaze spread quickly due to refrigeration units and flammable materials inside the one-stremma food warehouse. Shortly after 17:00, the 112 emergency alert system was activated to warn residents to stay indoors and keep doors and windows closed due to hazardous smoke. Forty-two firefighters with ten vehicles and special units are operating at the scene to tackle the fire. According to management at OB Streem, all employees had left the premises when the fire started and no injuries or trapped individuals have been reported. Authorities have launched an investigation into the cause of the fire."
+  },
+  "meta": {
+    "itemId": "d4f24844abf7",
+    "imageQuery": "industrial fire smoke greece",
+    "sourceHash": "e129c6cbff1e",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-24T22:46:01.094Z",
+    "official": false
+  }
+}
