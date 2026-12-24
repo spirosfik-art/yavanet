@@ -19,26 +19,6 @@
     "e4aa31c00218": 1798268738798,
     "c6b22e818571": 1799025881565,
     "d18f8b989441": 1799100415872,
-    "33318f42413b": 1796900028856,
-    "1150f40ba528": 1796900028856,
-    "d2eed7a7b8ce": 1796900028856,
-    "5e7380f67d25": 1796900028856,
-    "f6858ffc3670": 1796900028856,
-    "dce9b27278ea": 1796900028856,
-    "d8b04c7e39d1": 1796900028856,
-    "44598b4cf561": 1796900028856,
-    "cbe725ab8afe": 1796900028856,
-    "e56a9aa53e99": 1796900028856,
-    "3286c91558d0": 1796900028856,
-    "0bb39d2a901d": 1796900028856,
-    "43ac57137254": 1796900028856,
-    "ded1acf4a8e5": 1796900028856,
-    "284a9eaee209": 1796900028856,
-    "73ee9040db46": 1796900028856,
-    "e0b74ecb3160": 1796900028856,
-    "e2cd81c2ed06": 1796900028856,
-    "084f86358c5a": 1796900028856,
-    "76709caf9430": 1796900028856,
     "bf1e203f1b57": 1796959192524,
     "ec84f46bb570": 1796959192524,
     "b51e3c1e682b": 1796959192524,
@@ -1466,7 +1446,32 @@
     "082116c3a43d": 1798106907241,
     "5060d8e1fd3d": 1798106907241,
     "2d04cf3d0a79": 1798106907241,
-    "ffb0071773df": 1798106907241
+    "ffb0071773df": 1798106907241,
+    "1e4b7cd824ff": 1798122066396,
+    "4e833754f677": 1798122066396,
+    "be1600d038d9": 1798122066396,
+    "181acf52edce": 1798122066396,
+    "d56707a0a7ae": 1798122066396,
+    "8f30657469a6": 1798122066396,
+    "4307ad89eb38": 1798122066396,
+    "ac8cfc581aca": 1798122066396,
+    "f0b1c54d224f": 1798122066396,
+    "d9e47d0570d6": 1798122066396,
+    "7e0e2ef45294": 1798122066396,
+    "f17552e74673": 1798122066396,
+    "82b3d87ee0fa": 1798122066396,
+    "6904c8885659": 1798122066396,
+    "ca19cc47552b": 1798122066396,
+    "a8262598b75b": 1798122066396,
+    "7964245bc346": 1798122066396,
+    "4d99d60b88cd": 1798122066396,
+    "7e0b83a9f1f5": 1798122066396,
+    "68b2f581d8c1": 1798122066396,
+    "eb43599a4834": 1798122066396,
+    "266fc64fa415": 1798122066396,
+    "1e4ed47d8e40": 1798122066396,
+    "05bd9bfc8db3": 1798122066396,
+    "55c429bd1b52": 1798122066396
   },
   "pending": {},
   "sourceStatus": {
@@ -1478,12 +1483,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-24T10:08:16.682Z",
+      "at": "2026-12-24T14:20:50.191Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-24T10:08:17.127Z",
+      "at": "2026-12-24T14:20:51.535Z",
       "items": 3
     },
     "civilprotection": {
@@ -1494,27 +1499,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-24T10:08:18.453Z",
-      "items": 0
+      "at": "2026-12-24T14:20:53.241Z",
+      "items": 20
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-24T10:08:18.665Z",
+      "at": "2026-12-24T14:20:53.660Z",
       "items": 6
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-24T10:08:19.735Z",
+      "at": "2026-12-24T14:20:55.243Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-24T10:08:20.464Z",
-      "items": 0
+      "at": "2026-12-24T14:20:56.124Z",
+      "items": 1
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-24T10:08:20.978Z",
+      "at": "2026-12-24T14:20:56.724Z",
       "items": 10
     },
     "toi-greece": {
@@ -1525,23 +1530,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-24T10:08:21.567Z",
+      "at": "2026-12-24T14:20:57.431Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-24T10:08:21.899Z",
+      "at": "2026-12-24T14:20:57.590Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-24T10:08:22.361Z",
-      "items": 3
+      "at": "2026-12-24T14:20:58.853Z",
+      "items": 1
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-24T10:08:22.744Z",
-      "items": 0
+      "at": "2026-12-24T14:20:59.058Z",
+      "items": 5
     },
     "ynet-greece": {
       "ok": true,
@@ -1550,12 +1555,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-24T10:08:17.614Z",
+      "at": "2026-12-24T14:20:51.910Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-24T10:08:23.208Z",
+      "at": "2026-12-24T14:20:59.676Z",
       "items": 0
     },
     "hcg": {
@@ -1566,33 +1571,33 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-24T10:08:24.506Z",
+      "at": "2026-12-24T14:21:01.676Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-24T10:08:24.766Z",
-      "items": 3
+      "at": "2026-12-24T14:21:01.971Z",
+      "items": 4
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-24T10:08:24.941Z",
+      "at": "2026-12-24T14:21:02.164Z",
       "items": 6
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-24T10:08:25.232Z",
-      "items": 7
+      "at": "2026-12-24T14:21:02.445Z",
+      "items": 8
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-24T10:08:25.588Z",
-      "items": 8
+      "at": "2026-12-24T14:21:02.792Z",
+      "items": 3
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-24T10:08:25.988Z",
-      "items": 8
+      "at": "2026-12-24T14:21:03.199Z",
+      "items": 7
     }
   },
   "tgOffset": 829774786,
@@ -1949,21 +1954,40 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-24T10:08:27.241Z",
-    "considered": 11,
+    "at": "2026-12-24T14:21:06.396Z",
+    "considered": 30,
     "picked": 0,
     "items": [
-      "· gct | Vietjet Australia Receives First Boeing 737-8 in Brisbane Ahead of 2027 Launch",
-      "· ingr | Περισσότερα ακίνητα βγαίνουν «στο σφυρί», μικρότερο ενδιαφέρον από τους αγοραστές (Γραφήμα",
-      "· minfin | Κοινή Ανακοίνωση Τύπου Υπουργείων Εθνικής Οικονομίας και Οικονομικών, Περιβάλλοντος και Εν",
-      "· gct | Greece Appoints Athanasios Balafas as New Fire Service Chief",
-      "· ingr | Ακίνητα: «Χρυσάφι» το τετραγωνικό στις Άλπεις – Πού αγγίζει τα 123.700 ευρώ ανά τετραγωνικ",
-      "· gn-iefimerida | 1.300 μόνιμες προσλήψεις σε τρένα, συγκοινωνίες και αεροδρόμια το 2027 - iefimerida.gr",
-      "· gct | Greece Seeks EU-Wide Crackdown on Anonymous Social Media Accounts in 2027",
-      "· gct | Greece Moves Disaster Housing Aid Online as Paper Files End",
-      "· gn-civilprotection | Πρόσκληση εκδήλωσης ενδιαφέροντος για την επιλογή δύο (2) εμπειρογνωμόνων στην Επιτροπή Ετ",
-      "· gn-kathimerini | Ακυρώσεις πτήσεων και καθυστερήσεις στη Ρόδο – Προβλήματα και στα ακτοπλοϊκά δρομολόγια - ",
-      "· gn-kathimerini | Πέραμα: Πυρκαγιά σε πλοίο εντός ναυπηγείου - kathimerini"
+      "· naftemporiki | Χριστουγεννιάτικη «φορολοταρία»: Από 100.000 ευρώ σε 12 τυχερούς – Δείτε αν κερδίσατε",
+      "· naftemporiki | Η Βηθλεέμ γιορτάζει τα Χριστούγεννα με την ελπίδα καλύτερων ημερών έπειτα από 1 χρόνο πολέ",
+      "· naftemporiki | Ισραήλ: Υψηλές θερμοκρασίες-ρεκόρ στα τέλη Δεκεμβρίου",
+      "· naftemporiki | Πώς διαβάζει ο τουρκικός τύπος τις αναφορές Άιζενκοτ σε Τουρκία, παρουσία Τραμπ",
+      "· gct | Australian Mainland Could See First White Christmas Since 2006",
+      "· meteoalarm | Orange Rain Warning issued for Greece - Dodekanisa Islands",
+      "· gn-pm | Κάλαντα των Χριστουγέννων στον Πρωθυπουργό Κυριάκο Μητσοτάκη - πρωθυπουργος",
+      "· gct | Mitsotakis Jokes Sakkari Has Started Dance Lessons Ahead of Wedding",
+      "· gct | Merry Christmas & a Brighter 2027 to Everyone",
+      "· meteoalarm | Orange Thunderstorm Warning issued for Greece - Dodekanisa Islands",
+      "· naftemporiki | Φέτα made in USA με υπογραφή Τραμπ",
+      "· ktg | Track SANTA tour on Christmas Eve 2026 (Live via NORAD)",
+      "· meteoalarm | Orange Rain Warning issued for Greece - Attiki",
+      "· meteoalarm | Orange Rain Warning issued for Greece - Kyklades",
+      "· meteoalarm | Orange Rain Warning issued for Greece - East Peloponnisos",
+      "· meteoalarm | Orange Rain Warning issued for Greece - East Sterea & Evvoia",
+      "· gct | Turkey Says It Has Begun Relinquishing Russian S-400 Systems",
+      "· meteoalarm | Orange Thunderstorm Warning issued for Greece - Attiki",
+      "· meteoalarm | Orange Thunderstorm Warning issued for Greece - Kyklades",
+      "· meteoalarm | Orange Thunderstorm Warning issued for Greece - East Peloponnisos",
+      "· meteoalarm | Orange Thunderstorm Warning issued for Greece - East Sterea & Evvoia",
+      "· ert | Μικρές και μεγάλες νίκες που γεννούν ελπίδα για τον πλανήτη",
+      "· gct | Mitsotakis Hears First Christmas Carols at Maximos Mansion",
+      "· gn-iefimerida | Επιμένει η κακοκαιρία με βροχές και καταιγίδες -Αυτοκίνητα «βούλιαξαν» στη Μάνδρα, δείτε β",
+      "· gct | Piraeus Bank Study Puts Greece Two Notches Above Moody’s Rating",
+      "· gn-hcg | Αίτηση εξαίρεσης για τη χρήση του πλοίου “EAS” (ΙΜΟ 7403146) σημαίας Κύπρου - ΛΣ-ΕΛΑΚΤ",
+      "· gn-hcg | Αίτηση παράτασης εξαίρεσης για τη χρήση των πλοίων “RAMFORM TETHYS” (ΙΜΟ 9676888) σημαίας ",
+      "· gct | Greece Plans €12 Million Protective Shell for Amyntaio Roman Villa",
+      "· gn-iefimerida | Χριστούγεννα με κακοκαιρία σε 40 πολιτείες στις ΗΠΑ: Χιονοθύελλες, πλημμύρες, χάος στα αερ",
+      "· gn-kathimerini | Συμφωνία Μπέρναμ και Αϊζενκοτ για βελτίωση στις σχέσεις Βρετανίας – Ισραήλ - kathimerini"
     ]
   },
   "evergreenDone": [
