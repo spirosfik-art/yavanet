@@ -1533,7 +1533,19 @@
     "f28feb09110b": 1798152378798,
     "f0c810f9b970": 1798152378798,
     "219d52057933": 1798152378798,
-    "3b4c7e22d065": 1798152378798
+    "3b4c7e22d065": 1798152378798,
+    "d7d152c7f8ab": 1798157303055,
+    "21f800cd009a": 1798157303055,
+    "d2b7643f4169": 1798157303055,
+    "f881e1c23be8": 1798157303055,
+    "ed550bf980e9": 1798157303055,
+    "db14b0f702c2": 1798157303055,
+    "633ffa53a341": 1798157303055,
+    "77def5bdf8a7": 1798157303055,
+    "713710e1b64b": 1798157303055,
+    "bfe20b69bfa5": 1798157303055,
+    "0889eab1d41d": 1798157303055,
+    "f4ed119a0631": 1798157303055
   },
   "pending": {
     "e5005a": {
@@ -1750,12 +1762,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-24T22:46:03.882Z",
+      "at": "2026-12-25T00:08:09.760Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-24T22:46:04.548Z",
+      "at": "2026-12-25T00:08:10.490Z",
       "items": 3
     },
     "civilprotection": {
@@ -1766,27 +1778,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-24T22:46:06.263Z",
+      "at": "2026-12-25T00:08:12.558Z",
       "items": 20
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-24T22:46:06.671Z",
+      "at": "2026-12-25T00:08:12.997Z",
       "items": 5
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-24T22:46:10.938Z",
+      "at": "2026-12-25T00:08:14.136Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-24T22:46:11.696Z",
-      "items": 5
+      "at": "2026-12-25T00:08:15.008Z",
+      "items": 3
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-24T22:46:12.229Z",
+      "at": "2026-12-25T00:08:16.369Z",
       "items": 10
     },
     "toi-greece": {
@@ -1797,22 +1809,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-24T22:46:12.905Z",
+      "at": "2026-12-25T00:08:17.048Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-24T22:46:13.280Z",
+      "at": "2026-12-25T00:08:17.196Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-24T22:46:13.743Z",
-      "items": 7
+      "at": "2026-12-25T00:08:17.432Z",
+      "items": 8
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-24T22:46:13.934Z",
+      "at": "2026-12-25T00:08:17.907Z",
       "items": 5
     },
     "ynet-greece": {
@@ -1822,12 +1834,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-24T22:46:05.212Z",
+      "at": "2026-12-25T00:08:11.419Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-24T22:46:14.590Z",
+      "at": "2026-12-25T00:08:19.265Z",
       "items": 0
     },
     "hcg": {
@@ -1838,33 +1850,33 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-24T22:46:16.028Z",
+      "at": "2026-12-25T00:08:20.681Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-24T22:46:16.265Z",
+      "at": "2026-12-25T00:08:20.927Z",
       "items": 5
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-24T22:46:16.446Z",
+      "at": "2026-12-25T00:08:21.119Z",
       "items": 4
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-24T22:46:16.720Z",
+      "at": "2026-12-25T00:08:21.371Z",
       "items": 7
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-24T22:46:17.065Z",
-      "items": 7
+      "at": "2026-12-25T00:08:21.721Z",
+      "items": 8
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-24T22:46:17.442Z",
-      "items": 9
+      "at": "2026-12-25T00:08:22.169Z",
+      "items": 10
     }
   },
   "tgOffset": 829774786,
@@ -2193,33 +2205,22 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-24T22:46:18.798Z",
-    "considered": 23,
-    "picked": 3,
+    "at": "2026-12-25T00:08:23.055Z",
+    "considered": 12,
+    "picked": 0,
     "items": [
-      "· gct | Crete Christmas Blackout Disrupts Heraklion and Chania Homes",
-      "· gct | Foreign Buyers Account for Seven in Ten Property Sales in Paphos",
-      "· ingr | Τουρκία: Σχεδόν 800 άνθρωποι σε προσωρινά καταλύματα μετά τους σεισμούς στην επαρχία Βαν",
-      "· naftemporiki | Ασπρόπυργος: Υπό έλεγχο η φωτιά στις αποθήκες εταιρείας logistics – Στο «παρά πέντε» είχαν",
-      "· gct | Kavala Venue Rania Announces Holiday Live Music Programme",
-      "· ingr | Υπό έλεγχο η φωτιά στην εταιρεία logistics στον Ασπρόπυργο – Συνεχίζεται το έργο της κατάσ",
-      "✓ gn-kathimerini | Χριστουγεννιάτικη κακοκαιρία με βροχές και καταιγίδες – Ο καιρός στην Αττική - kathimerini",
-      "· gct | George Michael Remembered 10 Years After His Christmas Day Death",
-      "· ktg | Merry Christmas, everyone with joy!",
-      "· gct | Tanweer to Make Pantelis Pantelidis Biopic for 2028 Release",
-      "· ert | Υπό έλεγχο η φωτιά στην εταιρεία logistics στον Ασπρόπυργο – Τοξικό νέφος «έπνιξε» τη Δυτι",
-      "✓ gct | Nikos Dendias Holds First Defence Talks With Israeli Minister Avigdor Lieberman",
-      "· ingr | Χριστούγεννα με χιονοπτώσεις, καταιγίδες και χαλαζοπτώσεις – Ποιες περιοχές θα επηρεαστούν",
-      "· gct | Chevron and HELLENiQ ENERGY Complete Seismic Surveys at Greece’s A2 Block",
-      "· gct | Greek Venture Capital Backs AI Robotics Startups Including Alicia Bots",
-      "✓ gct | DIAS Cyberattack Leaks Customer Data Across Greece’s Interbank System",
-      "· gct | AADE Tax Lottery Awards €100,000 Each to 12 Winners",
-      "· ingr | Πώς καθορίζεται το ύψος και οι αυξήσεις των ενοικίων στην Ευρώπη – Χαρτογράφηση ανά χώρα, ",
-      "· naftemporiki | Κακοκαιρία στην Αττική: Διακοπές κυκλοφορίας σε Μάνδρα, Αγία Παρασκευή, Κερατέα και Κορωπί",
-      "· gn-kathimerini | Ερντογάν: Πρώτη πτήση του KAAN στην «ουράνια πατρίδα» μας – Ο αιώνας της Τουρκίας θα συνεχ",
-      "· gn-iefimerida | Απόκοσμες εικόνες από τη φωτιά σε αποθήκη logistics στον Ασπρόπυργο, πυκνός καπνός στην πε",
-      "· gn-iefimerida | Αποθέωση από τη Handelsblatt: «Το φορολογικό θαύμα της Ελλάδας και τι μπορεί να μάθει η Γε",
-      "· gn-kathimerini | Παράταση πληρωμής φορολογικών οφειλών για τους πληγέντες από τις πλημμύρες Οκτωβρίου – Νοε"
+      "· gct | Vasilis Karras Remembered Three Years After His Death",
+      "· gct | Romanos IV Diogenes Made a Last Stand at the Battle of Manzikert",
+      "· gct | How Greeks Celebrate New Year’s Eve, From Vasilopita to Bouzoukia",
+      "· ingr | Λιβύη: Επαναλειτουργεί το διεθνές αεροδρόμιο της Τρίπολης που είχε καταστραφεί από μάχες τ",
+      "· gct | “Don’t Be Alone. It’s Christmas!” A Moving Greek Story from Argentina",
+      "· ingr | Οι Νασράλα και Χαμενεΐ δεν είχαν γνώση της 7ης Οκτωβρίου λέει ο πρώην επικεφαλής της Μοσάν",
+      "· gct | Orthodox Christians Celebrate the Nativity of Christ on Christmas Day",
+      "· gct | Orthodox Christians Celebrate 12 Days of Christmas Until Theophany",
+      "· gct | Merry Christmas from Greek City Times!",
+      "· gn-iefimerida | Υπό έλεγχο η φωτιά σε αποθήκη εταιρείας logistics στον Ασπρόπυργο -Συνεχίζεται η μάχη της ",
+      "· gn-kathimerini | Τραμπ για μικροτσίπ: Θα υπογράψω το νομοσχέδιο, παρά τα προβλήματα που μπορεί να προκαλέσε",
+      "· gn-iefimerida | Αποθέωση από την Handelsblatt: «Το φορολογικό θαύμα της Ελλάδας και τι μπορεί να μάθει η Γ"
     ]
   },
   "evergreenDone": [
