@@ -1540,7 +1540,9 @@
     "3362dfab27db": 1798278362548,
     "e17d2512ff6a": 1798278362548,
     "dcaa83eb11d0": 1798278362548,
-    "9cb9f2835988": 1798278362548
+    "9cb9f2835988": 1798278362548,
+    "4ffcedd34629": 1798278575728,
+    "7667bc94bfa0": 1798278575728
   },
   "pending": {},
   "sourceStatus": {
@@ -1552,12 +1554,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-26T09:45:50.905Z",
+      "at": "2026-12-26T09:49:27.237Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-26T09:45:51.444Z",
+      "at": "2026-12-26T09:49:27.689Z",
       "items": 3
     },
     "civilprotection": {
@@ -1568,27 +1570,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-26T09:45:53.159Z",
+      "at": "2026-12-26T09:49:28.931Z",
       "items": 9
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-26T09:45:53.503Z",
+      "at": "2026-12-26T09:49:29.130Z",
       "items": 4
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-26T09:45:54.460Z",
+      "at": "2026-12-26T09:49:29.891Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-26T09:45:54.965Z",
+      "at": "2026-12-26T09:49:30.496Z",
       "items": 1
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-26T09:45:55.730Z",
+      "at": "2026-12-26T09:49:31.098Z",
       "items": 10
     },
     "toi-greece": {
@@ -1599,22 +1601,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-26T09:45:56.242Z",
+      "at": "2026-12-26T09:49:31.600Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-26T09:45:56.284Z",
+      "at": "2026-12-26T09:49:31.674Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-26T09:45:56.471Z",
+      "at": "2026-12-26T09:49:31.837Z",
       "items": 5
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-26T09:45:56.613Z",
+      "at": "2026-12-26T09:49:31.988Z",
       "items": 6
     },
     "ynet-greece": {
@@ -1624,12 +1626,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-26T09:45:52.051Z",
+      "at": "2026-12-26T09:49:27.915Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-26T09:45:57.119Z",
+      "at": "2026-12-26T09:49:32.427Z",
       "items": 0
     },
     "hcg": {
@@ -1640,40 +1642,39 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-26T09:45:58.365Z",
+      "at": "2026-12-26T09:49:33.652Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-26T09:45:58.561Z",
+      "at": "2026-12-26T09:49:33.835Z",
       "items": 2
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-26T09:45:58.737Z",
+      "at": "2026-12-26T09:49:33.989Z",
       "items": 3
     },
     "gn-hcg": {
-      "ok": false,
-      "at": "2026-12-26T09:45:59.212Z",
-      "error": "HTTP 429",
-      "fails": 1
+      "ok": true,
+      "at": "2026-12-26T09:49:34.227Z",
+      "items": 7
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-26T09:45:59.495Z",
+      "at": "2026-12-26T09:49:34.519Z",
       "items": 2
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-26T09:45:59.925Z",
+      "at": "2026-12-26T09:49:34.861Z",
       "items": 4
     }
   },
   "tgOffset": 829774786,
   "today": {
     "date": "2026-12-26",
-    "count": 4,
+    "count": 5,
     "published": [
       {
         "slug": "greece-flu-covid-december-2026",
@@ -1704,6 +1705,12 @@
         "title": "Greece faces pressure over EU Entry/Exit System delays",
         "at": "2026-12-26T11:45:48+02:00",
         "section": "israelis"
+      },
+      {
+        "slug": "athens-public-transport-holiday-schedule",
+        "title": "Athens Public Transport: Special Holiday Schedule",
+        "at": "2026-12-26T11:49:52+02:00",
+        "section": "travel"
       }
     ],
     "rejected": [
@@ -2031,36 +2038,12 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-26T09:46:02.548Z",
-    "considered": 26,
-    "picked": 3,
+    "at": "2026-12-26T09:49:35.728Z",
+    "considered": 2,
+    "picked": 1,
     "items": [
-      "· naftemporiki | ΕΛ.Α.Σ.: Η φέτα «made in USA» απειλεί τους Έλληνες παραγωγούς – Αιχμές για τη «λευκή επιτα",
-      "✓ ingr | Έκτακτο δελτίο της ΕΜΥ: Πορτοκαλί προειδοποίηση για καταιγίδες – Ποιες περιοχές θα χτυπήσε",
-      "· naftemporiki | Έκτακτο δελτίο καιρού: Έρχονται ισχυρές βροχές και καταιγίδες – Πού θα «χτυπήσει» η κακοκα",
-      "· naftemporiki | Σερβία: Στις κάλπες με 20 νεκρούς από την έκρηξη και ανοιχτό το ερώτημα της ρωσικής εμπλοκ",
       "✓ ingr | ΜΜΜ: Πώς θα κινηθούν σήμερα και μέχρι τα Φώτα – Οι γραμμές με 24ωρη λειτουργία",
-      "· gct | Georgiadis Urges Masks as Flu and COVID Fill Greek Hospitals",
-      "· naftemporiki | Η Κίνα κυνηγά τους πλούσιους σε όλο τον κόσμο – Στα 300 δισ. δολάρια ο φορολογικός «θησαυρ",
-      "· ingr | Σφοδρή κακοκαιρία στην Εύβοια: Υπερχείλιση ποταμών και διακοπή κυκλοφορίας – Κομμένο στα δ",
-      "· ingr | Ακίνητα: «Παγώνουν» οι Ζώνες Υποδοχής Συντελεστή εν όψει εκλογών προς αποφυγή νέου μετώπου",
-      "· gn-iefimerida | Η κακοκαιρία «χτυπάει» την Εύβοια: Υπερχείλισαν ποτάμια, κόπηκε στα δύο το νησί [εικόνες &",
-      "· ingr | Ευρώπη: Η ακρίβεια τσακίζει τα νοικοκυριά και φέρνει το μεγάλο δίλημμα – Φόρος στους υπερπ",
-      "· naftemporiki | ΗΠΑ: Χιλιάδες νοικοκυριά χωρίς ρεύμα μετά από σφοδρές καταιγίδες – Ακυρώθηκαν εκατοντάδες ",
-      "· gn-kathimerini | Βραζιλία: Τουλάχιστον 14 νεκροί από πυρκαγιά σε οίκο ευγηρίας - kathimerini",
-      "· gn-iefimerida | Κακοκαιρία στις ΗΠΑ: Χιλιάδες νοικοκυριά χωρίς ρεύμα μετά τις καταιγίδες της παραμονής των",
-      "· naftemporiki | Βραζιλία: Πυρκαγιά σε οίκο ευγηρίας – Τουλάχιστον 14 νεκροί",
-      "· gn-iefimerida | Βενεζουέλα: Μελέτη κάνει λόγο για 34.800 νεκρούς στους σεισμούς του Ιουνίου - iefimerida.g",
-      "· gct | Preveza Boy, 13, Paints Icons Gifted to Bishops and Patriarch",
-      "· ert | ΗΠΑ: Διακοπές ρεύματος και εκατοντάδες ακυρώσεις πτήσεων λόγω της σφοδρής κακοκαιρίας",
-      "· gct | Freighter Rescues 65 Migrants Southeast of Ierapetra and Recovers Unresponsive Man",
-      "· gct | Greece Weighs Stronger Naval Presence South of Crete as Migrant Arrivals Rise",
-      "· gct | Greece Rolls Out €4 Billion 2027 Wage, Pension and Tax Relief Calendar",
-      "· gct | Xtapodi Xidato: Classic Greek Pickled Octopus in Vinegar and Olive Oil",
-      "· gct | Is Your Diet Helping or Harming Your Mood?",
-      "· gct | Relocation Payments Reach €1M as 5,100 Eye Rural Greece",
-      "✓ gct | My Home III Opens €230,000 Loans for 15,000 Greek Buyers",
-      "· gct | Pitarakia Milou: Crispy Greek Cheese Pies From Milos With Feta and Mint"
+      "· gct | My Home III Opens €230,000 Loans for 15,000 Greek Buyers"
     ]
   },
   "evergreenDone": [
