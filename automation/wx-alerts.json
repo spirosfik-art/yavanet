@@ -189,9 +189,11 @@
     "sent": 1
   },
   "weather-forecast-greece-christmas-weekend": {
-    "level": "none",
-    "at": "2026-12-25T05:52:36.065Z",
-    "regions": [],
-    "sent": 1
+    "level": "red",
+    "at": "2026-12-26T19:49:38.132Z",
+    "regions": [
+      "crete"
+    ],
+    "sent": 2
   }
 }
