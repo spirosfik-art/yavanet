@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:32:42+02:00",
+  "updated": "2026-12-26T12:59:21+02:00",
   "source": {
     "name": "Aviasales",
     "url": "https://www.aviasales.com"
@@ -9,12 +9,12 @@
       "dest": "ATH",
       "he": "אתונה",
       "en": "Athens",
-      "price": 91,
+      "price": 106,
       "depart": "2027-01-12",
       "ret": "2027-01-19",
       "airline": "Wizz Air",
       "transfers": 0,
-      "link": "https://www.aviasales.com/search/TLV1201ATH19011?t=W417997582001799766600000140TLVATH18003522001800359700000125ATHTLV_f3e76a210e8eefdee1a18a54a19a189b_8030&search_date=25122026&expected_price_uuid=01a2abfe-7db2-8030-ad3f-4bdb65dadbbd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BSSAnsvJc_nnEV2ey15bCA&expected_price_source=share&expected_price_currency=eur&expected_price=91&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV1201ATH19011?t=W417997582001799766600000140TLVATH18003522001800359700000125ATHTLV_f3e76a210e8eefdee1a18a54a19a189b_9262&search_date=26122026&expected_price_uuid=01a2b127-105a-8030-681b-854d206ace70&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BSSAnsvJc_nnEV2ey15bCA&expected_price_source=share&expected_price_currency=eur&expected_price=106&marker=782936"
     },
     {
       "dest": "SKG",
@@ -48,6 +48,17 @@
       "airline": "Wizz Air",
       "transfers": 2,
       "link": "https://www.aviasales.com/search/TLV1201RHO19011?t=W417997582001799787600000490TLVATHRHO18003948001800446100000855RHOATHTLV_a0688c595bc1989ac3bd9114087a609e_20992&search_date=24122026&expected_price_uuid=01a2a810-9074-8040-a06e-f4ba6d6310f3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FM50NawB91DC0zoTZiVELg&expected_price_source=share&expected_price_currency=eur&expected_price=239&marker=782936"
+    },
+    {
+      "dest": "CFU",
+      "he": "קורפו",
+      "en": "Corfu",
+      "price": 245,
+      "depart": "2027-01-13",
+      "ret": "2027-01-17",
+      "airline": "Sky Express",
+      "transfers": 2,
+      "link": "https://www.aviasales.com/search/TLV1301CFU17011?t=GQ17998830001799913000000500TLVATHCFU18002202001800271200000850CFUATHTLV_98b0cc2ad3c5b35f74758653d7af3892_21471&search_date=26122026&expected_price_uuid=01a2b1be-d147-8030-2b8a-8ccda56bcaa3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wDsuat8oBZCceUIqy-P6Ig&expected_price_source=share&expected_price_currency=eur&expected_price=245&marker=782936"
     },
     {
       "dest": "JTR",
