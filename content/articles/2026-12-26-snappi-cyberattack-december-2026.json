@@ -1,0 +1,56 @@
+{
+  "slug": "snappi-cyberattack-december-2026",
+  "section": "israelis",
+  "publishedAt": "2026-12-26T11:45:10+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": "Athens",
+  "sources": [
+    {
+      "name": "Greek City Times",
+      "url": "https://greekcitytimes.com/2026/12/26/snappi-cyberattack/"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/7821762/pexels-photo-7821762.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Close-up of a smartphone displaying a bank alert notification on a wooden table.",
+    "credit": "Photo: RDNE Stock project / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/an-alert-message-on-a-cellphone-7821762/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "מתקפת סייבר ביוון: פרטי כ-20 אלף לקוחות בנק סנאפי נחשפו",
+    "dek": "בנק הדיגיטל סנאפי הודיע כי מתקפת סייבר שהתרחשה ב-24 בדצמבר חשפה פרטים אישיים של 20,737 לקוחות. כספי הלקוחות לא נפגעו והשירותים פועלים כרגיל.",
+    "tldr": [
+      "מתקפת סייבר בבנק הדיגיטל סנאפי ביוון ב-24 בדצמבר.",
+      "נחשפו פרטים אישיים של 20,737 לקוחות, כולל מספרי AFM וכתובות.",
+      "הבנק אישר כי כספי הלקוחות בטוחים והפעילות נמשכת כרגיל."
+    ],
+    "means": "ללקוחות הבנק ביוון, כולל תושבים וישראלים המחזיקים בחשבון, מומלץ לעקוב אחר הודעות חשודות ולוודא את אבטחת החשבון.",
+    "body": "בנק הדיגיטל סנאפי (Snappi) דיווח על מתקפת סייבר שהתרחשה ב-24 בדצמבר, אשר במהלכת נחשפו פרטים אישיים של 20,737 לקוחות ביוון. בהודעה רשמית שפרסם הבנק ב-25 בדצמבר צוין כי הנתונים שנחשפו עשויים לכלול שמות מלאים, מספרי זיהוי מס (AFM), פרטי התקשרות, כתובות מגורים ותאריכי לידה. בחלק מהמקרים נחשפו גם פרטי חשבונות, עסקאות, הלוואות או כרטיסים, ומספרי תעודות זהות או דרכונים. הבנק הדגיש כי התוקפים לא השיגו סיסמאות, קודי PIN או מספרי כרטיס מלאים לקריאה. עוד נמסר כי כספי הלקוחות נותרו בטוחים, לא נמצאה השפעה על יתרות החשבונות, וכל שירותי הבנקים ממשיכים לפעול כרגיל. הרשויות הרלוונטיות והלקוחות שנפגעו עודכנו על האירוע, והבנק ממליץ לציבור לגלות ערנות מפני פניות חשודות."
+  },
+  "en": {
+    "title": "Greece Cyberattack: Snappi Data Breach Exposes Customer Info",
+    "dek": "Digital lender Snappi disclosed a cyberattack on 24 December that may have exposed personal data belonging to 20,737 customers in Greece. Customer funds remain safe.",
+    "tldr": [
+      "Snappi digital bank suffered a cyberattack on 24 December.",
+      "Personal data of 20,737 customers, including AFM numbers, was exposed.",
+      "The bank confirmed customer funds are safe and operations continue normally."
+    ],
+    "means": "Account holders in Greece should remain vigilant against suspicious communications following the security incident.",
+    "body": "Digital lender Snappi disclosed a cyberattack that occurred on 24 December, potentially exposing personal data belonging to 20,737 customers in Greece. In an official announcement, the bank stated that exposed records varied by customer and may include full names, tax identification numbers known as AFM, contact details, home addresses, dates of birth, and transaction or card details. Passwords, PINs, and full card numbers were not obtained by the attackers. Snappi confirmed that customer funds remain safe, all accounts are fully accessible, and banking services continue to operate normally. Both affected account holders and regulatory authorities have been notified, while independent cybersecurity experts investigate the incident."
+  },
+  "meta": {
+    "itemId": "223ab913b2d1",
+    "imageQuery": "digital banking security Athens Greece",
+    "sourceHash": "55d1338f982d",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-26T09:45:10.547Z",
+    "official": false
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "greece-ees-system-delays",
+  "section": "israelis",
+  "publishedAt": "2026-12-26T11:45:48+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": "Greece",
+  "sources": [
+    {
+      "name": "Greek City Times",
+      "url": "https://greekcitytimes.com/2026/12/26/greece-eu-entry-exit-system-delays-brunner/"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/12940671/pexels-photo-12940671.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Spacious airport terminal interior with passengers seated and walking, showcasing modern design and large windows.",
+    "credit": "Photo: Atlantic Ambience / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/people-waiting-inside-airport-terminal-12940671/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "עיכובים ביישום מערכת הכניסה והיציאה של האיחוד האירופי ביוון",
+    "dek": "הנציבות האירופית קוראת ליוון להשלים את הטמעת מערכת ה-EES. מה זה אומר עבור ישראלים הטסים לאירופה?",
+    "tldr": [
+      "האיחוד האירופי דורש מיוון להשלים את יישום מערכת ה-EES.",
+      "המערכת מחליפה את חתימות הדרכון ברישום ביומטרי דיגיטלי.",
+      "ישראלים בעלי דרכון ישראלי נדרשים לעבור רישום ביומטרי בכניסה."
+    ],
+    "means": "חשוב לישראלים לדעת כי תהליכי הכניסה לאיחוד האירופי משתנים. למרות העיכובים ביישום המלא ביוון, מומלץ להיערך לזמני המתנה ארוכים יותר בביקורת הגבולות בשדות התעופה.",
+    "body": "הנציבות האירופית הציבה את יוון, לצד צרפת ואיטליה, ברשימת המדינות שטרם השלימו את הטמעת מערכת הכניסה והיציאה החדשה של האיחוד האירופי (EES). המערכת נועדה להחליף את החתמת הדרכונים המסורתית ברישום דיגיטלי הכולל טביעות אצבע וסריקת פנים עבור אזרחים שאינם תושבי האיחוד. נציב ההגירה של האיחוד האירופי הבהיר כי תקופת העיכובים הסתיימה. בעוד שחברות תעופה ושדות תעופה ברחבי אירופה מדווחים על עומסים וזמני המתנה ממושכים בעקבות הפעלת המערכת, יוון ממשיכה בתהליכי ההטמעה. עבור ישראלים הנוסעים ליוון, המשמעות היא צורך בהיערכות לבידוק ביומטרי בכניסה לשטח שנגן. מומלץ להתעדכן בהנחיות העדכניות של רשות שדות התעופה ביוון לפני הטיסה, שכן ייתכנו שינויים בזמני ההמתנה בביקורת הגבולות."
+  },
+  "en": {
+    "title": "Greece faces pressure over EU Entry/Exit System delays",
+    "dek": "EU officials urge Greece to finalize the EES rollout. What travelers need to know about the new biometric checks.",
+    "tldr": [
+      "The EU has called on Greece to complete the EES implementation.",
+      "The system replaces passport stamps with digital biometric records.",
+      "Travelers should prepare for potential border processing delays."
+    ],
+    "means": "This matters to Israelis traveling to Greece as the transition to digital biometric border checks may impact processing times at airports and ports.",
+    "body": "The European Commission has identified Greece, France, and Italy as countries that have not yet fully implemented the EU Entry/Exit System (EES). This system replaces traditional passport stamps with electronic records, requiring non-EU nationals to provide fingerprints and facial images upon their first entry into the Schengen area. EU Migration Commissioner Magnus Brunner stated that the time for delays regarding the system's rollout has concluded. While airlines and airport operators across Europe have raised concerns about long queues and processing times, Greece continues to work toward full compliance. Travelers entering Greece from non-EU countries, including Israel, should be aware of these requirements and prepare for potential additional time at border control points. It is recommended to monitor official airport updates for any changes in processing procedures."
+  },
+  "meta": {
+    "itemId": "334b6597efb7",
+    "imageQuery": "Athens International Airport terminal",
+    "sourceHash": "5bb15ea2987c",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-26T09:45:49.170Z",
+    "official": false
+  }
+}

@@ -1516,318 +1516,33 @@
     "d0d84f612b8c": 1798254614252,
     "6deed5c1de4a": 1798254614252,
     "a7f89c9045ff": 1798254614252,
-    "e21eb7223b0c": 1798254614252
+    "e21eb7223b0c": 1798254614252,
+    "1a0f811c0371": 1798278362548,
+    "5d3244a96ae2": 1798278362548,
+    "b90477851340": 1798278362548,
+    "c5b459f8f24f": 1798278362548,
+    "efb1bd8f1dfb": 1798278362548,
+    "3cea740fec5f": 1798278362548,
+    "c6ceef252555": 1798278362548,
+    "32c8fd37ea8e": 1798278362548,
+    "92dbbd1e32bc": 1798278362548,
+    "757c949e34bd": 1798278362548,
+    "2a6575a8ea7d": 1798278362548,
+    "a155016f800b": 1798278362548,
+    "1c7d9f64eeb9": 1798278362548,
+    "0128248dafe6": 1798278362548,
+    "dd0b21a3e49e": 1798278362548,
+    "2776bed4e732": 1798278362548,
+    "21d517bb3b59": 1798278362548,
+    "d175570ae56a": 1798278362548,
+    "40eb800d44bf": 1798278362548,
+    "3b11b39c39c0": 1798278362548,
+    "3362dfab27db": 1798278362548,
+    "e17d2512ff6a": 1798278362548,
+    "dcaa83eb11d0": 1798278362548,
+    "9cb9f2835988": 1798278362548
   },
-  "pending": {
-    "313733": {
-      "createdAt": 1798253728164,
-      "item": {
-        "title": "Snappi Cyberattack Exposes Data of 20,737 Greek Bank Customers",
-        "url": "https://greekcitytimes.com/2026/12/26/snappi-cyberattack/",
-        "summary": "Digital bank Snappi says a 24 December cyberattack may have exposed personal details of 20,737 customers in Greece, while funds and services remain safe.\n The post Snappi Cyberattack Exposes Data of 20,737 Greek Bank Customers appeared first on Greek City Times .",
-        "published": "Sat, 26 Dec 2026 02:50:36 +0000",
-        "id": "223ab913b2d1",
-        "sourceId": "gct",
-        "sourceName": "Greek City Times",
-        "official": false,
-        "emergency": false,
-        "sectionHint": "politics",
-        "strike": false
-      },
-      "pick": {
-        "id": "223ab913b2d1",
-        "section": "living",
-        "priority": 6,
-        "sensitive": true,
-        "breaking": false,
-        "reason": "A cyberattack on Greek digital bank Snappi exposes customer data, important for Israeli residents and account holders in Greece.",
-        "item": {
-          "title": "Snappi Cyberattack Exposes Data of 20,737 Greek Bank Customers",
-          "url": "https://greekcitytimes.com/2026/12/26/snappi-cyberattack/",
-          "summary": "Digital bank Snappi says a 24 December cyberattack may have exposed personal details of 20,737 customers in Greece, while funds and services remain safe.\n The post Snappi Cyberattack Exposes Data of 20,737 Greek Bank Customers appeared first on Greek City Times .",
-          "published": "Sat, 26 Dec 2026 02:50:36 +0000",
-          "id": "223ab913b2d1",
-          "sourceId": "gct",
-          "sourceName": "Greek City Times",
-          "official": false,
-          "emergency": false,
-          "sectionHint": "politics",
-          "strike": false
-        }
-      },
-      "draft": {
-        "slug": "snappi-bank-cyberattack-greece-data-breach",
-        "section": "living",
-        "sensitive": true,
-        "breaking": false,
-        "geo": null,
-        "strike": null,
-        "alert": {
-          "he": "עדכון אבטחה ביוון",
-          "en": "Greece security update"
-        },
-        "imageKey": "key",
-        "imageQuery": "digital banking security code",
-        "he": {
-          "title": "מתקפת סייבר על בנק סנאפי ביוון: פרטי אלפי לקוחות נחשפו",
-          "seoTitle": "מתקפת סייבר ביוון: נתוני לקוחות בסנאפי נחשפו\",\n    seoDesc: \"מתקפת סייבר על הבנק הדיגיטלי סנאפי ביוון חשפה פרטים של כ-20 אלף לקוחות. מה נחשף, האם הכספים בטוחים ומה חשוב לבדוק?",
-          "keywords": [
-            "בנק ביוון",
-            "סנאפי יוון",
-            "מתקפת סייבר ביוון",
-            "אבטחת מידע יוון"
-          ],
-          "dek": "מתקפת סייבר בבנק הדיגיטלי סנאפי ביוון בערב חג המולד הביאה לחשיפת פרטים אישיים של יותר מ-20 אלף לקוחות, אך כספי הלקוחות נותרו מאובטחים.",
-          "tldr": [
-            "מתקפת סייבר התרחשה בבנק סנאפי ב-24 בדצמבר.",
-            "נחשפו פרטים אישיים ומספרי מס (AFM) של 20,737 לקוחות.",
-            "הבנק מדווח כי כספי הלקוחות והפעילות השוטפת לא נפגעו."
-          ],
-          "means": "אם יש לכם חשבון או קשר פיננסי עם גופים פיננסיים ביוון, זה הזמן להישאר ערניים מפני הודעות חשודות. זכרו כי בנקים כמו סנאפי לעולם אינם מבקשים סיסמאות, קודי PIN או קוד חד-פעמי (OTP) בהודעות.",
-          "body": "## מה קרה במתקפת הסייבר על סנאפי?\n\nבנק סנאפי (Snappi) הדיגיטלי ביוון פרסם הודעה רשמית המעדכנת על אירוע אבטחת מידע שהתרחש ב-24 בדצמבר. לפי ממצאים ראשוניים של בדיקת האירוע, מתקפת סייבר עלולה להוביל לחשיפת מידע אישי של 20,737 לקוחות. צוותי הטכנולוגיה של הבנק פעלו במהירות כדי לבלום את הפריצה ולהגן על המערכות המרכזיות.\n\nלמרות האירוע, בבנק הדגישו כי השירותים הבנקאיים ממשיכים לפעול כרגיל ושפעילות הפלטפורמה לא הושבתה. הבנק עדכן מיד את רשויות הרגולציה המוסמכות ואת בעלי החשבונות שנפגעו בפרטי האירוע.\n\n## אילו פרטים של לקוחות נחשפו?\n\nבדיקת האירוע מעלה כי הנתונים שנחשפו משתנים מלקוח ללקוח, אך עשויים לכלול שמות מלאים, מספרי זיהוי מס (AFM), פרטי התקשרות, כתובות מגורים ותאריכי לידה. בחלק מהתיקים ייתכן שנכללו גם פרטי חשבונות, עסקאות, הלוואות או כרטיסי אשראי, ובמקרים ספורים אף מספרי תעודות זהות או דרכונים.\n\nיחד עם זאת, הבנק הבהיר באופן חד-משמעי כי התוקפים לא הצליחו להשיג סיסמאות, קודי PIN, קודי אבטחה של כרטיסים או את מלוא מספרי כרטיסי האשראי בציגה קריאה. כספי הלקוחות והיתרות בחשבונות נותרו בטוחים וללא פגע.\n\n## הנחיות אבטחה ללקוחות והמשך טיפול\n\nבעקבות האירוע, הבנק החל לעבוד בשיתוף פעולה מקצועי עם מומחי אבטחת סייבר עצמאיים כדי לחקור לעומק את נסיבות הפריצה. גורמים רשמיים מזכירים כי גורמי עוינות נוטים לנצל אירועים סביב מתקפות סייבר כדי לשלוח הודעות פישינג או התחזות.\n\nהבנק קורא לכלל המשתמשים לשמור על ערנות גבוהה מפני פניות או הודעות חשודות, ומזכיר כי נציגיו לעולם לא יבקשו מהלקוחות פרטים רגישים כמו סיסמאות או קודי אימות.\n\n## שאלות נפוצות\n\n**האם כספי הלקוחות בסנאפי בטוחים?**\nכן, הבנק אישר כי לא נמצאה כל ראיה לפגיעה בכספי הלקוחות וכי כל היתרות בחשבונות נגישות כרגיל.\n\n**אילו פרטים אישיים עלולים להיחשף בפריצה?**\nהמידע עשוי לכלול שמות מלאים, מספרי AFM (מספר מס), כתובות, תאריכי לידה ופרטי עסקאות או כרטיסים במקרים מסוימים.\n\n**למי כדאי לפנות במקרה של חשד להודעה מזויפת?**\nיש להימנע ממתן פרטים אישיים, סיסמאות או קודי OTP, ולבדוק ישירות דרך ערוצי השירות הרשמיים של הבנק."
-        },
-        "en": {
-          "title": "Cyberattack on Snappi Bank in Greece Exposes Customer Data",
-          "seoTitle": "Snappi Bank Cyberattack in Greece: Customer Data Exposed\",\n    seoDesc: \"Digital lender Snappi in Greece disclosed a cyberattack exposing data for 20,737 customers. Funds remain safe; read what happened and what to do.",
-          "keywords": [
-            "Snappi bank Greece",
-            "cyberattack Greece",
-            "Greece data breach",
-            "Snappi customer data"
-          ],
-          "dek": "Digital lender Snappi reported a cyberattack on December 24 that may have exposed personal data for 20,737 customers in Greece, while confirming customer funds remain safe.",
-          "tldr": [
-            "A cyberattack hit digital lender Snappi on December 24.",
-            "Personal details and tax numbers (AFM) of 20,737 customers may be exposed.",
-            "The bank confirmed that customer funds and core banking operations are safe."
-          ],
-          "means": "If you maintain financial accounts or ties in Greece, remain vigilant against unexpected messages or phishing attempts. Remember that banks never ask for passwords, PINs, or one-time codes via message or phone.",
-          "body": "## What Happened in the Snappi Cyberattack?\n\nDigital lender Snappi in Greece disclosed an official security incident following a cyberattack on December 24. Technical containment teams moved quickly to secure core systems and protect platform infrastructure. \n\nAlthough investigations are ongoing, the lender confirmed that normal banking operations continue without disruption. Both regulatory authorities and affected account holders received official notifications regarding the breach.\n\n## Which Customer Details Were Exposed?\n\nPreliminary reviews indicate that exposed records vary among customers. Compromised files may include full names, tax identification numbers known as AFM, contact details, home dates of birth, and home addresses.\n\nIn certain instances, records may also contain account information, transaction data, loan histories, or card details. A small number of files included passport or identity card numbers. Crucially, the bank emphasized that attackers did not obtain readable passwords, PINs, card security codes, or full card numbers.\n\n## Security Advice and Next Steps\n\nSnappi stated it is collaborating with independent cybersecurity specialists to investigate the intrusion thoroughly. Because scammers frequently exploit security breaches, the lender urged users to remain cautious.\n\nCustomers are advised to watch carefully for suspicious communications. Snappi reminded account holders that the bank never requests passwords, PINs, or one-time verification codes under any circumstances.\n\n## FAQ\n\n**Are customer funds safe at Snappi?**\nYes, the bank confirmed it found no evidence of any impact on customer money, and all balances remain fully accessible.\n\n**What personal details were included in the breach?**\nExposed records may include full names, AFM tax numbers, contact details, home addresses, dates of birth, and select transaction or card details.\n\n**What should customers do regarding suspicious messages?**\nRemain vigilant, do not share sensitive information or OTP codes, and verify any communications directly through official bank channels."
-        }
-      },
-      "text": "File photo: Digital banking and cybersecurity in Greece. Photo: GCT Media Library \n 0 \n 0 \n 0 \n A Snappi cyberattack on 24 December may have exposed personal data belonging to 20,737 customers in Greece, though customer funds remain safe. \n Digital lender Snappi disclosed the breach in an official announcement on 25 December 2026. As a result, technical teams acted quickly to contain the intrusion and protect core systems.\n Although the investigation continues, early findings show that the security incident did not disrupt normal operations. Still, the bank notified both affected account holders and the competent regulatory authorities .\n “Both the competent regulatory authorities and the affected customers have been notified,” Snappi said. In addition, the lender confirmed it found no evidence suggesting any impact on customer money.\n Read more: DIAS Cyberattack Leaks Customer Data Across Greece’s Interbank System \n Personal details in the Snappi cyberattack\n Preliminary results from the Snappi cyberattack review show that exposed records vary from one customer to another. Specifically, affected files may include full names, tax identification numbers known as AFM, contact details, home addresses and dates of birth.\n Certain records may also contain account, transaction, loan or card details. In a small number of cases, files include an identity card or passport number. Besides customer profiles, some files may hold details of third parties who made money transfers with Snappi clients.\n However, the bank stressed that attackers did not obtain passwords, PINs, card security codes or full card numbers in readable form. Earlier in December, supermarket chain Sklavenitis confirmed a breach affecting 700 staff, while officials introduced a new TAXISnet password rule .\n Customer funds and security advice\n Despite the breach, Snappi stated that all banking services continue to operate normally across its platform. Because scammers often exploit such events, the bank urged users to watch carefully for suspicious messages.\n “We advise our customers to remain vigilant against suspicious communications and remind them that Snappi never asks for passwords, PINs or one-time codes (OTP),” the company said.\n “We take the protection of our customers’ personal data very seriously and are working closely with independent cybersecurity experts to investigate the incident,” Snappi added. While specialists continue probing the Snappi cyberattack, all accounts and balances remain fully accessible.\n Source: Hacker news \n Stay connected to Greek City Times for Free on Google News\n Click NOW\n Stay updated with the latest news from Greece and around the world on greekcitytimes.com .\nContact our newsroom to share your updates, stories, photos, or videos. Follow GCT on WhatsApp , Google News and Apple News .\n Related coverage\n Cyberattack Hits European Commission, Potentially Exposing Staff Data \n Greek Banking Sector Enters New Era of Recruitment \n Ryanair Confirms Security Breach Affecting 500,000 Customers \n AI Cyber Threats Put Australia and Greece on Alert \n Advertising\n Bill Giannopoulos \n Junior Editor\n Bill Giannopoulos is a Junior Editor at Greek City Times, covering Greek and international news, sport, and history.\n Previous Article \n Inmate stabs guard and takes hostage at Malandrino prison\n Next Article \n Predator Court Files Reveal Cyprus Business Pitch to Former Greek Spy Chief\n 0 \n 0 \n 0",
-      "issues": [],
-      "el": {
-        "title": "Κυβερνοεπίθεση στην Snappi Bank στην Ελλάδα αποκαλύπτει δεδομένα πελατών",
-        "dek": "Η ψηφιακή τράπεζα Snappi ανέφερε κυβερνοεπίθεση στις 24 Δεκεμβρίου, η οποία ενδέχεται να εξέθεσε τα προσωπικά δεδομένα 20.737 πελατών στην Ελλάδα, επιβεβαιώνοντας παράλληλα ότι τα κεφάλαια των πελατών παραμένουν ασφαλή.",
-        "tldr": [
-          "Μια κυβερνοεπίθεση έπληξε την ψηφιακή τράπεζα Snappi στις 24 Δεκεμβρίου.",
-          "Προσωπικά στοιχεία και Αριθμοί Φορολογικού Μητρώου (ΑΦΜ) 20.737 πελατών ενδέχεται να έχουν εκτεθεί.",
-          "Η τράπεζα επιβεβαίωσε ότι τα κεφάλαια των πελατών και οι βασικές τραπεζικές λειτουργίες είναι ασφαλή."
-        ]
-      },
-      "notified": true
-    },
-    "68b9d8": {
-      "createdAt": 1798253747605,
-      "item": {
-        "title": "AADE Launches Undercover Nightlife Audits With AI and TikTok",
-        "url": "https://greekcitytimes.com/2026/12/26/aade-nightlife-audits/",
-        "summary": "Greece’s revenue authority AADE is running undercover holiday audits at bars, restaurants and bouzoukia using AI, TikTok and myDATA cross-checks.\n The post AADE Launches Undercover Nightlife Audits With AI and TikTok appeared first on Greek City Times .",
-        "published": "Sat, 26 Dec 2026 02:21:53 +0000",
-        "id": "558740d00e37",
-        "sourceId": "gct",
-        "sourceName": "Greek City Times",
-        "official": false,
-        "emergency": false,
-        "sectionHint": "politics",
-        "strike": false
-      },
-      "pick": {
-        "id": "558740d00e37",
-        "section": "living",
-        "priority": 5,
-        "sensitive": true,
-        "breaking": false,
-        "reason": "AADE launches undercover nightlife audits using AI and TikTok, relevant to local business owners, investors, and residents.",
-        "item": {
-          "title": "AADE Launches Undercover Nightlife Audits With AI and TikTok",
-          "url": "https://greekcitytimes.com/2026/12/26/aade-nightlife-audits/",
-          "summary": "Greece’s revenue authority AADE is running undercover holiday audits at bars, restaurants and bouzoukia using AI, TikTok and myDATA cross-checks.\n The post AADE Launches Undercover Nightlife Audits With AI and TikTok appeared first on Greek City Times .",
-          "published": "Sat, 26 Dec 2026 02:21:53 +0000",
-          "id": "558740d00e37",
-          "sourceId": "gct",
-          "sourceName": "Greek City Times",
-          "official": false,
-          "emergency": false,
-          "sectionHint": "politics",
-          "strike": false
-        }
-      },
-      "draft": {
-        "slug": "aade-nightlife-tax-audits-ai-greece",
-        "section": "living",
-        "sensitive": true,
-        "breaking": false,
-        "geo": {
-          "lat": 37.9838,
-          "lng": 23.7275
-        },
-        "strike": null,
-        "alert": {
-          "he": "ביקורת מס",
-          "en": "Tax Audit"
-        },
-        "imageKey": "people",
-        "imageQuery": "restaurant nightlife Athens bar",
-        "he": {
-          "title": "רשות המס ביוון פושטת על מקומות בילוי בעזרת בינה מלאכותית וטיקטוק",
-          "seoTitle": "בקרת מס ביוון: רשות המסים בודקת בתי עסק באתונה",
-          "seoDesc": "רשות המסים ביוון פושטת על ברים, מסעדות ומועדונים בתקופת החגים תוך שימוש בבינה מלאכותית, טיקטוק וביקורות סמויות לאיתור העלמות מס.",
-          "keywords": [
-            "מיסים ביוון",
-            "אתונה",
-            "חיי לילה ביוון",
-            "עסקים ביוון",
-            "רשות המסים יוון"
-          ],
-          "dek": "רשות המסים העצמאית ביוון פתחה במבצע אכיפה חגיגי על בתי עסק ומקומות בילוי, המשמשים כלים דיגיטליים ופקחים סמויים.",
-          "tldr": [
-            "פקחים סמויים פוקדים מועדונים ומסעדות ברחבי יוון בחגיגה.",
-            "הרשויות משתמשות בבינה מלאכותית ובטיקטוק להשוואת נתונים.",
-            "עסקים שיימצאו מפרים צפויים לקנסות ולסגירה של עד עשרה ימים."
-          ],
-          "means": "עבור ישראלים החיים ביוון או מנהלים בה עסקי אירוח ובילוי, חשוב להכיר את החמרת האכיפה הדיגיטלית. יש לוודא שכל הדיווחים החשבונאיים מתנהלים בשוטף מול מערכות myDATA ושאין פערים בין הרשתות החברתיות לנתונים הרשמיים. מידע זה הוא כללי ואינו מהווה ייעוץ משפטי.",
-          "body": "רשות המסים העצמאית ביוון (AADE) פתחה במבצע פיקוח רחב היקף על מקומות בילוי, ברים ומסעדות במהלך חגי סוף השנה. מטרת המבצע היא לאתר הכנסות שלא דווחו בזמן עומסי המסחר של עונת החגים, כאשר צוותי בדיקה מיוחדים פוקדים את האולמות והמועדונים בכל ערב.\n\n## בדיקות סמויות וכלים דיגיטליים מתקדמים\n\nבמסגרת המבצע, פקחי מס נכנסים לבתי העסק בלבוש אזרחי ומתחזים ללקוחות רגילים מבלי לחשוף את זהותם. בחלק מהמקרים הם נשארים בעילום שם לאורך כל הערב, תוך כדי שהם מתעדים את תפוסת המקום ובוחנים אם רחבות הריקודים והשולחנות מלאים או ריקים.\n\nלצד הביקורות הפיזיות, הרשות משתמשת בבינה מלאכותית כדי לעקוב אחר פרסומים ברשתות החברתיות, ובמיוחד בטיקטוק. החוקרים בודקים האם בעלי העסקים קידמו אירועים המוניים או מסיבות עמוסות ברשת. לאחר מכן, המערכת מצליבה את נתוני הקהל מהרשתות עם הרישומים הדיגיטליים במערכת myDATA כדי לאתר חשדות להעלמת מס במהירות.\n\n## סנקציות חמורות וסגירת עסקים\n\nכאשר הפקחים חושפים את תעודותיהם, הם משתמשים בטאבלטים ניידים כדי לבצע בדיקות בזמן אמת של דוחות המס של העסק. אם מתגלים ממצאים חריגים באופן מיידי, ניתנות הודעות הפרה במקום, בעוד שמקרים אחרים נבדקים לעומק במשרדי הסוכנות בימים שלאחר מכן.\n\nהרשויות מדווחות כי כבר תועדו הפרות ראשוניות במהלך בדיקות החגים, ונפתחו תיקים עבור עסקים המראים סימנים ברורים של אי-דיווח. העבירות החמורות צפויות לגרור קנסות כבדים של אלפי אירו לצד צווי סגירה מנהליים לתקופה שבין יומיים לעשרה ימים.\n\n## שאלות נפוצות\n\n**מי מבצע את ביקורות המס בבתי העסק ביוון?**\nהבדיקות מנוהלות על ידי רשות המסים העצמאית ביוון (AADE) באמצעות פקחים סמויים וצוותי טכנולוגיה.\n\n**איך הרשות משתמשת בטיקטוק לצורך אכיפת מס?**\nחוקרים בודקים סרטונים ופרסומים על מסיבות עמוסות, ומערכות בינה מלאכותית מצליבות את המידע עם דיווחי ההכנסות הדיגיטליים של העסק.\n\n**מה העונשים הצפויים לעסקים שיימצאו מפרים את החוק?**\nהעסקים צפויים לקנסות בגובה אלפי אירו וכן לסגירה מנדטורית של המקום לתקופה של יומיים עד עשרה ימים."
-        },
-        "en": {
-          "title": "Greece Launches AI and TikTok Nightlife Tax Audits",
-          "seoTitle": "Greece Nightlife Tax Audits: AI Used to Catch Evasion",
-          "seoDesc": "Greek tax authorities use artificial intelligence, TikTok and undercover inspections to target bars, restaurants and clubs during the holidays.",
-          "keywords": [
-            "Greece tax audits",
-            "AADE Greece",
-            "Athens nightlife",
-            "Greece business compliance",
-            "myDATA Greece"
-          ],
-          "dek": "Greece's Independent Authority for Public Revenue deploys undercover officers and digital tools to uncover undeclared holiday revenue.",
-          "tldr": [
-            "Undercoder tax inspectors visit major dining and nightlife venues nightly.",
-            "Artificial intelligence cross-checks social media posts with myDATA records.",
-            "Violations carry fines and mandatory venue closures lasting up to ten days."
-          ],
-          "means": "For Israelis living in Greece or operating hospitality businesses, strict holiday tax enforcement highlights the importance of real-time compliance. Ensure all digital accounting records through myDATA align with public business activities. This overview is general information and not legal advice.",
-          "body": "Greece’s Independent Authority for Public Revenue (AADE) has launched a festive inspection campaign targeting bars, restaurants, and live music venues across the country. The initiative aims to capture undeclared cash and revenue that typically surface during peak holiday trading periods.\n\n## Undercover Inspections and Digital Surveillance\n\nDuring these operations, tax officials enter venues dressed as ordinary patrons without revealing their identities. While undercover, inspectors quietly log venue occupancy to observe whether tables and dance floors remain full or empty throughout the evening.\n\nAlongside physical visits, AADE tracks social media posts on platforms such as TikTok to check if businesses promoted packed parties or high-attendance holiday events online. Specialists then apply artificial intelligence tools to cross-check crowd observations and social media posts against digital accounting records in the myDATA system, allowing analysts to quickly spot discrepancies.\n\n## Tablet Audits and Mandatory Closures\n\nWhen inspectors reveal their credentials, they open portable tablets on site to review real-time tax filings. If irregularities are confirmed immediately, officials issue formal violation notices on the spot, while more complex cases are compiled into case files evaluated at agency offices.\n\nAuthorities have already recorded initial violations during the festive venue checks. While early cases involved milder offences, officials warn that serious violations will carry harsher penalties, including heavy fines reaching thousands of euros and mandatory closures lasting from two to ten days.\n\n## FAQ\n\n**Who conducts the nightlife tax audits in Greece?**\nAudits are carried out by Greece’s Independent Authority for Public Revenue (AADE) using undercover inspection teams.\n\n**How is TikTok used during tax inspections?**\nInvestigators review online promotional posts about crowded events and use artificial intelligence to compare real-world attendance against declared turnover.\n\n**What penalties do businesses face for tax violations?**\nSanctions include substantial fines reaching thousands of euros and mandatory venue closures lasting between two and ten days."
-        }
-      },
-      "text": "File photo: Nightlife and hospitality venues in Greece. Photo: GCT Media Library \n 0 \n 0 \n 0 \n AADE nightlife audits are targeting bars, restaurants and bouzoukia across Greece over the holidays as inspectors deploy artificial intelligence and TikTok to uncover undeclared revenue. \n Greece’s Independent Authority for Public Revenue launched the festive campaign to catch undeclared cash that surfaces during peak holiday trading. As a result, inspection teams now visit major clubs, dining venues and live music halls every night.\n During these undercover tax inspections, officials enter venues dressed as ordinary patrons without revealing their identities. If teams spot no obvious violation in front of them, they often remain anonymous throughout the evening.\n Even so, undercover officers quietly log venue occupancy by noting whether tables and dance floors stay full or empty. Earlier in December, Greek City Times reported on wider seasonal revenue checks across the hospitality sector.\n Read more: Handelsblatt Hails Greek Tax Miracle and Lessons for Germany \n How AADE nightlife audits use AI\n Alongside physical visits, AADE nightlife audits track social media posts from clubs and restaurants on platforms including TikTok. Specifically, investigators check whether a business promoted a packed party or high-attendance holiday event online.\n Next, specialists apply artificial intelligence tools to cross-check those crowd observations and social posts against myDATA digital accounting records. Because the system compares declared turnover against real-world traffic, analysts can estimate suspected tax evasion rapidly.\n Although undercover monitoring forms the first stage, inspectors also run live digital checks whenever they reveal their credentials. In those moments, teams open portable tablets on site and inspect each business’s real-time tax filings.\n On-site tablets and looming closures\n When tablet checks confirm irregularities immediately, inspectors issue formal violation notices on the spot. However, in other cases, officers compile detailed case files and assess the evidence at agency offices over several days.\n According to available figures, teams have already recorded initial violations on site during the festive venue checks. In addition, investigators have opened office files for numerous businesses showing clear signs of tax evasion.\n While early violations involved milder offences, authorities expect more serious cases from the AADE nightlife audits to carry harsher penalties. Those sanctions include mandatory closures lasting two to ten days alongside fines reaching many thousands of euros.\n Source: ERT News \n Stay connected to Greek City Times for Free on Google News\n Click NOW\n Stay updated with the latest news from Greece and around the world on greekcitytimes.com .\nContact our newsroom to share your updates, stories, photos, or videos. Follow GCT on WhatsApp , Google News and Apple News .\n Related coverage\n Romania Turns to Greece to Fix EU’s Biggest Deficit \n Greek Authorities Seize 8,000 Fake Luxury Fashion Items \n AADE Tax Lottery Awards €100,000 Each to 12 Winners \n Two star duos lead Athens bouzoukia season marked by big absences \n Advertising\n Alex Constantine \n Alex Constantine is a contributor at Greek City Times, writing on Greek lifestyle, travel, culture, food, and entertainment, as well as selected national news stories.\n Previous Article \n Heavy rain hits Attica as snow blankets Mount Parnitha\n No Newer Articles \n 0 \n 0 \n 0",
-      "issues": [],
-      "el": {
-        "title": "Η Ελλάδα ξεκινά φορολογικούς ελέγχους στη νυχτερινή ζωή με τεχνητή νοημοσύνη και TikTok",
-        "dek": "Η Ανεξάρτητη Αρχή Δημοσίων Εσόδων της Ελλάδας επιστρατεύει μυστικούς επιθεωρητές και ψηφιακά εργαλεία για τον εντοπισμό αδήλωτων εσόδων των διακοπών.",
-        "tldr": [
-          "Μυστικοί φοροτεχνικοί επιθεωρητές επισκέπτονται καθημερινά μεγάλα εστιατόρια και κέντρα νυχτερινής διασκέδασης.",
-          "Η τεχνητή νοημοσύνη διασταυρώνει αναρτήσεις στα μέσα κοινωνικής δικτύωσης με τα αρχεία του myDATA.",
-          "Οι παραβάσεις επισύρουν πρόστιμα και υποχρεωτικό κλείσιμο καταστημάτων έως και δέκα ημερών."
-        ]
-      },
-      "notified": true
-    },
-    "9a34f2": {
-      "createdAt": 1798253767856,
-      "item": {
-        "title": "EU Tells Greece to Stop Delaying Biometric Border System",
-        "url": "https://greekcitytimes.com/2026/12/26/greece-eu-entry-exit-system-delays-brunner/",
-        "summary": "The EU has named Greece among three countries lagging on its biometric border system, as a US ambassador calls for it to be scrapped.\n The post EU Tells Greece to Stop Delaying Biometric Border System appeared first on Greek City Times .",
-        "published": "Sat, 26 Dec 2026 00:16:36 +0000",
-        "id": "334b6597efb7",
-        "sourceId": "gct",
-        "sourceName": "Greek City Times",
-        "official": false,
-        "emergency": false,
-        "sectionHint": "politics",
-        "strike": false
-      },
-      "pick": {
-        "id": "334b6597efb7",
-        "section": "travel",
-        "priority": 6,
-        "sensitive": true,
-        "breaking": false,
-        "reason": "EU pushes Greece on delayed biometric border systems, affecting entry rules and travel for tourists and residents.",
-        "item": {
-          "title": "EU Tells Greece to Stop Delaying Biometric Border System",
-          "url": "https://greekcitytimes.com/2026/12/26/greece-eu-entry-exit-system-delays-brunner/",
-          "summary": "The EU has named Greece among three countries lagging on its biometric border system, as a US ambassador calls for it to be scrapped.\n The post EU Tells Greece to Stop Delaying Biometric Border System appeared first on Greek City Times .",
-          "published": "Sat, 26 Dec 2026 00:16:36 +0000",
-          "id": "334b6597efb7",
-          "sourceId": "gct",
-          "sourceName": "Greek City Times",
-          "official": false,
-          "emergency": false,
-          "sectionHint": "politics",
-          "strike": false
-        }
-      },
-      "draft": {
-        "slug": "greece-eu-entry-exit-system-delays",
-        "section": "travel",
-        "sensitive": true,
-        "breaking": false,
-        "geo": null,
-        "strike": null,
-        "alert": {
-          "he": "בדיקות גבולות",
-          "en": "Border Controls"
-        },
-        "imageKey": "plane",
-        "imageQuery": "airport passport control queue europe",
-        "he": {
-          "title": "יוון תחת ביקורת: עיכובים במערכת הכניסה והיציאה החדשה של האיחוד האירופי",
-          "seoTitle": "טיסות ליוון: עיכובים במערכת הכניסה והיציאה האירופית",
-          "seoDesc": "האיחוד האירופי דורש מיוון לזרז את יישום מערכת הכניסה והיציאה הדיגיטלית. מה זה אומר על התורים בשדות התעופה והחופשה שלכם?",
-          "keywords": [
-            "טיסות ליוון",
-            "חופשה ביוון",
-            "שדות תעופה ביוון",
-            "האיחוד האירופי",
-            "בדיקות דרכונים"
-          ],
-          "dek": "נציבות האיחוד האירופי מפעילה לחץ על יוון, צרפת ואיטליה להאיץ את הטמעת מערכת הרישום האלקטרונית החדשה לשהים שאינם חברי האיחוד.",
-          "tldr": [
-            "האיחוד האירופי דורש מיוון להשלים את יישום מערכת EES לרישום אלקטרוני של מבקרים.",
-            "חברות תעופה ושדות תעופה מדווחים על תורים ארוכים באירופה ודורשים פתרונות גמישות.",
-            "ישראלים הנוסעים עם דרכון ישראלי נדרשים למסור טביעות אצבע ותמונה בעת כניסתם לשנגן."
-          ],
-          "means": "אם אתם טסים ליוון עם דרכון ישראלי, קחו בחשבון את האפשרות לעיכובים בעמדות ביקורת הגבולות עקב יישום המערכת. מומלץ להגיע עוד מראש לשדה התעופה ולהתעדכן מול חברת התעופה שלכם על זמני ההמתנה.",
-          "body": "## דרישה אירופית חדשה מיוון\n\nהנציבות האירופית הפנתה השבוע דרישה חדשה כלפי יוון, צרפת ואיטליה, וטענה כי הזמן לעיכובים בהטמעת מערכת הכניסה והיציאה של האיחוד האירופי (EES) הסתיים. המערכת החדשה נועדה להחליף את חותמות הדרכונים המסורתיות ברישום אלקטרוני ממוחשב עבור אזרחים שאינם חברי האיחוד האירופי המגיעים לביקורים קצרים באזור שנגן.\n\nלפי הנחיות המערכת, נוסעים הפטורים מוזה ויזה – הכוללים בין היתר אזרחים אמריקאים, בריטים ואוסטרלים – נדרשים לספק ארבע טביעות אצבע ותמונת פנים בעת הרישום הראשוני שלהם בגבולות. יש לציין כי אזרחי יוון ואזרחים אחרים של האיחוד האירופי הנוסעים בדרכונים אירופיים אינם כללים בדרישות אלו.\n\n## חששות מעיכובים ותורים ארוכים\n\nבמקביל לדרישות האיחוד, גורמים שונים בהם שגריר ארצות הברית בבלגיה הביעו ביקורת על תפקוד המערכת וציינו כי היא עלולה לגרום לעומסים כבדים, תורים ארוכים והחמצת טיסות בנמלי התעופה באירופה. לטענת חברות תעופה ומפעילי שדות תעופה, זמני ההמתנה במספר שדות תעופה מרכזיים באירופה הגיעו בחודש נובמבר ל-60 עד 90 ואף עברו שלוש שעות במקרים מסוימים.\n\nבענף התעופה דורשים לאפשר לגורמים המוסמכים להשעות זמנית את תהליכי הרישום כאשר נוצרים עומסים חריגים בגבולות. בנוסף, עלו הצעות לאפשר לנוסעים להגיש נתונים ביומטריים מראש באמצעות אפליקציה ייעודית בטלפון הנייד טרם ההגעה לגבול, בדומה לתוכניות מקבילות המופעלות במדינות אחרות בעולם.\n\n## המצב ביוון והיערכות הנוסעים\n\nיוון עצמה התמודדה עם מורכבויות שונות סביב הפעלת המערכת. באפריל האחרון הודיעו הרשויות כי בעלי דרכונים בריטים יהיו פטורים מרישום ביומטרי בגבולות המדינה, אך בהמשך הבהירו גורמים רשמיים כי לא ניתנה פטור רשמי מגובש בנושא. נתונים שפרסמה הנציבות האירופית מעלים כי מאז תחילת הפעלת המערכת תועדו מעל 270 מיליון כניסות ויציאות ברחבי האיחוד, לצד קרוב ל-100 אלף מקרים של סירוב כניסה, מתוכם אלפי מקרים שזוהו כאיומים על ביטחון הפנים.\n\n## שאלות נפוצות\n\n**האם ישראלים נדרשים למסור טביעות אצבע בכניסה ליוון במסגרת מערכת EES?**\nאזרחים שאינם חברי האיחוד האירופי, כולל בעלי דרכונים זרים שאינם אירופיים, נדרשים למסור ארבע טביעות אצבע ותמונת פנים ברישום הראשון למערכת.\n\n**מה עושים כדי להימנע מפספוס טיסה עקב תורים ארוכים בשדה התעופה?**\nמומלץ להגיע מוקדם מהרגיל לשדה התעופה ולהתעדכן ישירות מול חברת התעופה על כל שינוי או הנחיה עדכנית בזמני ההמתנה.\n\n**האם קיימת אפליקציה להגשת נתונים מראש?**\nלאיחוד האירופי יש אפליקציה ייעודית, אך השימוש בה עדיין מוגבל ויוון אינה נמנית עדיין בין המדינות המשתמשות בה."
-        },
-        "en": {
-          "title": "Greece Under EU Pressure Over Entry/Exit System Delays",
-          "seoTitle": "Greece EU Entry/Exit System Delays and Airport Queues",
-          "seoDesc": "The European Commission urges Greece, France and Italy to fully implement the EES biometric system. What travelers need to know.",
-          "keywords": [
-            "greece travel",
-            "eu entry exit system",
-            "athens airport queues",
-            "schengen border control",
-            "european commission"
-          ],
-          "dek": "Brussels has singled out Greece alongside other member states for failing to fully implement the new electronic border system.",
-          "tldr": [
-            "The European Commission told Greece, France and Italy that the time for delays regarding the EES is over.",
-            "The system replaces passport stamps with digital records, requiring fingerprints and facial images from non-EU nationals.",
-            "Airlines and airports report long queues across Europe, raising concerns over missed connections."
-          ],
-          "means": "If you are traveling to Greece using a non-EU passport, be prepared for potential delays at border control points as the biometric system is implemented. Allow extra time at the airport and check with your airline for updates.",
-          "body": "## Brussels Urges Faster Implementation\n\nBrussels has singled out Greece, France, and Italy for failing to fully implement the European Union's Entry/Exit System (EES). EU Migration Commissioner Magnus Brunner stated in an interview that the time for delays regarding the digital border infrastructure is over.\n\nThe EES replaces traditional passport stamps with electronic records for non-EU nationals making short visits to the Schengen area. Visa-exempt travelers, including Americans, Britons, and Australians, are generally required to provide four fingerprints and a facial image during their initial enrollment. Greek and other EU citizens traveling on EU passports remain unaffected by these specific requirements.\n\n## Concerns Over Airport Queues\n\nMeanwhile, the system has faced criticism from various officials and transport operators. US Ambassador to Belgium Bill White argued that the technology experiences operational difficulties, linking it to long queues and missed flight connections at Brussels Airport, and urged the bloc to scrap it. White suggested that travelers should instead submit biometrics via a mobile application prior to border arrival.\n\nAirlines and airport operators have called for the authority to suspend parts of EES processing when passenger queues become excessive. They noted that wait times at numerous major European airports routinely reached 60 to 90 minutes in November, exceeding three hours at certain locations.\n\n## Greece's Approach and Border Data\n\nGreece has experienced its own challenges with the system. In April, announcements suggested that British passport holders would be exempt from biometric border registration, though officials later clarified that no formal exemption existed.\n\nAccording to European Commission figures, member states have logged more than 270 million entries and exits via the EES, alongside nearly 100,000 entry refusals, of which over 4,300 individuals were deemed threats to internal EU security.\n\n## FAQ\n\n**Are non-EU citizens required to provide fingerprints upon entering Greece?**\nVisa-exempt travelers and non-EU nationals are generally required to provide four fingerprints and a facial image when first enrolled in the system.\n\n**What should travelers do to avoid missing flights due to airport queues?**\nTravelers are advised to leave extra time before departures and check directly with their airline regarding any potential delays at airport checkpoints.\n\n**Can travelers submit their biometric data via a mobile app?**\nWhile the EU maintains its own app, its utilization remains limited, and Greece is not yet among the countries currently using it."
-        }
-      },
-      "text": "0 \n 1 \n 0 \n Brussels has singled out Greece, France and Italy for failing to fully implement the EU Entry/Exit System (EES), even as the US ambassador to Belgium urges the bloc to scrap it.\n EU Migration Commissioner Magnus Brunner told the three countries in an interview with Politico that “the time for delays is over”.\n EES replaces passport stamps with electronic records for non-EU nationals making short visits to the Schengen area. Visa-exempt travellers, including Australians, Americans and Britons, generally have to give four fingerprints and a facial image when first enrolled. Greeks and other EU citizens travelling on EU passports are not covered.\n US Envoy Wants the System Scrapped\n US Ambassador to Belgium Bill White told Politico that the technology does not work, and blamed it for long queues and missed connections, particularly at Brussels Airport. “Get rid” of it, he urged the EU.\n White suggested travellers submit biometrics by mobile app before reaching the border, and pointed to the US Global Entry programme as a model. The EU has its own app, but its use remains limited. Greece is not yet among the countries using it, according to Biometric Update .\n Airlines and airports want the power to suspend parts of EES processing when queues become excessive. They say waits at many major European airports routinely reached 60 to 90 minutes in November, and exceeded three hours at some.\n Greece and the EU Entry/Exit System\n Greece has had its own difficulties with the system. In April, it announced that British passport holders would be exempt from biometric registration at its borders. Greek officials later said there was no formal exemption.\n The European Commission says member states have recorded more than 270 million entries and exits through EES, with nearly 100,000 refusals of entry. More than 4,300 of those refused were considered threats to EU internal security.\n Stay connected to Greek City Times for Free on Google News\n Click NOW\n Stay updated with the latest news from Greece and around the world on greekcitytimes.com .\nContact our newsroom to share your updates, stories, photos, or videos. Follow GCT on WhatsApp , Google News and Apple News .\n Advertising\n Bill Giannopoulos \n Junior Editor\n Bill Giannopoulos is a Junior Editor at Greek City Times, covering Greek and international news, sport, and history.\n Previous Article \n Crete Mourns 16-Year-Old Volleyball Champion Elena Alegaki\n Next Article \n Police Identify Syntagma Motorcyclist Who Knocked Down 23-Year-Old Officer\n 0 \n 1 \n 0",
-      "issues": [],
-      "el": {
-        "title": "Η Ελλάδα αντιμετωπίζει πιέσεις από την ΕΕ για τις καθυστερήσεις στο Σύστημα Εισόδου/Εξόδου",
-        "dek": "Οι Βρυξέλλες ξεχώρισαν την Ελλάδα, μαζί με άλλα κράτη μέλη, επειδή απέτυχαν να εφαρμόσουν πλήρως το νέο ηλεκτρονικό σύστημα συνόρων.",
-        "tldr": [
-          "Η Ευρωπαϊκή Επιτροπή δήλωσε στην Ελλάδα, τη Γαλλία και την Ιταλία ότι ο χρόνος των καθυστερήσεων σχετικά με το EES έχει τελειώσει.",
-          "Το σύστημα αντικαθιστά τις σφραγίδες στα διαβατήρια με ψηφιακά αρχεία, απαιτώντας δακτυλικά αποτυπώματα και φωτογραφίες προσώπου από υπηκόους τρίτων χωρών.",
-          "Αεροπορικές εταιρείες και αεροδρόμια αναφέρουν μεγάλες ουρές σε ολόκληρη την Ευρώπη, εγείροντας ανησυχίες για χαμένες πτήσεις ανταπόκρισης."
-        ]
-      },
-      "notified": true
-    }
-  },
+  "pending": {},
   "sourceStatus": {
     "pm": {
       "ok": false,
@@ -1837,12 +1552,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-26T03:10:01.541Z",
+      "at": "2026-12-26T09:45:50.905Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-26T03:10:02.338Z",
+      "at": "2026-12-26T09:45:51.444Z",
       "items": 3
     },
     "civilprotection": {
@@ -1853,27 +1568,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-26T03:10:04.256Z",
+      "at": "2026-12-26T09:45:53.159Z",
       "items": 9
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-26T03:10:04.678Z",
+      "at": "2026-12-26T09:45:53.503Z",
       "items": 4
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-26T03:10:05.802Z",
+      "at": "2026-12-26T09:45:54.460Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-26T03:10:06.640Z",
-      "items": 4
+      "at": "2026-12-26T09:45:54.965Z",
+      "items": 1
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-26T03:10:07.454Z",
+      "at": "2026-12-26T09:45:55.730Z",
       "items": 10
     },
     "toi-greece": {
@@ -1884,23 +1599,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-26T03:10:08.293Z",
+      "at": "2026-12-26T09:45:56.242Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-26T03:10:09.072Z",
+      "at": "2026-12-26T09:45:56.284Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-26T03:10:09.297Z",
-      "items": 4
+      "at": "2026-12-26T09:45:56.471Z",
+      "items": 5
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-26T03:10:09.499Z",
-      "items": 1
+      "at": "2026-12-26T09:45:56.613Z",
+      "items": 6
     },
     "ynet-greece": {
       "ok": true,
@@ -1909,12 +1624,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-26T03:10:02.970Z",
+      "at": "2026-12-26T09:45:52.051Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-26T03:10:10.315Z",
+      "at": "2026-12-26T09:45:57.119Z",
       "items": 0
     },
     "hcg": {
@@ -1925,39 +1640,40 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-26T03:10:12.150Z",
+      "at": "2026-12-26T09:45:58.365Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-26T03:10:12.311Z",
+      "at": "2026-12-26T09:45:58.561Z",
       "items": 2
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-26T03:10:12.497Z",
+      "at": "2026-12-26T09:45:58.737Z",
       "items": 3
     },
     "gn-hcg": {
-      "ok": true,
-      "at": "2026-12-26T03:10:12.755Z",
-      "items": 6
+      "ok": false,
+      "at": "2026-12-26T09:45:59.212Z",
+      "error": "HTTP 429",
+      "fails": 1
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-26T03:10:13.024Z",
-      "items": 3
+      "at": "2026-12-26T09:45:59.495Z",
+      "items": 2
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-26T03:10:13.382Z",
+      "at": "2026-12-26T09:45:59.925Z",
       "items": 4
     }
   },
   "tgOffset": 829774786,
   "today": {
     "date": "2026-12-26",
-    "count": 1,
+    "count": 4,
     "published": [
       {
         "slug": "greece-flu-covid-december-2026",
@@ -1970,6 +1686,24 @@
         "title": "↻ Winter Storm Hits Attica: Heavy Rain in Athens, Snow on Parnitha, and Gale-Force Aegean Winds",
         "at": "2026-12-26T04:55:13+02:00",
         "section": "travel"
+      },
+      {
+        "slug": "snappi-cyberattack-december-2026",
+        "title": "Greece Cyberattack: Snappi Data Breach Exposes Customer Info",
+        "at": "2026-12-26T11:45:10+02:00",
+        "section": "israelis"
+      },
+      {
+        "slug": "aade-tax-audits-greece-december-2026",
+        "title": "Greece: AADE tax audits target nightlife venues",
+        "at": "2026-12-26T11:45:35+02:00",
+        "section": "israelis"
+      },
+      {
+        "slug": "greece-ees-system-delays",
+        "title": "Greece faces pressure over EU Entry/Exit System delays",
+        "at": "2026-12-26T11:45:48+02:00",
+        "section": "israelis"
       }
     ],
     "rejected": [
@@ -1977,10 +1711,21 @@
         "title": "New Weekend Storm Threatens Greece With Snow and 9-Beaufort Gales as Attica Roads Stay Closed",
         "reason": "Ίδιο θέμα με «Winter Storm Hits Attica: Heavy Rain in Athens, Snow on Parnitha, and Gale-Force Aegean Winds» – δεν γράφτηκε ξανά",
         "at": "2026-12-26T03:10:18.580Z"
+      },
+      {
+        "title": "Έκτακτο δελτίο της ΕΜΥ: Πορτοκαλί προειδοποίηση για καταιγίδες – Ποιες περιοχές θα χτυπήσει η κακοκαιρία",
+        "reason": "Ίδιο θέμα με «Winter Storm Hits Attica: Heavy Rain in Athens, Snow on Parnitha, and Gale-Force Aegean Winds»: The source text does not mention Athens. The source only mentions a general emergency bulletin from EMY. The article adds 'Athens' as a specific location, which violates rule 8 (no facts not",
+        "at": "2026-12-26T09:46:20.044Z"
       }
     ],
     "errors": [],
-    "fb": []
+    "fb": [
+      {
+        "slug": "snappi-cyberattack-december-2026",
+        "at": "2026-12-26T09:45:10.549Z"
+      }
+    ],
+    "ig": []
   },
   "history": [
     {
@@ -2286,14 +2031,36 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-26T03:10:14.252Z",
-    "considered": 4,
-    "picked": 1,
+    "at": "2026-12-26T09:46:02.548Z",
+    "considered": 26,
+    "picked": 3,
     "items": [
-      "· gct | Athens Day Trips: Four Festive Escapes Under Two Hours",
-      "· gct | Police Arrest Lesvos Shepherd for Breaching Foot-and-Mouth Quarantine After 100,000 Culls",
-      "✓ gct | New Weekend Storm Threatens Greece With Snow and 9-Beaufort Gales as Attica Roads Stay Clo",
-      "· ert | Βραζιλία: Τουλάχιστον 13 νεκροί και επτά τραυματίες από πυρκαγιά σε οίκο ευγηρίας"
+      "· naftemporiki | ΕΛ.Α.Σ.: Η φέτα «made in USA» απειλεί τους Έλληνες παραγωγούς – Αιχμές για τη «λευκή επιτα",
+      "✓ ingr | Έκτακτο δελτίο της ΕΜΥ: Πορτοκαλί προειδοποίηση για καταιγίδες – Ποιες περιοχές θα χτυπήσε",
+      "· naftemporiki | Έκτακτο δελτίο καιρού: Έρχονται ισχυρές βροχές και καταιγίδες – Πού θα «χτυπήσει» η κακοκα",
+      "· naftemporiki | Σερβία: Στις κάλπες με 20 νεκρούς από την έκρηξη και ανοιχτό το ερώτημα της ρωσικής εμπλοκ",
+      "✓ ingr | ΜΜΜ: Πώς θα κινηθούν σήμερα και μέχρι τα Φώτα – Οι γραμμές με 24ωρη λειτουργία",
+      "· gct | Georgiadis Urges Masks as Flu and COVID Fill Greek Hospitals",
+      "· naftemporiki | Η Κίνα κυνηγά τους πλούσιους σε όλο τον κόσμο – Στα 300 δισ. δολάρια ο φορολογικός «θησαυρ",
+      "· ingr | Σφοδρή κακοκαιρία στην Εύβοια: Υπερχείλιση ποταμών και διακοπή κυκλοφορίας – Κομμένο στα δ",
+      "· ingr | Ακίνητα: «Παγώνουν» οι Ζώνες Υποδοχής Συντελεστή εν όψει εκλογών προς αποφυγή νέου μετώπου",
+      "· gn-iefimerida | Η κακοκαιρία «χτυπάει» την Εύβοια: Υπερχείλισαν ποτάμια, κόπηκε στα δύο το νησί [εικόνες &",
+      "· ingr | Ευρώπη: Η ακρίβεια τσακίζει τα νοικοκυριά και φέρνει το μεγάλο δίλημμα – Φόρος στους υπερπ",
+      "· naftemporiki | ΗΠΑ: Χιλιάδες νοικοκυριά χωρίς ρεύμα μετά από σφοδρές καταιγίδες – Ακυρώθηκαν εκατοντάδες ",
+      "· gn-kathimerini | Βραζιλία: Τουλάχιστον 14 νεκροί από πυρκαγιά σε οίκο ευγηρίας - kathimerini",
+      "· gn-iefimerida | Κακοκαιρία στις ΗΠΑ: Χιλιάδες νοικοκυριά χωρίς ρεύμα μετά τις καταιγίδες της παραμονής των",
+      "· naftemporiki | Βραζιλία: Πυρκαγιά σε οίκο ευγηρίας – Τουλάχιστον 14 νεκροί",
+      "· gn-iefimerida | Βενεζουέλα: Μελέτη κάνει λόγο για 34.800 νεκρούς στους σεισμούς του Ιουνίου - iefimerida.g",
+      "· gct | Preveza Boy, 13, Paints Icons Gifted to Bishops and Patriarch",
+      "· ert | ΗΠΑ: Διακοπές ρεύματος και εκατοντάδες ακυρώσεις πτήσεων λόγω της σφοδρής κακοκαιρίας",
+      "· gct | Freighter Rescues 65 Migrants Southeast of Ierapetra and Recovers Unresponsive Man",
+      "· gct | Greece Weighs Stronger Naval Presence South of Crete as Migrant Arrivals Rise",
+      "· gct | Greece Rolls Out €4 Billion 2027 Wage, Pension and Tax Relief Calendar",
+      "· gct | Xtapodi Xidato: Classic Greek Pickled Octopus in Vinegar and Olive Oil",
+      "· gct | Is Your Diet Helping or Harming Your Mood?",
+      "· gct | Relocation Payments Reach €1M as 5,100 Eye Rural Greece",
+      "✓ gct | My Home III Opens €230,000 Loans for 15,000 Greek Buyers",
+      "· gct | Pitarakia Milou: Crispy Greek Cheese Pies From Milos With Feta and Mint"
     ]
   },
   "evergreenDone": [
@@ -2336,5 +2103,24 @@
   "lastEvergreen": 1790930400026,
   "pushKey": "ok",
   "lastPush": 1793812137938,
-  "socialQueue": []
+  "socialQueue": [
+    {
+      "slug": "snappi-cyberattack-december-2026",
+      "url": "https://yavanet.gr/a/snappi-cyberattack-december-2026/",
+      "at": "2026-12-26T09:45:10.549Z",
+      "make": {
+        "url_he": "https://yavanet.gr/a/snappi-cyberattack-december-2026/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post",
+        "url_en": "https://yavanet.gr/en/a/snappi-cyberattack-december-2026/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post",
+        "title_he": "מתקפת סייבר ביוון: פרטי כ-20 אלף לקוחות בנק סנאפי נחשפו",
+        "title_en": "Greece Cyberattack: Snappi Data Breach Exposes Customer Info",
+        "dek_he": "בנק הדיגיטל סנאפי הודיע כי מתקפת סייבר שהתרחשה ב-24 בדצמבר חשפה פרטים אישיים של 20,737 לקוחות. כספי הלקוחות לא נפגעו והשירותים פועלים כרגיל.",
+        "dek_en": "Digital lender Snappi disclosed a cyberattack on 24 December that may have exposed personal data belonging to 20,737 customers in Greece. Customer funds remain safe.",
+        "section": "israelis",
+        "breaking": false,
+        "image": "https://images.pexels.com/photos/7821762/pexels-photo-7821762.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "post_he": "מתקפת סייבר ביוון: פרטי כ-20 אלף לקוחות בנק סנאפי נחשפו\n\nבנק הדיגיטל סנאפי הודיע כי מתקפת סייבר שהתרחשה ב-24 בדצמבר חשפה פרטים אישיים של 20,737 לקוחות. כספי הלקוחות לא נפגעו והשירותים פועלים כרגיל.\n\nhttps://yavanet.gr/a/snappi-cyberattack-december-2026/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post",
+        "post_en": "Greece Cyberattack: Snappi Data Breach Exposes Customer Info\n\nDigital lender Snappi disclosed a cyberattack on 24 December that may have exposed personal data belonging to 20,737 customers in Greece. Customer funds remain safe.\n\nhttps://yavanet.gr/en/a/snappi-cyberattack-december-2026/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post"
+      }
+    }
+  ]
 }
