@@ -1512,7 +1512,11 @@
     "627ed4392452": 1798253699148,
     "334b6597efb7": 1798253699148,
     "ec006793e666": 1798253699148,
-    "bac00fac5b32": 1798253699148
+    "bac00fac5b32": 1798253699148,
+    "d0d84f612b8c": 1798254614252,
+    "6deed5c1de4a": 1798254614252,
+    "a7f89c9045ff": 1798254614252,
+    "e21eb7223b0c": 1798254614252
   },
   "pending": {
     "313733": {
@@ -1833,12 +1837,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-26T02:54:49.435Z",
+      "at": "2026-12-26T03:10:01.541Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-26T02:54:49.947Z",
+      "at": "2026-12-26T03:10:02.338Z",
       "items": 3
     },
     "civilprotection": {
@@ -1849,27 +1853,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-26T02:54:51.272Z",
+      "at": "2026-12-26T03:10:04.256Z",
       "items": 9
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-26T02:54:51.585Z",
+      "at": "2026-12-26T03:10:04.678Z",
       "items": 4
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-26T02:54:52.463Z",
+      "at": "2026-12-26T03:10:05.802Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-26T02:54:53.002Z",
+      "at": "2026-12-26T03:10:06.640Z",
       "items": 4
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-26T02:54:53.592Z",
+      "at": "2026-12-26T03:10:07.454Z",
       "items": 10
     },
     "toi-greece": {
@@ -1880,22 +1884,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-26T02:54:54.139Z",
+      "at": "2026-12-26T03:10:08.293Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-26T02:54:54.443Z",
+      "at": "2026-12-26T03:10:09.072Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-26T02:54:54.584Z",
+      "at": "2026-12-26T03:10:09.297Z",
       "items": 4
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-26T02:54:54.727Z",
+      "at": "2026-12-26T03:10:09.499Z",
       "items": 1
     },
     "ynet-greece": {
@@ -1905,12 +1909,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-26T02:54:50.449Z",
+      "at": "2026-12-26T03:10:02.970Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-26T02:54:55.155Z",
+      "at": "2026-12-26T03:10:10.315Z",
       "items": 0
     },
     "hcg": {
@@ -1921,32 +1925,32 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-26T02:54:56.636Z",
+      "at": "2026-12-26T03:10:12.150Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-26T02:54:56.819Z",
-      "items": 3
+      "at": "2026-12-26T03:10:12.311Z",
+      "items": 2
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-26T02:54:56.990Z",
+      "at": "2026-12-26T03:10:12.497Z",
       "items": 3
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-26T02:54:57.239Z",
-      "items": 7
+      "at": "2026-12-26T03:10:12.755Z",
+      "items": 6
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-26T02:54:57.530Z",
+      "at": "2026-12-26T03:10:13.024Z",
       "items": 3
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-26T02:54:57.932Z",
+      "at": "2026-12-26T03:10:13.382Z",
       "items": 4
     }
   },
@@ -1968,7 +1972,13 @@
         "section": "travel"
       }
     ],
-    "rejected": [],
+    "rejected": [
+      {
+        "title": "New Weekend Storm Threatens Greece With Snow and 9-Beaufort Gales as Attica Roads Stay Closed",
+        "reason": "Ίδιο θέμα με «Winter Storm Hits Attica: Heavy Rain in Athens, Snow on Parnitha, and Gale-Force Aegean Winds» – δεν γράφτηκε ξανά",
+        "at": "2026-12-26T03:10:18.580Z"
+      }
+    ],
     "errors": [],
     "fb": []
   },
@@ -2276,23 +2286,14 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-26T02:54:59.148Z",
-    "considered": 13,
-    "picked": 4,
+    "at": "2026-12-26T03:10:14.252Z",
+    "considered": 4,
+    "picked": 1,
     "items": [
-      "· gct | Predator Court Files Reveal Cyprus Business Pitch to Former Greek Spy Chief",
-      "✓ gct | Snappi Cyberattack Exposes Data of 20,737 Greek Bank Customers",
-      "· gct | Inmate stabs guard and takes hostage at Malandrino prison",
-      "✓ gct | AADE Launches Undercover Nightlife Audits With AI and TikTok",
-      "✓ gct | Heavy rain hits Attica as snow blankets Mount Parnitha",
-      "· gct | Greece Expands Fire Service With 1,074 Hires for 2027",
-      "· gct | Economist Robin Brooks Again Accuses Greek Shipowners of Building Russia’s Shadow Fleet",
-      "· ert | Θεσσαλονίκη: Πυρκαγιά σε διαμέρισμα 3ου ορόφου – Επιχείρησαν 20 πυροσβέστες",
-      "· gct | Greeks Celebrate Emmanouil Name Day on 26 December",
-      "· gct | Police Identify Syntagma Motorcyclist Who Knocked Down 23-Year-Old Officer",
-      "✓ gct | EU Tells Greece to Stop Delaying Biometric Border System",
-      "· ingr | Ανεύθυνο έως ανήθικο να κάνουμε εικασίες για την έκρηξη λέει ο επικρατέστερος πρόεδρος της",
-      "· ert | Ινδονησία: Σεισμός 5,5 Ρίχτερ στην περιοχή του Σουλαουέζι"
+      "· gct | Athens Day Trips: Four Festive Escapes Under Two Hours",
+      "· gct | Police Arrest Lesvos Shepherd for Breaching Foot-and-Mouth Quarantine After 100,000 Culls",
+      "✓ gct | New Weekend Storm Threatens Greece With Snow and 9-Beaufort Gales as Attica Roads Stay Clo",
+      "· ert | Βραζιλία: Τουλάχιστον 13 νεκροί και επτά τραυματίες από πυρκαγιά σε οίκο ευγηρίας"
     ]
   },
   "evergreenDone": [
