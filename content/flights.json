@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:59:21+02:00",
+  "updated": "2026-12-27T13:11:01+02:00",
   "source": {
     "name": "Aviasales",
     "url": "https://www.aviasales.com"
@@ -9,12 +9,12 @@
       "dest": "ATH",
       "he": "אתונה",
       "en": "Athens",
-      "price": 106,
-      "depart": "2027-01-12",
-      "ret": "2027-01-19",
-      "airline": "Wizz Air",
+      "price": 100,
+      "depart": "2027-01-25",
+      "ret": "2027-02-06",
+      "airline": "Israir",
       "transfers": 0,
-      "link": "https://www.aviasales.com/search/TLV1201ATH19011?t=W417997582001799766600000140TLVATH18003522001800359700000125ATHTLV_f3e76a210e8eefdee1a18a54a19a189b_9262&search_date=26122026&expected_price_uuid=01a2b127-105a-8030-681b-854d206ace70&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BSSAnsvJc_nnEV2ey15bCA&expected_price_source=share&expected_price_currency=eur&expected_price=106&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV2501ATH06021?t=6H18008916001800899700000135TLVATH18019074001801914900000125ATHTLV_5c34146dc296fe42135547774fd083af_8753&search_date=26122026&expected_price_uuid=01a2b297-1144-8030-eff5-ffb11d84eb4e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Fakr5-iW1Dj_2q2oU0QzcA&expected_price_source=share&expected_price_currency=eur&expected_price=100&marker=782936"
     },
     {
       "dest": "SKG",
@@ -70,6 +70,17 @@
       "airline": "Sky Express",
       "transfers": 2,
       "link": "https://www.aviasales.com/search/TLV0701JTR14011?t=GQ17993646001799406900000705TLVATHJTR17999259001799950200000405JTRATHTLV_624e10f0baf715484934c7c6fbe13be4_22714&search_date=24122026&expected_price_uuid=01a2a810-8b59-8040-2488-237a809fbdec&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=z6uaJBX7tLSaWO-qOaYiYA&expected_price_source=share&expected_price_currency=eur&expected_price=259&marker=782936"
+    },
+    {
+      "dest": "CHQ",
+      "he": "חאניה, כרתים",
+      "en": "Chania, Crete",
+      "price": 325,
+      "depart": "2027-01-06",
+      "ret": "2027-01-09",
+      "airline": "Sky Express",
+      "transfers": 2,
+      "link": "https://www.aviasales.com/search/TLV0601CHQ09011?t=GQ17992782001799309400000520TLVATHCHQ17994843001799559000001245CHQATHTLV_0c9e2bc4df86938db0059eb8db678e5a_28536&search_date=27122026&expected_price_uuid=01a2b502-f0a1-8030-a5bc-7a2c9507d146&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6cPZyfD05CycGa8tBTygYA&expected_price_source=share&expected_price_currency=eur&expected_price=325&marker=782936"
     }
   ]
 }
