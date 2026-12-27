@@ -1,5 +1,6 @@
 {
  "done": {
+  "alert-severe-weather-red-code-crete-evia": "2026-12-27T10:16:27.382Z",
   "morning-2026-12-27": "2026-12-27T06:26:24.198Z",
   "evening-2026-12-26": "2026-12-26T18:41:18.119Z",
   "evening-2026-12-25": "2026-12-25T18:41:21.975Z",
@@ -118,13 +119,13 @@
   "evening-2026-11-13": "2026-11-13T18:41:25.442Z",
   "morning-2026-11-13": "2026-11-13T14:44:27.833Z",
   "topic-2026-11-13": "2026-11-13T10:51:13.938Z",
-  "evening-2026-11-12": "2026-11-12T18:41:22.497Z",
-  "topic-2026-11-12": "2026-11-12T10:51:26.069Z"
+  "evening-2026-11-12": "2026-11-12T18:41:22.497Z"
  },
  "alerts": [
   "orange-thunderstorm-warning-ionian-islands",
   "argos-storm-red-code-athens",
   "thessaloniki-metro-stations-closure-sunday",
-  "greek-ferry-strike-cancelled"
+  "greek-ferry-strike-cancelled",
+  "severe-weather-red-code-crete-evia"
  ]
 }
