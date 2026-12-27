@@ -1618,7 +1618,21 @@
     "8366c5adf27f": 1798403809996,
     "db9c8d73e2c3": 1798403809996,
     "5c5615f45ba6": 1798403809996,
-    "cd88bd9347fe": 1798403809996
+    "cd88bd9347fe": 1798403809996,
+    "8232c624aa26": 1798415036808,
+    "21a4265cd71e": 1798415036808,
+    "f31e0f810443": 1798415036808,
+    "f121948c0538": 1798415036808,
+    "62a872ca9725": 1798415036808,
+    "62223df344a7": 1798415036808,
+    "c7d06cdc90c5": 1798415036808,
+    "9f43ae9c6620": 1798415036808,
+    "8776467cbe58": 1798415036808,
+    "a0551f16d9ca": 1798415036808,
+    "a52aee901bc3": 1798415036808,
+    "12fd24374463": 1798415036808,
+    "7641ccf145f4": 1798415036808,
+    "444c057324ee": 1798415036808
   },
   "pending": {},
   "sourceStatus": {
@@ -1630,12 +1644,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-27T20:36:37.860Z",
+      "at": "2026-12-27T23:43:45.740Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-27T20:36:38.509Z",
+      "at": "2026-12-27T23:43:46.467Z",
       "items": 3
     },
     "civilprotection": {
@@ -1646,27 +1660,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-27T20:36:40.358Z",
-      "items": 8
+      "at": "2026-12-27T23:43:47.947Z",
+      "items": 5
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-27T20:36:40.806Z",
-      "items": 4
+      "at": "2026-12-27T23:43:48.155Z",
+      "items": 6
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-27T20:36:41.872Z",
+      "at": "2026-12-27T23:43:49.048Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-27T20:36:42.688Z",
-      "items": 4
+      "at": "2026-12-27T23:43:49.873Z",
+      "items": 5
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-27T20:36:43.386Z",
+      "at": "2026-12-27T23:43:50.581Z",
       "items": 10
     },
     "toi-greece": {
@@ -1677,23 +1691,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-27T20:36:44.061Z",
+      "at": "2026-12-27T23:43:51.251Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-27T20:36:44.375Z",
+      "at": "2026-12-27T23:43:51.573Z",
       "items": 14
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-27T20:36:44.961Z",
-      "items": 6
+      "at": "2026-12-27T23:43:52.056Z",
+      "items": 7
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-27T20:36:45.158Z",
-      "items": 2
+      "at": "2026-12-27T23:43:52.219Z",
+      "items": 3
     },
     "ynet-greece": {
       "ok": true,
@@ -1702,12 +1716,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-27T20:36:39.349Z",
+      "at": "2026-12-27T23:43:46.838Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-27T20:36:45.880Z",
+      "at": "2026-12-27T23:43:52.883Z",
       "items": 0
     },
     "hcg": {
@@ -1718,163 +1732,63 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-27T20:36:47.413Z",
+      "at": "2026-12-27T23:43:54.148Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-27T20:36:47.655Z",
+      "at": "2026-12-27T23:43:54.384Z",
       "items": 4
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-27T20:36:47.839Z",
+      "at": "2026-12-27T23:43:54.533Z",
       "items": 2
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-27T20:36:48.063Z",
+      "at": "2026-12-27T23:43:54.736Z",
       "items": 6
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-27T20:36:48.381Z",
-      "items": 8
+      "at": "2026-12-27T23:43:55.031Z",
+      "items": 6
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-27T20:36:48.737Z",
-      "items": 11
+      "at": "2026-12-27T23:43:55.388Z",
+      "items": 12
     }
   },
   "tgOffset": 829774786,
   "today": {
-    "date": "2026-12-27",
-    "count": 5,
+    "date": "2026-12-28",
+    "count": 0,
     "published": [
       {
-        "slug": "weather-forecast-greece-christmas-weekend",
-        "title": "↻ Weather Update in Greece: Severe Storm and Strong Winds",
-        "at": "2026-12-27T01:10:13+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "weather-forecast-greece-christmas-weekend",
-        "title": "↻ Winter Storm Cuts Water in Kymi and Cancels Aegean Ferries",
-        "at": "2026-12-27T09:03:57+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "weather-forecast-greece-christmas-weekend",
-        "title": "↻ Samos Ferry Held in Port Due to Technical Failure",
-        "at": "2026-12-27T09:04:18+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "strong-winds-disrupt-ferry-services-greece",
-        "title": "Strong Winds Disrupt Ferry Services Across Greek Islands",
-        "at": "2026-12-27T11:14:11+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "severe-weather-red-code-crete-evia",
-        "title": "Severe Weather in Greece: Crete on Red Code Alert for Floods",
-        "at": "2026-12-27T11:14:27+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "greek-olive-oil-challenges-2026",
-        "title": "Greek Olive Oil Producers Face Production and Labour Challenges",
-        "at": "2026-12-27T11:15:10+02:00",
-        "section": "living"
-      },
-      {
-        "slug": "severe-weather-red-code-crete-evia",
-        "title": "↻ Greece Weather Update: Landslides in Crete and Floods in Evia",
-        "at": "2026-12-27T16:27:54+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "severe-weather-red-code-crete-evia",
-        "title": "↻ Greece Weather Update: Storms Expected to Ease Starting Monday",
-        "at": "2026-12-27T18:08:57+02:00",
-        "section": "travel"
-      },
-      {
-        "slug": "tax-changes-2027-greece",
-        "title": "Greece: 13 tax changes planned for 2027",
-        "at": "2026-12-27T21:38:29+02:00",
-        "section": "real-estate"
-      },
-      {
-        "slug": "new-luxury-hotels-greece-2027",
-        "title": "New luxury hotels set to open across Greek islands in 2027",
-        "at": "2026-12-27T21:38:40+02:00",
-        "section": "israelis"
-      },
-      {
-        "slug": "severe-weather-red-code-crete-evia",
-        "title": "↻ Severe Storms and High Waves Hit Crete Causing Damage and Disruptions",
-        "at": "2026-12-27T21:39:11+02:00",
-        "section": "travel"
+        "slug": "earthquake-magnitude-53-fry-greece-december-2026",
+        "title": "Earthquake Magnitude 5.3 Recorded in Greece",
+        "at": "2026-12-28T01:44:15+02:00",
+        "section": "breaking"
       }
     ],
-    "rejected": [
-      {
-        "title": "Greece Sees Surge in New Mortgages Alongside Rising Non-Performing Loans",
-        "reason": "Ουδέτερη εκδοχή: Typo in Hebrew title: 'היסף' should be 'היקף'.",
-        "at": "2026-12-26T23:09:34.474Z"
-      },
-      {
-        "title": "Foreign Property Buyers Shift Towards Permanent Homes in Greece",
-        "reason": "Ίδιο θέμα με «Greek housing market: moderate price growth projected for 2027» – δεν γράφτηκε ξανά",
-        "at": "2026-12-27T07:04:21.645Z"
-      },
-      {
-        "title": "Sklavenitis Supermarkets Hit by Cyberattack Affecting Online Customer Data",
-        "reason": "Ουδέτερη εκδοχή: Typo in Hebrew tldr: 'רשת הססקלאבניטיס' contains a double ס.",
-        "at": "2026-12-27T09:13:43.773Z"
-      },
-      {
-        "title": "Σπανάκης: «Βλέπει» συγκράτηση τιμών και μιλά για αιτιολογημένες ανατιμήσεις τον Ιανουάριο – Τι είπε για τον εκλογικό νόμο",
-        "reason": "Αριθμοί που δεν υπάρχουν στην πηγή: 2024",
-        "at": "2026-12-27T09:14:59.039Z"
-      },
-      {
-        "title": "Σε κλοιό τα Airbnb το 2027 – Τα πρόστιμα",
-        "reason": "Ίδιο θέμα με «Greek housing market: moderate price growth projected for 2027» – δεν γράφτηκε ξανά",
-        "at": "2026-12-27T14:27:38.329Z"
-      },
-      {
-        "title": "Ουρές στα φαρμακεία εν μέσω της έξαρσης κορωνοϊού και γρίπης – Στο «κόκκινο» τα νοσοκομεία",
-        "reason": "Ίδιο θέμα με «Greece reports rise in flu and COVID-19 hospital admissions» – δεν γράφτηκε ξανά",
-        "at": "2026-12-27T14:27:59.151Z"
-      },
-      {
-        "title": "Five Missing Climbers Found Safe on Mount Erymanthos After Fire Service Search",
-        "reason": "Αριθμοί που δεν υπάρχουν στην πηγή: 112",
-        "at": "2026-12-27T16:09:31.386Z"
-      },
-      {
-        "title": "Ακίνητα: Η αστική αναβάθμιση της Αθήνας ως παράγοντας δημιουργίας υπεραξιών",
-        "reason": "Ίδιο θέμα με «Greek housing market: moderate price growth projected for 2027» – δεν γράφτηκε ξανά",
-        "at": "2026-12-27T19:39:18.759Z"
-      }
-    ],
+    "rejected": [],
     "errors": [],
     "fb": [
       {
-        "slug": "strong-winds-disrupt-ferry-services-greece",
-        "at": "2026-12-27T09:14:12.144Z"
-      },
-      {
-        "slug": "tax-changes-2027-greece",
-        "at": "2026-12-27T19:38:29.686Z"
+        "slug": "earthquake-magnitude-53-fry-greece-december-2026",
+        "at": "2026-12-27T23:44:15.597Z"
       }
     ],
     "ig": []
   },
   "history": [
+    {
+      "date": "2026-12-27",
+      "count": 5,
+      "rejected": 8
+    },
     {
       "date": "2026-12-26",
       "count": 5,
@@ -2169,32 +2083,28 @@
       "date": "2026-10-29",
       "count": 5,
       "rejected": 8
-    },
-    {
-      "date": "2026-10-28",
-      "count": 3,
-      "rejected": 15
     }
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-27T20:36:49.996Z",
-    "considered": 13,
-    "picked": 0,
+    "at": "2026-12-27T23:43:56.808Z",
+    "considered": 14,
+    "picked": 1,
     "items": [
-      "· gct | Greek Police Conduct Over 34,000 Christmas Breath Tests",
-      "· gct | Three in Four Greeks Switch Stores Due to Poor Service",
-      "· gct | Thessaloniki Runs Out of Diagnostic Tests Amid Virus Surge",
-      "· gct | Two Arrested Over Christmas Day Home Burglary",
-      "· gct | Thessaloniki Honours Murdered Police Officer Giorgos Lyggeridis",
-      "· gct | Thessaloniki Honours Murdered Police Officer Giorgos Lyggeridis",
-      "· gct | Woman, Newborn and Child Die on Migrant Boat off Crete",
-      "· gct | A Deadly Chariot Riot Gave Constantinople Its New Hagia Sophia",
-      "· naftemporiki | «Φάγαμε το ίδιο ψωμί» – Οι πρόσφυγες του ’22 στον έρανο για τον μεγάλο σεισμό του 1939 στη",
-      "· ingr | Ακρίβεια: Ποδαρικό με ανατιμήσεις θα κάνει το 2027 – Πληθωρισμός κερδών το 2026",
-      "· ert | Ισραήλ: Παραιτήθηκε ο διοικητής της Κεντρικής Τράπεζας, Αμίρ Γιαρόν",
-      "· ingr | Housing Europe: Στεγαστική πολιτική δεν είναι μόνο τα σπίτια",
-      "· gn-iefimerida | Ισραήλ: Ο πρώην εκπρόσωπος του στρατού, Ντάνιελ Χαγκάρι, αναλαμβάνει εκπρόσωπος Τύπου της "
+      "· gct | Greek Nurse Says Court Ruling Won Back COVID Suspension Pay",
+      "· ingr | Ο Τραμπ είπε-ξείπε: Δεν θα υπογράψει το νόμο για τον έλεγχο εξαγωγών μικροτσίπ που ψηφίστη",
+      "· ert | Ευθύμιος Λέκκας στο ΕΡΤnews για τις διαδοχικές σεισμικές δονήσεις: «Δεν υπάρχει λόγος ανησ",
+      "· ingr | Έντονη σεισμική δραστηριότητα ανοιχτά της Κάσου – 5,2 Ρίχτερ η ισχυρότερη δόνηση – Καθησυχ",
+      "· ert | Ισχυρός σεισμός 5,2 Ρίχτερ στη θαλάσσια περιοχή μεταξύ Κάσου και Κρήτης: Προηγήθηκαν δύο δ",
+      "✓ usgs | M 5.3 - 39 km NW of Fry, Greece",
+      "· ert | Σεισμός 4,6 Ρίχτερ στην Ανατολική Κρήτη",
+      "· naftemporiki | Σεισμική δόνηση 4,8 Ρίχτερ στην Ανατολική Κρήτη",
+      "· ingr | Απανωτές σεισμικές δονήσεις ανοιχτά της Κάσου – Έντονη δραστηριότητα",
+      "· gn-iefimerida | Σεισμός στην Κάσο μεγέθους 4,6 Ρίχτερ - iefimerida.gr",
+      "· usgs | M 4.9 - 36 km WNW of Fry, Greece",
+      "· gct | Serbia Elects Radomir Šajčić as New President",
+      "· gct | Retired Turkish General Questions Greece’s Military Ability",
+      "· gn-iefimerida | Κηδεύτηκε ο Μπιλάλ Αμπού Ίσα, κορυφαίος στρατιωτικός της Χεζμπολάχ -Σκοτώθηκε σε ισραηλινό"
     ]
   },
   "evergreenDone": [
@@ -2254,6 +2164,24 @@
         "image": "https://images.pexels.com/photos/14754006/pexels-photo-14754006.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
         "post_he": "יוון: 13 שינויים צפויים במערכת המס ב-2027\n\nרשויות המס ביוון פרסמו רשימה של 13 שינויים רגולטוריים ופיסקליים שצפויים להיכנס לתוקף בשנת 2027.\n\nhttps://yavanet.gr/a/tax-changes-2027-greece/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post",
         "post_en": "Greece: 13 tax changes planned for 2027\n\nGreek tax authorities have announced a package of 13 regulatory and fiscal changes scheduled to take effect in 2027.\n\nhttps://yavanet.gr/en/a/tax-changes-2027-greece/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post"
+      }
+    },
+    {
+      "slug": "earthquake-magnitude-53-fry-greece-december-2026",
+      "url": "https://yavanet.gr/a/earthquake-magnitude-53-fry-greece-december-2026/",
+      "at": "2026-12-27T23:44:15.597Z",
+      "make": {
+        "url_he": "https://yavanet.gr/a/earthquake-magnitude-53-fry-greece-december-2026/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post",
+        "url_en": "https://yavanet.gr/en/a/earthquake-magnitude-53-fry-greece-december-2026/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post",
+        "title_he": "רעידת אדמה בעוצמה 5.3 הורגשה ביוון",
+        "title_en": "Earthquake Magnitude 5.3 Recorded in Greece",
+        "dek_he": "רעידת אדמה בעוצמה 5.3 התרחשה ביוון בסוף השבוע. הרשויות במדינה עוקבות אחר המצב לאחר הרעש שעומקו נאמד בעשר קילומטרים.",
+        "dek_en": "An earthquake measuring magnitude 5.3 was registered in Greece. Authorities and scientific institutes are monitoring seismic activity following the tremor.",
+        "section": "breaking",
+        "breaking": true,
+        "image": "https://yavanet.gr/og.png",
+        "post_he": "🔴 רעידת אדמה בעוצמה 5.3 הורגשה ביוון\n\nרעידת אדמה בעוצמה 5.3 התרחשה ביוון בסוף השבוע. הרשויות במדינה עוקבות אחר המצב לאחר הרעש שעומקו נאמד בעשר קילומטרים.\n\nhttps://yavanet.gr/a/earthquake-magnitude-53-fry-greece-december-2026/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post",
+        "post_en": "Earthquake Magnitude 5.3 Recorded in Greece\n\nAn earthquake measuring magnitude 5.3 was registered in Greece. Authorities and scientific institutes are monitoring seismic activity following the tremor.\n\nhttps://yavanet.gr/en/a/earthquake-magnitude-53-fry-greece-december-2026/?utm_source=facebook&utm_medium=social&utm_campaign=auto-post"
       }
     }
   ]
