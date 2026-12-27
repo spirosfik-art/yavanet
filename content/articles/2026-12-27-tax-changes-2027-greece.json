@@ -15,10 +15,10 @@
   ],
   "image": {
     "type": "photo",
-    "url": "https://images.pexels.com/photos/14754006/pexels-photo-14754006.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "alt": "Stunning aerial view of Athens showing a vibrant cityscape with autumn colors.",
-    "credit": "Photo: Alex Does Pictures / Pexels",
-    "creditUrl": "https://www.pexels.com/photo/golden-trees-growing-on-city-streets-14754006/",
+    "url": "https://images.pexels.com/photos/15141174/pexels-photo-15141174.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Explore Athens cityscape through historical columns, highlighting the blend of ancient and urban Greece.",
+    "credit": "Photo: Matheus Bertelli / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/cityscape-of-athens-15141174/",
     "license": "Pexels License",
     "fallbackKey": null
   },
@@ -51,6 +51,8 @@
     "sourceHash": "898da8acd429",
     "model": "gemini-2.5-flash",
     "checkedAt": "2026-12-27T19:38:29.685Z",
-    "official": false
+    "official": false,
+    "photoTried": true,
+    "photoDedup": true
   }
 }
