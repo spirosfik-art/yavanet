@@ -1663,7 +1663,9 @@
     "47d8fe06f008": 1798437818630,
     "bd0edbe4ab52": 1798437818630,
     "b0a984dc8619": 1798437818630,
-    "c22eac86d82f": 1798437818630
+    "c22eac86d82f": 1798437818630,
+    "46e625f62204": 1798439106081,
+    "a53741c660a1": 1798439106081
   },
   "pending": {
     "1b9f08": {
@@ -1983,12 +1985,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-28T06:03:15.078Z",
-      "items": 10
+      "at": "2026-12-28T06:24:55.134Z",
+      "items": 0
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-28T06:03:15.903Z",
+      "at": "2026-12-28T06:24:55.904Z",
       "items": 3
     },
     "civilprotection": {
@@ -1999,27 +2001,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-28T06:03:17.299Z",
+      "at": "2026-12-28T06:24:57.301Z",
       "items": 5
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-28T06:03:17.422Z",
+      "at": "2026-12-28T06:24:57.398Z",
       "items": 7
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-28T06:03:19.247Z",
+      "at": "2026-12-28T06:24:59.606Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-28T06:03:20.098Z",
+      "at": "2026-12-28T06:25:00.487Z",
       "items": 7
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-28T06:03:21.029Z",
+      "at": "2026-12-28T06:25:01.037Z",
       "items": 10
     },
     "toi-greece": {
@@ -2030,22 +2032,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-28T06:03:21.662Z",
-      "items": 5
+      "at": "2026-12-28T06:25:01.850Z",
+      "items": 0
     },
     "gct": {
-      "ok": true,
-      "at": "2026-12-28T06:03:21.799Z",
-      "items": 14
+      "ok": false,
+      "at": "2026-12-28T06:25:01.911Z",
+      "error": "HTTP 403",
+      "fails": 1
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-28T06:03:22.353Z",
+      "at": "2026-12-28T06:25:01.978Z",
       "items": 8
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-28T06:03:22.893Z",
+      "at": "2026-12-28T06:25:02.198Z",
       "items": 5
     },
     "ynet-greece": {
@@ -2055,12 +2058,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-28T06:03:16.147Z",
+      "at": "2026-12-28T06:24:56.116Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-28T06:03:23.714Z",
+      "at": "2026-12-28T06:25:03.242Z",
       "items": 0
     },
     "hcg": {
@@ -2071,32 +2074,32 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-28T06:03:25.764Z",
+      "at": "2026-12-28T06:25:04.190Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-28T06:03:25.940Z",
+      "at": "2026-12-28T06:25:04.382Z",
       "items": 3
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-28T06:03:26.085Z",
+      "at": "2026-12-28T06:25:04.593Z",
       "items": 2
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-28T06:03:26.214Z",
+      "at": "2026-12-28T06:25:04.733Z",
       "items": 4
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-28T06:03:26.482Z",
-      "items": 6
+      "at": "2026-12-28T06:25:05.012Z",
+      "items": 7
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-28T06:03:26.843Z",
+      "at": "2026-12-28T06:25:05.368Z",
       "items": 15
     }
   },
@@ -2432,38 +2435,12 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-28T06:03:38.630Z",
-    "considered": 28,
-    "picked": 4,
+    "at": "2026-12-28T06:25:06.081Z",
+    "considered": 2,
+    "picked": 0,
     "items": [
-      "· gn-kathimerini | Στροφή Τραμπ: Δεν θα υπογράψει το νομοσχέδιο για τις εξαγωγές τσιπ τεχνητής νοημοσύνης - k",
-      "· gn-iefimerida | Νίκος Θωμαϊδης στο iefimerida: Συναγερμός από τα λύματα της Αττικής -Κορωνοϊός σε επίπεδα ",
-      "· naftemporiki | Ο πόλεμος που φοβάται ακόμη και ο Τραμπ: Η Κίνα βγάζει το όπλο της, η Ευρώπη έχει 150 ημέρ",
-      "· gn-kathimerini | Κάσος: Συνεχίζεται η σεισμική δραστηριότητα – Σε ετοιμότητα η Πολιτική Προστασία - kathime",
-      "· gn-iefimerida | Συνεχίζεται η σεισμική δραστηριότητα στη θαλάσσια περιοχή μεταξύ Κάσου και Κρήτης μετά τα ",
-      "✓ naftemporiki | Ηλεκτρονικές αποδείξεις: Ποιες μετρούν διπλά για την κάλυψη του 30% – Πώς θα γλιτώσετε τον",
-      "· gct | Greece’s 2027 Public Holidays Give Workers Three Long Weekends",
-      "· gct | Greek Weather Clears From Monday After Storm Batters Evia and Crete",
-      "· gct | Mitsotakis Hears Metsovo Is Having Its Best Year in Years",
-      "· ingr | Σεισμός στην Κάσο: Αλλεπάλληλες δονήσεις μετά τα 5,2 Ρίχτερ – Σε επιφυλακή η Πολιτική Προσ",
-      "· gct | Conflicting Reports Cloud Location of Turkey’s Russian S-400 Missiles",
-      "✓ gct | Forgotten Antiparochi Rights Could Make the State a Co-Owner",
-      "· ingr | Οι επενδύσεις στo κράτος πρόνοιας και η ανάπτυξη – Γιατί ο ελέφαντας στο δωμάτιο είναι η φ",
-      "· gct | Kylie Jenner Wears Greek Designer Celia Kritharioti on Christmas Eve",
-      "· ingr | Υποχωρεί η κακοκαιρία, πού αναμένονται βροχές – Ο καιρός μέχρι την Πρωτοχρονιά",
-      "· gct | Koupes: Crispy Cypriot Bulgur Shells Filled With Spiced Mince",
-      "· ert | Συνεχίζεται η σεισμική δραστηριότητα μεταξύ Κρήτης και Κάσου – Σε επιφυλακή η Πολιτική Προ",
-      "✓ naftemporiki | Σεισμός 5,2 Ρίχτερ στην Κάσο: Μπαράζ δονήσεων τη νύχτα και τα ξημερώματα – Τι λέει ο Λέκκα",
-      "· ingr | Ο δρ Χουσάμ Αμπού Σαφίγια έκλεισε δύο χρόνια στις ισραηλινές φυλακές χωρίς κατηγορία",
-      "· gct | Storm Batters Crete as Waves Reach Chania Harbour Shops",
-      "· ert | Λίβανος: Σε πυρκαγιά σε εργοστάσιο υποδημάτων αποδίδει η Χεζμπολάχ τις εκρήξεις στη Βηρυτό",
-      "· gct | Greek Stocks Beat US Market Over the Last 10 Years",
-      "· gct | Former Parliament Speaker Byron Polydoras Hospitalised With Severe Pneumonia",
-      "✓ gct | Suppliers Signal Supermarket Price Rises of up to 10%",
-      "· ert | Ο ισραηλινός στρατός διαψεύδει αναφορές για πλήγματα στην ευρύτερη περιοχή της Βηρυτού",
-      "· gct | Church Honours the 20,000 Martyrs of Nicomedia on 28 December",
-      "· ert | Λίβανος: Ισχυρές εκρήξεις στα νότια προάστια της Βηρυτού",
-      "· usgs | M 4.9 - 31 km WNW of Fry, Greece"
+      "· gn-kathimerini | Υποχωρεί η κακοκαιρία – Με τι καιρό θα κάνουμε Πρωτοχρονιά - kathimerini",
+      "· ert | Λίβανος: Τρεις ισχυρές εκρήξεις στη Βηρυτό – Για βιομηχανικό ατύχημα κάνει λόγο η Χεζμπολά"
     ]
   },
   "evergreenDone": [
