@@ -14,8 +14,13 @@
     }
   ],
   "image": {
-    "type": "illustration",
-    "key": "sea"
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/10397208/pexels-photo-10397208.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "An aerial view showcasing the tightly packed buildings of Athens, Greece, featuring urban rooftops and diverse architecture.",
+    "credit": "Photo: Maria Tsegelnik / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/trees-and-rooftops-cityscape-10397208/",
+    "license": "Pexels License",
+    "fallbackKey": "sea"
   },
   "alert": null,
   "he": {
@@ -46,6 +51,7 @@
     "sourceHash": "035e5ba69279",
     "model": "gemini-2.5-flash",
     "checkedAt": "2026-12-28T16:26:35.677Z",
-    "official": false
+    "official": false,
+    "photoTried": true
   }
 }

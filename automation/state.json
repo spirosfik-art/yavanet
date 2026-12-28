@@ -1644,7 +1644,22 @@
     "87c70b731a74": 1798475324798,
     "a988efc3ec09": 1798475324798,
     "1ffeb2bc4f4b": 1798475324798,
-    "28720aaf1efa": 1798475324798
+    "28720aaf1efa": 1798475324798,
+    "df8bcc2ae4cb": 1798477237061,
+    "9047a6bff73d": 1798477237061,
+    "d560ed759ad9": 1798477237061,
+    "8e8598a3dab7": 1798477237061,
+    "f4fd5414b0e4": 1798477237061,
+    "5ce0571b6cc2": 1798477237061,
+    "0ae9df6652e9": 1798477237061,
+    "39a1352ac292": 1798477237061,
+    "08a0f2b858bd": 1798477237061,
+    "3cc7cbdf3651": 1798477237061,
+    "285015b884ec": 1798477237061,
+    "2d406c138456": 1798477237061,
+    "ff9c0c41a67d": 1798477237061,
+    "89956cbb600b": 1798477237061,
+    "1ce1d1f6f0c5": 1798477237061
   },
   "pending": {},
   "sourceStatus": {
@@ -1656,12 +1671,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-28T16:28:11.690Z",
+      "at": "2026-12-28T17:00:14.737Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-28T16:28:12.526Z",
+      "at": "2026-12-28T17:00:15.307Z",
       "items": 3
     },
     "civilprotection": {
@@ -1672,27 +1687,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-28T16:28:14.627Z",
+      "at": "2026-12-28T17:00:16.388Z",
       "items": 5
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-28T16:28:15.007Z",
+      "at": "2026-12-28T17:00:16.502Z",
       "items": 9
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-28T16:28:16.202Z",
+      "at": "2026-12-28T17:00:17.461Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-28T16:28:17.243Z",
+      "at": "2026-12-28T17:00:18.160Z",
       "items": 4
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-28T16:28:18.056Z",
+      "at": "2026-12-28T17:00:18.505Z",
       "items": 10
     },
     "toi-greece": {
@@ -1703,23 +1718,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-28T16:28:18.675Z",
+      "at": "2026-12-28T17:00:18.936Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-28T16:28:18.780Z",
+      "at": "2026-12-28T17:00:19.039Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-28T16:28:19.505Z",
+      "at": "2026-12-28T17:00:19.214Z",
       "items": 3
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-28T16:28:19.712Z",
-      "items": 4
+      "at": "2026-12-28T17:00:19.337Z",
+      "items": 5
     },
     "ynet-greece": {
       "ok": true,
@@ -1728,12 +1743,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-28T16:28:12.993Z",
+      "at": "2026-12-28T17:00:15.612Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-28T16:28:20.430Z",
+      "at": "2026-12-28T17:00:19.830Z",
       "items": 0
     },
     "hcg": {
@@ -1744,32 +1759,32 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-28T16:28:21.804Z",
+      "at": "2026-12-28T17:00:21.166Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-28T16:28:21.968Z",
+      "at": "2026-12-28T17:00:21.373Z",
       "items": 1
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-28T16:28:22.102Z",
+      "at": "2026-12-28T17:00:21.578Z",
       "items": 4
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-28T16:28:22.239Z",
+      "at": "2026-12-28T17:00:21.770Z",
       "items": 5
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-28T16:28:22.520Z",
+      "at": "2026-12-28T17:00:22.110Z",
       "items": 8
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-28T16:28:22.940Z",
+      "at": "2026-12-28T17:00:22.538Z",
       "items": 16
     }
   },
@@ -2133,40 +2148,27 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-28T16:28:44.798Z",
-    "considered": 40,
-    "picked": 3,
+    "at": "2026-12-28T17:00:37.061Z",
+    "considered": 17,
+    "picked": 2,
     "items": [
-      "· gtp | Alexandroupolis to Reconnect with Western Europe in June 2027 After 17 Years",
-      "· gtp | INSETE: Tourism Growth Varies Across Greece’s Regions in 2025",
-      "· gtp | Bank of Greece: Major Investments Reshape Greece’s Port Infrastructure",
-      "· ingr | Ανδρουλάκης: Για το ΠΑΣΟΚ, πρώτη προτεραιότητα είναι η αναγέννηση του ΕΣΥ – Δημόσιο, καθολ",
-      "· gn-pm | Πρόγραμμα του Πρωθυπουργού Κυριάκου Μητσοτάκη για αύριο, Τρίτη 29 Δεκεμβρίου 2026 - πρωθυπ",
-      "· gct | Greek Drivers Face €30 Fines Without Upgraded First-Aid Kits From 1 January",
-      "· gct | Dendias and Senior Ministers to Testify in Predator Appeal Trial",
-      "· naftemporiki | Χρηματιστήριο: Κινήσεις ωραιοποίησης πριν το φινάλε του 2026 – Επιλεκτικές αγορές στις παρ",
-      "· gct | Christmas Drink-Driving Checks Catch 164 Greek Drivers as New Year Patrols Loom",
-      "· gn-iefimerida | Οι φορολογικές ελαφρύνσεις και απαλλαγές που φέρνει το 2027 -Αναλυτικά οι ρυθμίσεις - iefi",
-      "· gn-kathimerini | Οι αλλαγές στη φορολογία για μισθωτούς, επαγγελματίες, ιδιοκτήτες ακινήτων και επιχειρήσει",
-      "· gct | Bank of Cyprus Restores Services After Suspected Global Cyberattack",
-      "· naftemporiki | 18ο «briefing για τους πολίτες» – Π. Μαρινάκης: «Δεν είναι μόνο άδικο, είναι εξοργιστικό ν",
-      "· gct | Peacekeepers Deny UN Helicopter Strayed Over Occupied North of Cyprus",
-      "· gct | ExxonMobil Withdraws From Southwest of Crete Block and Shifts to Ionian Sea",
-      "· gct | Greek Yoghurt Exports Soar as Dairy Firms Invest Hundreds of Millions",
-      "· gtp | Crete Among Europe’s Mild-Weather Destinations for February Getaways",
-      "· naftemporiki | «Περιορισμένες επιπτώσεις» βλέπουν οι επενδυτές μετά τις αμερικανικές επιθέσεις στην Κούβα",
-      "· ert | Έτρεξαν για να ενισχύσουν πυρόπληκτες οικογένειες από το Πόρτο Γερμενό – 3o Μάνδρα Santa R",
-      "✓ naftemporiki | Nvisionist-Steadicopter: Joint Venture για την εγκατάσταση γραμμής παραγωγής μη επανδρωμέν",
-      "· gn-pm | Ενημερωτικό σημείωμα για την παρουσία του Πρωθυπουργού Κυριάκου Μητσοτάκη στα εγκαίνια των",
-      "· ert | Παράταση συμβάσεων για εργαζόμενους, αλλά και παραμονή άλλων που θα συνταξιοδοτούνταν, για",
-      "· ert | Μητσοτάκης: Ας δούμε το ποτήρι μισογεμάτο και ας πιστέψουμε στις δυνατότητες όλων μας – Μό",
-      "· gn-iefimerida | ΥΠΕΞ Κούβας: Διακόπτουμε τις διπλωματικές σχέσεις με ΗΠΑ, αναστέλλονται οι πτήσεις επιστρο",
-      "· ingr | Καταγγελία για σεξουαλική παρενόχληση σε βάρος πρώην παίκτη του ΟΦΗ",
-      "· gn-iefimerida | Μητσοτάκης από Μέτσοβο: Η καλύτερη τουριστική περίοδος των τελευταίων ετών -Απάντηση σε όσ",
-      "· ingr | Γερμανία: Πώς έγινε η κατάρρευση της πολυκατοικίας – Ένας νεκρός, 4 τραυματίες και πολλοί ",
-      "· gn-kathimerini | Ισραήλ: Σχέδιο για διετή προϋπολογισμό και μεταρρυθμίσεις για την ανάκαμψη της οικονομίας ",
-      "· gtp | Satellite Technology and AI Offer New Tools for Protecting Cultural Heritage",
-      "· ert | «Γρουνάδκο» στα Βασιλικά Θεσσαλονίκης: Τσιγαρίδες, κρασί και αναβίωση του παλιού χριστουγε"
+      "· naftemporiki | Κούβα: Σε ετοιμότητα αμερικανικά αεροσκάφη για ενδεχόμενα αντίποινα",
+      "✓ gn-iefimerida | Κάσος: 37 σεισμικές δονήσεις το τελευταίο 24ωρο, η μεγαλύτερη 5,2 Ρίχτερ -«Έχουμε μάθει να",
+      "· gct | AADE Readies MIDA Property Registry to Expose Undeclared Rentals",
+      "· gct | New Blue Electricity Tariffs in Greece Rise 47% in a Year",
+      "· gct | Earthquake Swarm Between Crete and Kasos Puts Emergency Crews on Alert",
+      "· gct | Agrafa: Lakes, Stone Huts and Warm Mountain Welcomes",
+      "· usgs | M 5.0 - 37 km WNW of Fry, Greece",
+      "· gn-kathimerini | Ισραήλ: Διασώθηκε καρακάλ που εντοπίστηκε να περιφέρεται σε δρόμους και αυλές πόλης - kath",
+      "· gct | Kafeini Expands with New Section at Ramsgate Beach, Sydney",
+      "· minfin | Εκτέλεση Κρατικού Προϋπολογισμού περιόδου Ιανουαρίου-Νοεμβρίου 2026 (οριστικά στοιχεία)",
+      "· gct | US Strikes Naval Shipyard in Havana as Trump Warns Cuba",
+      "✓ gn-kathimerini | Κορυδαλλός: Πυρκαγιά σε αστικό λεωφορείο – Σώοι οι επιβάτες, διακόπηκε η κυκλοφορία - kath",
+      "· gn-iefimerida | Φωτιά σε λεωφορείο στον Κορυδαλλό -Αποβιβάστηκαν οι επιβάτες, πού διεκόπη η κυκλοφορία - i",
+      "· gn-iefimerida | Ο Τραμπ δεν θα υπογράψει το νομοσχέδιο για τις εξαγωγές μικροτσίπ στην Κίνα, αλλά θα επιτρ",
+      "· gn-iefimerida | Λέκκας για τη σεισμική δραστηριότητα μεταξύ Κάσου και Κρήτης, μετά τα 5,2 Ρίχτερ: Παρακολο",
+      "· gn-hcg | Αίτηση εξαίρεσης για τη χρήση του πλοίου “NEXANS SKAGERRAK” (ΙΜΟ: 7619458) σημαίας Νορβηγί",
+      "· gn-iefimerida | Axios: Ο Λευκός Οίκος προειδοποιεί ότι το νομοσχέδιο για τα τσιπ καθιστά την κινεζική επίθ"
     ]
   },
   "evergreenDone": [
