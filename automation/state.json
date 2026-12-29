@@ -1,18 +1,6 @@
 {
   "paused": false,
   "seen": {
-    "38a524154cbc": 1797324835203,
-    "df63fb6d419c": 1797324835203,
-    "c83384c853b8": 1797324835203,
-    "83c8177489bc": 1797324835203,
-    "8ed02f4c9239": 1797324835203,
-    "16e8891718c3": 1797324835203,
-    "3b747b4ef6e2": 1797324835203,
-    "3e14b612b21e": 1797324835203,
-    "dc6a944f870c": 1797324835203,
-    "a56574152099": 1797324835203,
-    "130679e312d6": 1797324835203,
-    "5323357044b4": 1797324835203,
     "4b96d61c4b9b": 1797680154244,
     "5607e1b0c358": 1798268738798,
     "1a4cf48b2870": 1798268738798,
@@ -1642,7 +1630,25 @@
     "2a4f025b16f5": 1798530371855,
     "b978a61ee050": 1798530371855,
     "f14d8755bdd0": 1798530371855,
-    "6e2d390dc0ae": 1798530371855
+    "6e2d390dc0ae": 1798530371855,
+    "8ab7843dcc90": 1798560097184,
+    "c5ea8782df6b": 1798560097184,
+    "f326711aa65d": 1798560097184,
+    "b79d96e64250": 1798560097184,
+    "bd15b1f630df": 1798560097184,
+    "79477d1a9f42": 1798560097184,
+    "6cfdf4282a4e": 1798560097184,
+    "8bd492713ba3": 1798560097184,
+    "beb67844e176": 1798560097184,
+    "634212be259f": 1798560097184,
+    "ed00c8cc7d01": 1798560097184,
+    "22a80a818093": 1798560097184,
+    "21ef76ca8cf7": 1798560097184,
+    "09b0309db467": 1798560097184,
+    "bc4fb06261f0": 1798560097184,
+    "f6456c796e38": 1798560097184,
+    "32b70a53172f": 1798560097184,
+    "6e26636a39a7": 1798560097184
   },
   "pending": {},
   "sourceStatus": {
@@ -1654,12 +1660,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-29T07:45:59.475Z",
-      "items": 10
+      "at": "2026-12-29T16:01:26.028Z",
+      "items": 0
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-29T07:46:00.251Z",
+      "at": "2026-12-29T16:01:27.110Z",
       "items": 3
     },
     "civilprotection": {
@@ -1670,27 +1676,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-29T07:46:01.445Z",
+      "at": "2026-12-29T16:01:28.172Z",
       "items": 0
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-29T07:46:01.811Z",
+      "at": "2026-12-29T16:01:28.545Z",
       "items": 9
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-29T07:46:03.251Z",
+      "at": "2026-12-29T16:01:30.318Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-29T07:46:04.123Z",
-      "items": 5
+      "at": "2026-12-29T16:01:31.182Z",
+      "items": 2
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-29T07:46:04.525Z",
+      "at": "2026-12-29T16:01:32.046Z",
       "items": 10
     },
     "toi-greece": {
@@ -1701,23 +1707,24 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-29T07:46:04.959Z",
-      "items": 5
+      "at": "2026-12-29T16:01:32.839Z",
+      "items": 0
     },
     "gct": {
-      "ok": true,
-      "at": "2026-12-29T07:46:05.270Z",
-      "items": 15
+      "ok": false,
+      "at": "2026-12-29T16:01:32.881Z",
+      "error": "HTTP 403",
+      "fails": 1
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-29T07:46:06.044Z",
-      "items": 4
+      "at": "2026-12-29T16:01:32.935Z",
+      "items": 3
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-29T07:46:06.198Z",
-      "items": 2
+      "at": "2026-12-29T16:01:33.152Z",
+      "items": 5
     },
     "ynet-greece": {
       "ok": true,
@@ -1726,12 +1733,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-29T07:46:00.781Z",
+      "at": "2026-12-29T16:01:27.338Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-29T07:46:06.804Z",
+      "at": "2026-12-29T16:01:34.049Z",
       "items": 0
     },
     "hcg": {
@@ -1742,33 +1749,35 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-29T07:46:08.201Z",
+      "at": "2026-12-29T16:01:34.980Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-29T07:46:08.376Z",
-      "items": 1
+      "at": "2026-12-29T16:01:35.142Z",
+      "items": 0
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-29T07:46:08.530Z",
-      "items": 4
+      "at": "2026-12-29T16:01:35.313Z",
+      "items": 5
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-29T07:46:08.681Z",
-      "items": 7
+      "at": "2026-12-29T16:01:35.492Z",
+      "items": 8
     },
     "gn-kathimerini": {
-      "ok": true,
-      "at": "2026-12-29T07:46:08.952Z",
-      "items": 6
+      "ok": false,
+      "at": "2026-12-29T16:01:35.933Z",
+      "error": "HTTP 429",
+      "fails": 1
     },
     "gn-iefimerida": {
-      "ok": true,
-      "at": "2026-12-29T07:46:09.320Z",
-      "items": 13
+      "ok": false,
+      "at": "2026-12-29T16:01:36.273Z",
+      "error": "HTTP 429",
+      "fails": 1
     }
   },
   "tgOffset": 829774786,
@@ -2083,40 +2092,28 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-29T07:46:11.855Z",
-    "considered": 32,
+    "at": "2026-12-29T16:01:37.184Z",
+    "considered": 18,
     "picked": 0,
     "items": [
-      "· naftemporiki | Τυχερά παίγνια: Ανοδικές οι επιδόσεις του κλάδου το 2026 – Ο παράγοντες που καθορίζουν την",
-      "· ingr | Greece Extends Airbnb Registration Ban Through 2027",
-      "· ert | Η κυβέρνηση Τραμπ προετοιμάζει τριμερή συνάντηση τον επόμενο μήνα για την επανέναρξη των δ",
-      "· ert | Λέκκας στο ΕΡΤnews για τη σεισμική δραστηριότητα μεταξύ Κάσου-Κρήτης: Δεν προβληματιζόμαστ",
-      "· ert | Γάζα: Στους 75.000 ανήλθε ο αριθμός των νεκρών από τον ισραηλινό πόλεμο, σύμφωνα με το υπο",
-      "· ert | Το Ισραήλ σχεδιάζει κατάληψη εδαφών με ρομπότ – 1 εκατ. drones στον νέο κλάδο του στρατού",
-      "· gct | Greece Condemns Beheading of 34 Christians in Mozambique Church Attack",
-      "· naftemporiki | Ελεύθεροι επαγγελματίες: Τριπλή φορολογική ελάφρυνση το 2027 – Ποιοι θα πληρώσουν λιγότερα",
-      "· gct | Theologian and ‘Demonologist’ Face €52,500 Fraud Trial in Thessaloniki",
-      "· gn-iefimerida | Θεσσαλονίκη: Φωτιά σε διαμέρισμα 4ου ορόφου, απεγκλωβίστηκε ο ηλικιωμένος ένοικος - iefime",
-      "· ingr | Θεσσαλονίκη: Φωτιά σε διαμέρισμα 4ου ορόφου – Απεγκλωβίστηκε ηλικιωμένος",
-      "· ingr | Νέα σεισμική ακολουθία στην Κάσο: Πάνω από 17 δονήσεις τα ξημερώματα",
-      "· gct | Greece Bans Under-15s From Social Media From 1 January",
-      "· ingr | Συνιδιοκτησία στα ακίνητα: Τα όρια, οι υποχρεώσεις και οι «παγίδες»",
-      "· ert | Φωτιά σε διαμέρισμα 4ου ορόφου στη Θεσσαλονίκη – Απεγκλωβίστηκε ο ηλικιωμένος ένοικος",
-      "· gct | Jennifer Aniston and Jamie Demetriou Wrap Filming on Christmas Comedy ‘Naughty’",
-      "· gct | Marios Priamos Reveals He Earned About €120,000 From Survivor All Star",
-      "· gct | Cyprus Could Slash Electricity Prices 56% by 2040 Through European Grid Links",
-      "· gct | Attica Food Inspectors Seize Almost 30 Tonnes During December Checks",
-      "· gct | Greece Extends Short-Term Rental Freeze in Athens and Thessaloniki to 2027",
-      "· gct | Peristeri Trolley Driver Describes Attack Over Refused Stop",
-      "· gn-iefimerida | Χαβάη: Εντυπωσιακές εικόνες από την έκρηξη του ηφαιστείου Κιλαουέα -Λάβα εκτοξεύτηκε σε ύψ",
-      "· gct | Archaeologists Uncover Rare Tenea Archaic Temple in Corinthia",
-      "· gct | Katerina Lioliou Hands Out Melomakarona to Fans Queuing Outside Enastron",
-      "· gct | AADE Prepares to Count Guests at Weddings and Baptisms",
-      "· gct | Cyprus Says US Cuba Strikes Fall Outside International Law as Greece Urges Calm",
-      "· gct | Greek Fishers Get €20.9 Million for Dolphin and Seal Damage",
-      "· gct | Greece Votes to Give Pre-1984 Children of Greek Mothers Citizenship From Birth",
-      "· gn-iefimerida | Χαρακόπουλος: Μηδενίζεται ο ΕΝΦΙΑ σε 12.000 χωριά και ο φόρος για αγρότες με εισόδημα έως ",
-      "· gn-iefimerida | Ισραήλ: Ο Νετανιάχου αρνείται να εγκαταλείψει την πρωθυπουργική κατοικία στην Ιερουσαλήμ -"
+      "· ert | Έλληνας της Κούβας μιλάει στο ΕΡΤnews: «Ο κόσμος φοβάται, αλλά η επανάσταση συνεχίζεται»",
+      "· naftemporiki | Ιατρικός Σύλλογος Ισραήλ: Δεν έχουν δικαίωμα να ζητήσουν άλλον γιατρό, οι ασθενείς που αρν",
+      "· naftemporiki | Πειραιάς: Δύο τραυματίες από έκρηξη φιάλης βουτανίου σε διαμέρισμα",
+      "· naftemporiki | ΗΠΑ: Παρατείνεται η απαγόρευση πτήσεων στον εναέριο χώρο της Κούβας",
+      "· ingr | Έκρηξη φιάλης υγραερίου σε μονοκατοικία στον Πειραιά – Στο νοσοκομείο μια 87χρονη γυναίκα",
+      "· ingr | Θεσσαλονίκη: Φωτιά σε διαμέρισμα στην Κάτω Τούμπα – Στο νοσοκομείο με εγκαύματα 80χρονη",
+      "· naftemporiki | ΥΠΑ: «Απογειώθηκε» η κίνηση στα αεροδρόμια – 83,3 εκατ. επιβάτες στο 11μηνο",
+      "· gn-pm | Συζήτηση του Πρωθυπουργού Κυριάκου Μητσοτάκη στην εκδήλωση για την εκστρατεία ενημέρωσης G",
+      "· naftemporiki | Σερβία: Ανοιχτή σε συνεργασία με τη Ρωσία για την έκρηξη στο εργοστάσιο «Prva Iskra» η νέα",
+      "· gn-hcg | Σύλληψη 4 ημεδαπών για κατοχή και μεταφορά οστράκων προς πώληση - εμπορία τους, ακατάλληλα",
+      "· ert | Μαρκόπουλο: Υπό έλεγχο η φωτιά σε κατοικία – Διερευνώνται τα αίτια",
+      "· ingr | Κάσος: Εκατόν οκτώ σεισμικές δονήσεις μέσα σε 48 ώρες",
+      "· gtp | 2026 Year in Review: Greek Tourism News Highlights",
+      "· gtp | RateHawk: Greece Among Top European Beach Destinations for Family Travel",
+      "· gtp | Alexandroupolis to Regain Direct Air Link to Western Europe in 2027",
+      "· gtp | «Τουρισμός για Όλους»: Πάνω από 43.000 νέοι δικαιούχοι στη Β΄ φάση",
+      "· gtp | IPCC: Global Warming Likely to Exceed 1.5°C Within Five Years",
+      "· gtp | Athens Metro Line 4 Moves Closer to Possible Tunnelling Restart in Kypseli"
     ]
   },
   "evergreenDone": [
