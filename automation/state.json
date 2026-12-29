@@ -1659,7 +1659,20 @@
     "2d406c138456": 1798477237061,
     "ff9c0c41a67d": 1798477237061,
     "89956cbb600b": 1798477237061,
-    "1ce1d1f6f0c5": 1798477237061
+    "1ce1d1f6f0c5": 1798477237061,
+    "781138979a98": 1798505529177,
+    "09a26b214c52": 1798505529177,
+    "081bb90a5648": 1798505529177,
+    "cea485571a70": 1798505529177,
+    "b05fd9a5ead5": 1798505529177,
+    "e697ed91c829": 1798505529177,
+    "83d46cb1867f": 1798505529177,
+    "97a933d1ce7c": 1798505529177,
+    "4a52a64a9fda": 1798505529177,
+    "647e18695458": 1798505529177,
+    "8fa51e906a2c": 1798505529177,
+    "315fe44bc14a": 1798505529177,
+    "7f846f0a061e": 1798505529177
   },
   "pending": {},
   "sourceStatus": {
@@ -1671,12 +1684,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-28T17:00:14.737Z",
-      "items": 10
+      "at": "2026-12-29T00:51:59.178Z",
+      "items": 0
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-28T17:00:15.307Z",
+      "at": "2026-12-29T00:52:00.025Z",
       "items": 3
     },
     "civilprotection": {
@@ -1687,27 +1700,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-28T17:00:16.388Z",
-      "items": 5
+      "at": "2026-12-29T00:52:00.825Z",
+      "items": 0
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-28T17:00:16.502Z",
+      "at": "2026-12-29T00:52:00.894Z",
       "items": 9
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-28T17:00:17.461Z",
+      "at": "2026-12-29T00:52:02.331Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-28T17:00:18.160Z",
-      "items": 4
+      "at": "2026-12-29T00:52:03.222Z",
+      "items": 2
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-28T17:00:18.505Z",
+      "at": "2026-12-29T00:52:03.752Z",
       "items": 10
     },
     "toi-greece": {
@@ -1718,23 +1731,24 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-28T17:00:18.936Z",
+      "at": "2026-12-29T00:52:04.038Z",
       "items": 5
     },
     "gct": {
-      "ok": true,
-      "at": "2026-12-28T17:00:19.039Z",
-      "items": 15
+      "ok": false,
+      "at": "2026-12-29T00:52:04.093Z",
+      "error": "HTTP 403",
+      "fails": 1
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-28T17:00:19.214Z",
+      "at": "2026-12-29T00:52:04.177Z",
       "items": 3
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-28T17:00:19.337Z",
-      "items": 5
+      "at": "2026-12-29T00:52:04.381Z",
+      "items": 2
     },
     "ynet-greece": {
       "ok": true,
@@ -1743,12 +1757,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-28T17:00:15.612Z",
+      "at": "2026-12-29T00:52:00.326Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-28T17:00:19.830Z",
+      "at": "2026-12-29T00:52:05.356Z",
       "items": 0
     },
     "hcg": {
@@ -1759,92 +1773,49 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-28T17:00:21.166Z",
+      "at": "2026-12-29T00:52:06.890Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-28T17:00:21.373Z",
+      "at": "2026-12-29T00:52:07.051Z",
       "items": 1
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-28T17:00:21.578Z",
+      "at": "2026-12-29T00:52:07.182Z",
       "items": 4
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-28T17:00:21.770Z",
-      "items": 5
+      "at": "2026-12-29T00:52:07.320Z",
+      "items": 4
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-28T17:00:22.110Z",
-      "items": 8
+      "at": "2026-12-29T00:52:07.613Z",
+      "items": 6
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-28T17:00:22.538Z",
-      "items": 16
+      "at": "2026-12-29T00:52:07.990Z",
+      "items": 14
     }
   },
   "tgOffset": 829774786,
   "today": {
-    "date": "2026-12-28",
-    "count": 4,
-    "published": [
-      {
-        "slug": "earthquake-magnitude-53-fry-greece-december-2026",
-        "title": "Earthquake Magnitude 5.3 Recorded in Greece",
-        "at": "2026-12-28T01:44:15+02:00",
-        "section": "breaking"
-      },
-      {
-        "slug": "greece-supermarket-price-increases-2027",
-        "title": "Greece Supermarkets Face Price Rises of Up to 10% from Early 2027",
-        "at": "2026-12-28T18:23:38+02:00",
-        "section": "living"
-      },
-      {
-        "slug": "athens-property-cadastre-air-rights-greece",
-        "title": "Athens Real Estate: Unclaimed Building Rights May Transfer to State",
-        "at": "2026-12-28T18:26:35+02:00",
-        "section": "real-estate"
-      },
-      {
-        "slug": "greece-electronic-receipts-tax-rules-2026",
-        "title": "Tax in Greece: End-of-Year Electronic Receipt Rules",
-        "at": "2026-12-28T18:28:08+02:00",
-        "section": "living"
-      },
-      {
-        "slug": "israeli-steadicopter-greece-nvisionist-uav-joint-venture",
-        "title": "Israeli Steadicopter and Greek nvisionist to Build Drone Production Line in Greece",
-        "at": "2026-12-28T18:30:00+02:00",
-        "section": "israelis"
-      }
-    ],
-    "rejected": [
-      {
-        "title": "Σεισμός 5,2 Ρίχτερ στην Κάσο: Μπαράζ δονήσεων τη νύχτα και τα ξημερώματα – Τι λέει ο Λέκκας για το ενδεχόμενο ισχυρότερου σεισμού",
-        "reason": "Ίδιο θέμα με «Earthquake Magnitude 5.3 Recorded in Greece» – δεν γράφτηκε ξανά",
-        "at": "2026-12-28T06:03:42.357Z"
-      }
-    ],
-    "errors": [],
-    "fb": [
-      {
-        "slug": "earthquake-magnitude-53-fry-greece-december-2026",
-        "at": "2026-12-27T23:44:15.597Z"
-      },
-      {
-        "slug": "greece-supermarket-price-increases-2027",
-        "at": "2026-12-28T16:23:38.976Z"
-      }
-    ],
-    "ig": []
+    "date": "2026-12-29",
+    "count": 0,
+    "published": [],
+    "rejected": [],
+    "errors": []
   },
   "history": [
+    {
+      "date": "2026-12-28",
+      "count": 4,
+      "rejected": 1
+    },
     {
       "date": "2026-12-27",
       "count": 5,
@@ -2139,36 +2110,27 @@
       "date": "2026-10-30",
       "count": 5,
       "rejected": 9
-    },
-    {
-      "date": "2026-10-29",
-      "count": 5,
-      "rejected": 8
     }
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-28T17:00:37.061Z",
-    "considered": 17,
-    "picked": 2,
+    "at": "2026-12-29T00:52:09.177Z",
+    "considered": 13,
+    "picked": 0,
     "items": [
-      "· naftemporiki | Κούβα: Σε ετοιμότητα αμερικανικά αεροσκάφη για ενδεχόμενα αντίποινα",
-      "✓ gn-iefimerida | Κάσος: 37 σεισμικές δονήσεις το τελευταίο 24ωρο, η μεγαλύτερη 5,2 Ρίχτερ -«Έχουμε μάθει να",
-      "· gct | AADE Readies MIDA Property Registry to Expose Undeclared Rentals",
-      "· gct | New Blue Electricity Tariffs in Greece Rise 47% in a Year",
-      "· gct | Earthquake Swarm Between Crete and Kasos Puts Emergency Crews on Alert",
-      "· gct | Agrafa: Lakes, Stone Huts and Warm Mountain Welcomes",
-      "· usgs | M 5.0 - 37 km WNW of Fry, Greece",
-      "· gn-kathimerini | Ισραήλ: Διασώθηκε καρακάλ που εντοπίστηκε να περιφέρεται σε δρόμους και αυλές πόλης - kath",
-      "· gct | Kafeini Expands with New Section at Ramsgate Beach, Sydney",
-      "· minfin | Εκτέλεση Κρατικού Προϋπολογισμού περιόδου Ιανουαρίου-Νοεμβρίου 2026 (οριστικά στοιχεία)",
-      "· gct | US Strikes Naval Shipyard in Havana as Trump Warns Cuba",
-      "✓ gn-kathimerini | Κορυδαλλός: Πυρκαγιά σε αστικό λεωφορείο – Σώοι οι επιβάτες, διακόπηκε η κυκλοφορία - kath",
-      "· gn-iefimerida | Φωτιά σε λεωφορείο στον Κορυδαλλό -Αποβιβάστηκαν οι επιβάτες, πού διεκόπη η κυκλοφορία - i",
-      "· gn-iefimerida | Ο Τραμπ δεν θα υπογράψει το νομοσχέδιο για τις εξαγωγές μικροτσίπ στην Κίνα, αλλά θα επιτρ",
-      "· gn-iefimerida | Λέκκας για τη σεισμική δραστηριότητα μεταξύ Κάσου και Κρήτης, μετά τα 5,2 Ρίχτερ: Παρακολο",
-      "· gn-hcg | Αίτηση εξαίρεσης για τη χρήση του πλοίου “NEXANS SKAGERRAK” (ΙΜΟ: 7619458) σημαίας Νορβηγί",
-      "· gn-iefimerida | Axios: Ο Λευκός Οίκος προειδοποιεί ότι το νομοσχέδιο για τα τσιπ καθιστά την κινεζική επίθ"
+      "· ingr | Οι εξαγωγές όπλων της Γερμανίας φτάνουν σε νέο ιστορικό υψηλό 20 δισ. ευρώ",
+      "· naftemporiki | Από τις κυρώσεις στη… φωτιά: Το νέο αμερικανικό στοίχημα στην Αβάνα και 5 σενάρια για την ",
+      "· gn-kathimerini | Ισραήλ: Η κυβέρνηση εξετάζει μέσα επιτήρησης διαδηλωτών - kathimerini",
+      "· ert | H κυβέρνηση της Συρίας δεν σκοπεύει να προχωρήσει σε εξομάλυνση των σχέσεων με το Ισραήλ",
+      "· naftemporiki | Ισραηλινά ΜΜΕ: Τελεσίγραφο ενός μήνα του Μανσούρ Αμπάς στον Άιζενκοτ για να μπει το Ράαμ σ",
+      "· ert | Κ. Παπαζάχος στην ΕΡΤ για τους σεισμούς μεταξύ Κάσου και Κρήτης: «Επίμονη η ακολουθία – Νω",
+      "· gn-iefimerida | Αναβρασμός στο Ισραήλ: Ο Νετανιάχου ζητεί να συνεχιστούν οι αντικυβερνητικές διαδηλώσεις -",
+      "· ingr | Φωτιά σε κτίριο στο Πεδίο του Άρεως – Στο σημείο η Πυροσβεστική",
+      "· ingr | Οι νεκροί στη Γάζα εξαιτίας των ισραηλινών χτυπημάτων ανέρχονται πλέον σε 75.000",
+      "· gn-iefimerida | Εγκαίνια του αναβαθμισμένου Χιονοδρομικού Κέντρου Ανηλίου Μετσόβου -Κεφαλογιάννη: Επένδυση",
+      "· gn-iefimerida | Θεσσαλονίκη: Βανδάλισαν ξανά το μνημείο για τις κακοποιημένες γυναίκες -Έσπασαν την πλάκα,",
+      "· gn-iefimerida | ΥΠΕΞ Κούβας: Διακόπτουμε τις διπλωματικές σχέσεις με ΗΠΑ, αναστέλλονται οι πτήσεις επιστρο",
+      "· gn-iefimerida | Κάσος: 37 σεισμικές δονήσεις το τελευταίο 24ωρο, η μεγαλύτερη 5,2 Ρίχτερ -«Έχουμε μάθει να"
     ]
   },
   "evergreenDone": [
