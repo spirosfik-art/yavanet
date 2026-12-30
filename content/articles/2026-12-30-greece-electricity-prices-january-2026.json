@@ -1,0 +1,56 @@
+{
+  "slug": "greece-electricity-prices-january-2026",
+  "section": "israelis",
+  "publishedAt": "2026-12-30T19:21:49+02:00",
+  "updatedAt": null,
+  "sensitive": true,
+  "sponsored": false,
+  "breaking": false,
+  "geo": "Greece",
+  "sources": [
+    {
+      "name": "Greek City Times",
+      "url": "https://greekcitytimes.com/2026/12/30/wholesale-power-prices-climb-december-january-bills/"
+    }
+  ],
+  "image": {
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/17638906/pexels-photo-17638906.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "Blue sky over transmission towers on a rural landscape, symbolizing energy distribution.",
+    "credit": "Photo: Petr Ganaj / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/electricity-pylons-in-countryside-17638906/",
+    "license": "Pexels License",
+    "fallbackKey": null
+  },
+  "alert": null,
+  "he": {
+    "title": "עלייה במחירי החשמל הסיטונאיים ביוון בדצמבר",
+    "dek": "המחיר הממוצע למגה-וואט שעה עלה ל-241.73 אירו. מה זה אומר על חשבונות החשמל של הישראלים המתגוררים ביוון?",
+    "tldr": [
+      "עלייה של 7.34% במחירי החשמל הסיטונאיים ביוון במהלך דצמבר.",
+      "המחיר הממוצע הגיע ל-241.73 אירו למגה-וואט שעה.",
+      "ההשפעה על חשבונות החשמל בינואר תלויה בהחלטות ספקיות החשמל."
+    ],
+    "means": "ישראלים המתגוררים ביוון ומשלמים חשבונות חשמל עלולים לראות התייקרות בתעריפים החודשיים, במיוחד אלו המנויים למסלולים משתנים (תעריפים ירוקים).",
+    "body": "נתוני בורסת האנרגיה ההלנית מצביעים על עלייה של 7.34% במחירי החשמל הסיטונאיים במהלך חודש דצמבר, כאשר המחיר הממוצע עמד על 241.73 אירו למגה-וואט שעה, לעומת 225.20 אירו בנובמבר. התנודות במחירים במהלך החודש היו חדות, עם שיאים שהגיעו עד ל-651.20 אירו למגה-וואט שעה ביום אחד.\n\nהעלייה משפיעה בעיקר על משקי בית המנויים למסלולי תעריף ירוק, שבהם המחיר מתעדכן מדי חודש בהתאם לעלויות האנרגיה. חברות החשמל צפויות לפרסם את התעריפים המעודכנים לינואר בקרוב. חברת החשמל הציבורית (PPC) הודיעה על הגבלת העלייה ל-6.2%, בעוד הממשלה בוחנת אפשרות למתן סובסידיות. מומלץ לתושבים לבדוק את תנאי החוזה שלהם, שכן מסלולים בעלי תעריף קבוע (כחול) מציעים הגנה מסוימת מפני תנודות אלו."
+  },
+  "en": {
+    "title": "Wholesale electricity prices rise in Greece",
+    "dek": "Average wholesale costs reached €241.73 per MWh in December. What this means for residents and property owners.",
+    "tldr": [
+      "Wholesale power prices in Greece rose by 7.34% in December.",
+      "Average costs hit €241.73 per MWh, up from November.",
+      "January household bills will depend on supplier adjustments."
+    ],
+    "means": "Israelis living in Greece or owning property should monitor their electricity contracts, as those on variable 'green' tariffs are most exposed to these wholesale price increases.",
+    "body": "Wholesale electricity prices in Greece increased by 7.34% in December, reaching an average of €241.73 per megawatt-hour (MWh) compared to €225.20 in November. Data from the Hellenic Energy Exchange shows significant daily volatility, with prices peaking at €651.20 per MWh during the month.\n\nThis rise impacts households on variable 'green' electricity tariffs, which are adjusted monthly based on energy costs. Suppliers are currently finalizing January tariff announcements. Public Power Corporation (PPC) has indicated a limited increase of 6.2%, while the government is considering potential subsidies for December. Residents are advised to review their current electricity plans, as fixed-rate 'blue' contracts provide protection against these wholesale market fluctuations."
+  },
+  "meta": {
+    "itemId": "ad10f2f6e1bd",
+    "imageQuery": "Greece power transmission tower",
+    "sourceHash": "7fdaccc4318b",
+    "model": "gemini-2.5-flash",
+    "checkedAt": "2026-12-30T17:21:50.281Z",
+    "official": false
+  }
+}
