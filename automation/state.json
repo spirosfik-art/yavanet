@@ -7,37 +7,6 @@
     "e4aa31c00218": 1798268738798,
     "c6b22e818571": 1799025881565,
     "d18f8b989441": 1799100415872,
-    "854c7cce8c2c": 1797414554762,
-    "620e133888aa": 1797414554762,
-    "e9df8a77b558": 1797414554762,
-    "815bf448e6c9": 1797414554762,
-    "9d772baab7ae": 1797414554762,
-    "4b78408e4bc7": 1797414554762,
-    "87a0e309b932": 1797414554762,
-    "8a1ca470b34b": 1797414554762,
-    "14760dfc80f9": 1797414554762,
-    "572d0425d48c": 1797414554762,
-    "7265211922d3": 1797414554762,
-    "dac7b6861642": 1797414554762,
-    "972dce245bd8": 1797414554762,
-    "a29e12a46ae3": 1797414554762,
-    "86928e88c5f6": 1797414554762,
-    "ff66b8e3d02d": 1797414554762,
-    "8ab584585659": 1797414554762,
-    "c12ad815f41e": 1797414554762,
-    "0441d87afa00": 1797414554762,
-    "e930334690c2": 1797414554762,
-    "7785fdb027ce": 1797414554762,
-    "54a522d692b3": 1797414554762,
-    "c8d3904ba981": 1797414554762,
-    "90715c102275": 1797414554762,
-    "091848efafba": 1797414554762,
-    "c29d5fc46808": 1797414554762,
-    "681a3a9d0077": 1797414554762,
-    "6373dd4d7397": 1797414554762,
-    "5528f6d09b5d": 1797414554762,
-    "6b2f07de4da7": 1797414554762,
-    "c36a58ad1f9c": 1797414554762,
     "fb3cb9f3d27d": 1797423459864,
     "f4ac7c878d45": 1797423459864,
     "3ae43f7b1a97": 1797423459864,
@@ -1677,9 +1646,135 @@
     "55960a3152a7": 1798610540811,
     "0f2bfa8897db": 1798610540811,
     "850c08daf03a": 1798610540811,
-    "ff9a6ac5c369": 1798610540811
+    "ff9a6ac5c369": 1798610540811,
+    "e7be03290073": 1798624337340,
+    "b00150e1e2c3": 1798624337340,
+    "7316a838bd7b": 1798624337340,
+    "efe1db19fe76": 1798624337340,
+    "2d3bd5863aac": 1798624337340,
+    "18825852cb2d": 1798624337340,
+    "0f290ca4f182": 1798624337340,
+    "c5e0576b2d40": 1798624337340,
+    "404bc463b24d": 1798624337340,
+    "696390beff45": 1798624337340,
+    "4002b2fd2c3b": 1798624337340,
+    "cc7194807353": 1798624337340,
+    "62e02e59ce7f": 1798624337340,
+    "10d03fc356a7": 1798624337340,
+    "c4ad60cec104": 1798624337340,
+    "469f580ab0ae": 1798624337340,
+    "a0cf31c888bc": 1798624337340,
+    "240418eef79f": 1798624337340,
+    "76fe777e921c": 1798624337340,
+    "43654e20d652": 1798624337340,
+    "b63ab9c86147": 1798624337340,
+    "c0f97b224408": 1798624337340
   },
-  "pending": {},
+  "pending": {
+    "852031": {
+      "createdAt": 1798624358462,
+      "item": {
+        "title": "Israeli Defense Official Calls for India-to-Greece Alliance to Contain Iran",
+        "url": "https://greekcitytimes.com/2026/12/30/israeli-defense-official-greece/",
+        "summary": "An Israeli official has called for a new regional security architecture stretching from India to Cyprus and Greece to contain Iran, warning that emerging international agreements could channel hundreds of billions of dollars to Tehran. Speaking at the Herzliya Conference at Reichman University last week, Major General (res.) Amir Baram, Director General of Israel’s Ministry…\n The post Israeli Defense Official Calls for India-to-Greece Alliance to Contain Iran appeared first on Greek City Times .",
+        "published": "Wed, 30 Dec 2026 08:41:10 +0000",
+        "id": "2d3bd5863aac",
+        "sourceId": "gct",
+        "sourceName": "Greek City Times",
+        "official": false,
+        "emergency": false,
+        "sectionHint": "politics",
+        "strike": false
+      },
+      "pick": {
+        "id": "2d3bd5863aac",
+        "section": "israelis",
+        "priority": 8,
+        "sensitive": true,
+        "breaking": false,
+        "reason": "Israeli defense official calls for a regional security alliance including Greece and Cyprus to contain Iran, highly relevant to Israel-Greece strategic ties.",
+        "item": {
+          "title": "Israeli Defense Official Calls for India-to-Greece Alliance to Contain Iran",
+          "url": "https://greekcitytimes.com/2026/12/30/israeli-defense-official-greece/",
+          "summary": "An Israeli official has called for a new regional security architecture stretching from India to Cyprus and Greece to contain Iran, warning that emerging international agreements could channel hundreds of billions of dollars to Tehran. Speaking at the Herzliya Conference at Reichman University last week, Major General (res.) Amir Baram, Director General of Israel’s Ministry…\n The post Israeli Defense Official Calls for India-to-Greece Alliance to Contain Iran appeared first on Greek City Times .",
+          "published": "Wed, 30 Dec 2026 08:41:10 +0000",
+          "id": "2d3bd5863aac",
+          "sourceId": "gct",
+          "sourceName": "Greek City Times",
+          "official": false,
+          "emergency": false,
+          "sectionHint": "politics",
+          "strike": false
+        }
+      },
+      "draft": {
+        "slug": "israeli-defense-official-greece-security-architecture",
+        "section": "israelis",
+        "sensitive": true,
+        "breaking": false,
+        "geo": null,
+        "strike": null,
+        "alert": {
+          "he": "ביטחון יוון",
+          "en": "Greece security"
+        },
+        "imageKey": "politics",
+        "imageQuery": "security cooperation greece cyprus india",
+        "he": {
+          "title": "בכיר במשרד הביטחון: יוון וקפריסין חלק ממרחב אבטחה אזורי חדש",
+          "seoTitle": "יוון וקפריסין: ברית ביטחונית חדשה מול איראן",
+          "seoDesc": "בכיר במשרד הביטחון קורא להקים ארכיטקטורת ביטחון אזורית מהודו דרך יוון וקפריסין מול איראן. כל הפרטים לקוראי יוונט.",
+          "keywords": [
+            "יוון",
+            "קפריסין",
+            "משרד הביטחון",
+            "איראן",
+            "שיתוף פעולה ביטחוני"
+          ],
+          "dek": "בכנס הרצליה הציג מנכ\"ל משרד הביטחון את החזון לשיתוף פעולה אזורי רחב המשלב את יוון וקפריסין יחד עם הודו והמפרץ.",
+          "tldr": [
+            "קריאה להקמת ברית אזורית מהודו ועד יוון וקפריסין.",
+            "הדגשת החשיבות של שיתוף פעולה טכנולוגי וכלכלי מול איראן.",
+            "התייחסות להסכמי הביטחון עם ארצות הברית ולצרכי צה\"ל."
+          ],
+          "means": "עבור ישראלים השוהים או פועלים ביוון, ההתפתחויות המדיניות והביטחוניות הללו מדגישות את החשיבות האסטרטגית של יוון כיעד מרכזי בשיתופי פעולה אזוריים. מומלץ לעקוב אחר הודעות רשמיות של גורמי הביטחון ולהישאר מעודכנים בפרסומים הרשמיים.",
+          "body": "## חזון ביטחוני אזורי חדש בהשתתפות יוון וקפריסין\n\nמערכת הביטחון הישראלית מסתכלת על המרחב הימי והאזורי בראייה רחבה הכוללת את יוון וקפריסין כחלק ממערך אבטחה אחד. במסגרת כנס הרצליה שהתקיים באוניברסיטת רייכמן, הציג מנכ\"ל משרד הביטחון, אלוף (מיל') אמיר ברעם, קריאה ברורה ליצירת ארכיטקטורת ביטחון אזורית חדשה.\n\nהתכנית המוצעת נמתחת מהודו, דרך איחוד האמירויות, ועד יוון וקפריסין, במטרה ליצור חזית אחידה ומשותפת לנוכח האתגרים האזוריים ובפרט האיום המגיע מאיראן. לדבריו, השילוב בין החדשנות והטכנולוגיה של ישראל לבין העוצמה הכלכלית של מדינות המפרץ והקשרים עם שותפות אירופיות כמו יוון יוצר בסיס איתן לשיתוף פעולה.\n\n## חיזוק הבריתות לצד יחסי ארצות הברית\n\nבמהלך דבריו הדגיש בכיר משרד הביטחון כי הרחבת המעגל האסטרטגי אינה באה על חשבון הברית המרכזית עם ארצות הברית, אלא נועדה לחזק את מרחב התמרון ואת מעמדה הבינלאומי של ישראל. לצד זאת, צוין כי בעוד עבור ישראל איראן מהווה איום קיומי, ארצות הברית מתמקדת יותר בזירה האינדו-פסיפית ובהתמודדות מול סין.\n\nהמצב הנוכחי מחייב את ישראל לפעול כגורם מייצב באזור כדי לאפשר לואשינגטון להפנות משאבים נוספים לאסיה, במסגרת מזכר הב이הירות הביטחוני המתגבש בין שתי המדינות. שיתוף פעולה זה אמור להניב פירות אסטרטגיים וכלכליים גם יחד לשנים הבאות.\n\n## אתגרי ההצטיידות והמוכנות ארוכת הטווח\n\nלצד שיתופי הפעולה הבינלאומיים, התייחס הבכיר גם למצבה הפנימי של מערכת הביטחון ולמאמצי הייצור המקומי. במסגרת צעדי חירום, הוגברה לאחרונה תוכנית הייצור של מערכות הגנה אווירית, בהן כיפת ברזל, קלע דוד וחץ, במטרה לחזק את המלאים ואת התעשייה הביטחונית.\n\nעם זאת, הודגש כי התכנון ארוך הטווח לחיזוק כוחות צה\"ל סובל מפער משמעותי לעומת הצרכים הנדרשים. האזהרה שנשמעה מצביעה על כך שהמשך התנהלות דומה ברמת המדינה עלול לפגוע במוכנות ההגנתית הנדרשת לשנים הבאות.\n\n## שאלות נפוצות\n\n**האם הודעה זו משפיעה ישירות על ישראלים המטיילים ביוון?**\nההצהרות הן ברמה המדינית-אסטרטגית ואין בהן הנחיות מיוחדות או שינוי בשגרת הנסיעות ליעדים ביוון.\n\n**מהו ההקשר של שיתוף הפעולה בין ישראל, יוון וקפריסין לפי הדברים?**\nהקשר מתואר כחלק ממרחב אבטחה אזורי רחב המכוון ליצירת חזית משותפת ושיתופי פעולה טכנולוגיים וכלכליים מול איראן.\n\n**היכן ניתן למצוא עדכונים נוספים על יחסי ישראל-יוון?**\nניתן להמשיך ולעקוב אחר דיווחים רשמיים באתרי החדשות המובילים וביוונט לעדכונים שוטפים."
+        },
+        "en": {
+          "title": "Defense Ministry Official: Greece and Cyprus Part of New Regional Security Architecture",
+          "seoTitle": "Greece and Cyprus in New Regional Security Architecture",
+          "seoDesc": "A senior Israeli defense official calls for a regional security architecture stretching to Greece and Cyprus to counter Iran. Read more on Yavanet.",
+          "keywords": [
+            "Greece",
+            "Cyprus",
+            "Ministry of Defense",
+            "Iran",
+            "security cooperation"
+          ],
+          "dek": "Speaking at the Herzliya Conference, Defense Ministry Director General Amir Baram outlined a vision for regional cooperation involving Greece, Cyprus, India, and the Gulf.",
+          "tldr": [
+            "Call for a regional alliance stretching from India to Greece and Cyprus.",
+            "Emphasis on combining technology and economic power to counter Iran.",
+            "Discussion on US-Israel security ties and long-term IDF reinforcement."
+          ],
+          "means": "For Israelis visiting, investing, or living in Greece, these strategic discussions highlight the close diplomatic and security ties between Israel and Greece. There are no changes to travel safety advisories, but travelers should stay informed through official updates.",
+          "body": "## A New Regional Security Architecture Involving Greece and Cyprus\n\nIsrael's defense establishment is viewing the regional and maritime space with a broader perspective, incorporating Greece and Cyprus into a unified security framework. Speaking at the Herzliya Conference at Reichman University, Ministry of Defense Director General Maj. Gen. (res.) Amir Baram issued a call to establish a new regional security architecture.\n\nThe proposed cooperation network stretches from India through the United Arab Emirates to Greece and Cyprus, designed to create a unified front driven by shared concerns over Iran. According to Baram, Israel's technological innovation combined with the economic power of Gulf nations and ties with European partners like Greece forms a solid foundation for cooperation.\n\n## Strengthening Partnerships Alongside US Relations\n\nDuring his address, the Defense Ministry official stressed that expanding strategic partnerships does not replace Israel's core alliance with the United States. Instead, it strengthens the country's maneuverability and international standing. He noted that while Iran represents an existential threat to Israel, the United States primarily views it as a chronic regional challenge while focusing its strategy on China and the Indo-Pacific.\n\nThis dynamic requires Israel to act as a stabilizing factor in the region, enabling Washington to shift resources toward Asia as part of the ongoing negotiations for a new US-Israel security Memorandum of Understanding. This agreement is expected to deliver security, economic, and strategic benefits for both nations.\n\n## Long-Term Defense Readiness and Production\n\nAlongside international partnerships, the official addressed domestic defense production and readiness. Emergency measures have increased the manufacturing output of missile interception systems, including the Iron Dome, David’s Sling, and Arrow, boosting supplies and the defense industry.\n\nHowever, a warning was issued regarding long-term planning for strengthening Israel's armed forces, which was described as significantly lagging behind requirements. Continued delays in long-term reinforcement could potentially undermine necessary defensive readiness.\n\n## FAQ\n\n**Do these strategic announcements affect Israelis currently traveling in Greece?**\nThe statements reflect high-level diplomatic and strategic discussions and do not introduce any changes or special instructions for travelers in Greece.\n\n**What is the role of Greece and Cyprus in the proposed security framework?**\nThey are viewed as part of a cooperative chain running from India through the Middle East to Europe, unified by shared strategic interests regarding Iran.\n\n**Where can I find further updates on Israel-Greece relations?**\nStay tuned to Yavanet and official news sources for ongoing updates and verified reports regarding regional developments."
+        }
+      },
+      "text": "0 \n 0 \n 0 \n An Israeli official has called for a new regional security architecture stretching from India to Cyprus and Greece to contain Iran, warning that emerging international agreements could channel hundreds of billions of dollars to Tehran.\n Speaking at the Herzliya Conference at Reichman University last week, Major General (res.) Amir Baram, Director General of Israel’s Ministry of Defense, urged Israel to prepare for a “new regional security architecture.” He argued that targeted strengthening of the Israel Defense Forces is needed alongside the creation of a broader regional alliance. This should primarily include the United States, but also a chain of cooperation running “from India, through the United Arab Emirates, to Greece and Cyprus,” unified by shared concerns over Iran.\n “Israel’s advantages in technology, its proven operational experience, and its defense innovation, combined with the economic power of the Gulf countries, can create a new front of security and economic cooperation,” Baram said. He stressed that expanding strategic partnerships does not replace Israel’s relationship with the United States but strengthens the country’s maneuverability and international standing while diversifying its strategic anchors.\n Baram also addressed ongoing negotiations for a new US-Israel security Memorandum of Understanding, noting that cooperation should rest on both shared values and shared strategic interests. However, he highlighted differing priorities: for Israel, Iran represents an “existential threat,” while for the United States it is primarily a “chronic regional challenge,” as American strategy is now focused on China and the Indo-Pacific. “We think about Tehran, they think about Taiwan,” he summarized.\n Read more: Iran Threatens Data Centres, AI Infrastructure and US Assets Across the Gulf \n He argued that the “America First” policy makes it necessary for Israel to act as a stabilizing factor in the region so the United States can shift more resources toward Asia. “This forms the basis of the next Memorandum of Understanding on security cooperation, which is currently taking shape. The agreement should deliver security, economic, and strategic benefits for both countries in the years ahead,” he said.\n Baram further noted that Israel has increased production of its Arrow, David’s Sling, and Iron Dome missile interception systems through emergency measures, boosting supplies and the defense industry. Despite this, he warned that long-term planning for strengthening the armed forces remains significantly behind requirements. “The long-term reinforcement of Israel’s forces is dangerously lagging. If we continue to operate this way as a state, the greatest danger will be the undermining of our necessary defensive readiness,” he concluded.\n Stay connected to Greek City Times for Free on Google News\n Click NOW\n Stay updated with the latest news from Greece and around the world on greekcitytimes.com .\nContact our newsroom to share your updates, stories, photos, or videos. Follow GCT on WhatsApp , Google News and Apple News .\n Related coverage\n The Customs Union Trap: How the India-EU FTA Undermines Turkey’s Industrial Edge \n US Iran Sanctions Target Greek Shipping and Turkish Banks \n Iran Lifts 2,000km Missile Range Limit, Raises European Concerns \n Iran newspaper names Cyprus and Greece among potential military targets \n Advertising\n Paul Antonopoulos \n Paul Antonopoulos writes on Greek and international current affairs for Greek City Times, with a focus on Turkey, Cyprus, and the wider region.\n Previous Article \n Kering CEO Likens Top Luxury Clients to Cows in Leaked Video\n Next Article \n Gamopilafo Recipe: Crete’s Traditional Wedding Rice With Lamb\n 0 \n 0 \n 0",
+      "issues": [],
+      "el": {
+        "title": "Αξιωματούχος του Υπουργείου Άμυνας: Η Ελλάδα και η Κύπρος μέρος μιας νέας αρχιτεκτονικής περιφερειακής ασφάλειας",
+        "dek": "Μιλώντας στη Διάσκεψη της Herzliya, ο Γενικός Διευθυντής του Υπουργείου Άμυνας Amir Baram σκιαγράφησε ένα όραμα για περιφερειακή συνεργασία που περιλαμβάνει την Ελλάδα, την Κύπρο, την Ινδία και τον Περσικό Kόλπο.",
+        "tldr": [
+          "Έκκληση για μια περιφερειακή συμμαχία που εκτείνεται από την Ινδία έως την Ελλάδα και την Κύπρο.",
+          "Έμφαση στον συνδυασμό τεχνολογίας και οικονομικής ισχύος για την αντιμετώπιση του Ιράν.",
+          "Συζήτηση για τους δεσμούς ασφαλείας ΗΠΑ-Ισραήλ και τη μακροπρόθεσμη ενίσχυση των IDF."
+        ]
+      },
+      "notified": true
+    }
+  },
   "sourceStatus": {
     "pm": {
       "ok": false,
@@ -1689,12 +1784,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-30T06:02:01.486Z",
+      "at": "2026-12-30T09:51:59.357Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-30T06:02:02.018Z",
+      "at": "2026-12-30T09:51:59.764Z",
       "items": 3
     },
     "civilprotection": {
@@ -1705,27 +1800,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-30T06:02:05.378Z",
+      "at": "2026-12-30T09:52:00.591Z",
       "items": 0
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-30T06:02:05.795Z",
+      "at": "2026-12-30T09:52:00.934Z",
       "items": 9
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-30T06:02:06.965Z",
+      "at": "2026-12-30T09:52:01.906Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-30T06:02:07.662Z",
-      "items": 5
+      "at": "2026-12-30T09:52:02.607Z",
+      "items": 0
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-30T06:02:08.469Z",
+      "at": "2026-12-30T09:52:03.322Z",
       "items": 10
     },
     "toi-greece": {
@@ -1736,22 +1831,22 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-30T06:02:08.987Z",
+      "at": "2026-12-30T09:52:03.724Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2026-12-30T06:02:09.287Z",
-      "items": 15
+      "at": "2026-12-30T09:52:03.801Z",
+      "items": 14
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-30T06:02:09.497Z",
-      "items": 4
+      "at": "2026-12-30T09:52:03.934Z",
+      "items": 5
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-30T06:02:09.965Z",
+      "at": "2026-12-30T09:52:04.045Z",
       "items": 5
     },
     "ynet-greece": {
@@ -1761,12 +1856,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-30T06:02:04.710Z",
+      "at": "2026-12-30T09:52:00.011Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-30T06:02:10.725Z",
+      "at": "2026-12-30T09:52:04.557Z",
       "items": 0
     },
     "hcg": {
@@ -1777,33 +1872,33 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-30T06:02:12.139Z",
+      "at": "2026-12-30T09:52:06.101Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-30T06:02:12.306Z",
+      "at": "2026-12-30T09:52:06.250Z",
       "items": 0
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-30T06:02:12.446Z",
+      "at": "2026-12-30T09:52:06.436Z",
       "items": 5
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-30T06:02:12.619Z",
+      "at": "2026-12-30T09:52:06.658Z",
       "items": 8
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-30T06:02:12.928Z",
-      "items": 5
+      "at": "2026-12-30T09:52:06.975Z",
+      "items": 6
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-30T06:02:13.300Z",
-      "items": 17
+      "at": "2026-12-30T09:52:07.339Z",
+      "items": 14
     }
   },
   "tgOffset": 829774786,
@@ -2166,38 +2261,32 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-30T06:02:20.811Z",
-    "considered": 28,
-    "picked": 0,
+    "at": "2026-12-30T09:52:17.340Z",
+    "considered": 22,
+    "picked": 1,
     "items": [
-      "· naftemporiki | Φορολογικός «μαραθώνιος» πριν την Πρωτοχρονιά – Ποιες πληρωμές λήγουν αύριο",
-      "· naftemporiki | Τα πρωτοσέλιδα των εφημερίδων σήμερα, Τετάρτη 30 Δεκεμβρίου 2026",
-      "· naftemporiki | Οι ισραηλινές πληροφορίες που «δείχνουν» το Ιράν για τα «ισχυρά» όπλα της Κούβας – Ρούμπιο",
-      "· gct | Ministry Defends €10 Million Investment in Ski Resort",
-      "· gct | Cardiologist Investigated Over Alleged Fake Medical Referrals",
-      "· ert | Reuters: Το Ισραήλ είχε προειδοποιήσει τον Τραμπ για την παράδοση ιρανικών drones στην Κού",
-      "· gct | Greece Beats Algeria 34-33 in Handball Friendly",
-      "· gct | Most Swedes End Up Sticking to Their New Year Resolutions",
-      "· gct | Trump Administration Denies Plans to Take Control of Cuba",
-      "· gct | Greece Introduces Broad Tax Cuts and Financial Relief Measures",
-      "· ingr | Οι Πρωτοχρονιές του κόσμου: Τα διαφορετικά ημερολόγια πίσω από την αλλαγή του χρόνου",
-      "· ingr | ΦΠΑ και φόρος εισοδήματος γεμίζουν τα κρατικά ταμεία",
-      "· gct | Greece Leads Europe for People Leaving Its Big Cities",
-      "· gct | Greek IVF Treatment Delivers 6,500 Births as Families Pay Thousands",
-      "· ert | Ξαναρχίζουν οι αεροπορικές συνδέσεις Παναμά – Κούβας",
-      "· gct | Operators Raise Greek Motorway Tolls, Sparing Cars on One Crossing",
-      "· gct | Senator-elect Chris Pappas Gains Foreign Policy Seat Under Coons",
-      "· gct | ERGANI Wage Checks Alert Greek Workers to Missing Pay",
-      "· gct | Archaeologists Find Homeric Verse on Greco-Roman Tombstone in Turkey",
-      "· gct | Greek Airport Passenger Traffic Rises as Heraklion Beats 2025 Total",
-      "· gct | Seismologists Record More Than 100 Earthquakes Between Crete and Kasos",
-      "· gct | Archaeologists Uncover Greek-Era Tombs in Alexandria’s Ancient Necropolis",
-      "· ert | Οι ΗΠΑ αίρουν την απαγόρευση πτήσεων στον εναέριο χώρο της Κούβας",
-      "· ingr | Δυτική Οχθη: Παλαιστίνιος έφηβος δολοφονείται από πυρά του κατοχικού ισραηλινού στρατού",
-      "· ert | Δυτική Όχθη: Νεκρός 16χρονος Παλαιστίνιος από πυρά Ισραηλινών στρατιωτών",
-      "· ingr | Κούβα: Οι ΗΠΑ αίρουν την απαγόρευση πτήσεων στον εναέριο χώρο της",
-      "· ert | Συνάντηση του Ισραηλινού συμβούλου εθνικής ασφαλείας Αλόν με τον Αμερικανό αντιπρόεδρο Βαν",
-      "· gn-iefimerida | Το Ισραήλ περνά στην εποχή του πολέμου των ρομπότ -Στρατός από ένα εκατομμύριο drones έως "
+      "· gct | Greece Offers €10,000 to Move From Cities to Rural Areas",
+      "· ingr | ΠΑΣΟΚ: Σφοδρή επίθεση την κυβέρνηση – «Εξορκίζει την ακρίβεια με νεροπίστολα και ξένα κόλλ",
+      "· gct | Bakaliaros Savoro: Classic Greek Cod in Tangy Tomato and Vinegar Sauce",
+      "· naftemporiki | Χρηματιστήριο: Επιλεκτικές τοποθετήσεις στην προτελευταία στροφή του 2026",
+      "✓ gct | Israeli Defense Official Calls for India-to-Greece Alliance to Contain Iran",
+      "· gct | Kering CEO Likens Top Luxury Clients to Cows in Leaked Video",
+      "· naftemporiki | Εξίσωση με πολλούς αγνώστους",
+      "· gn-kathimerini | Πυροτεχνήματα και φοβικά τετράποδα: Ξενοδοχεία και αεροδρόμια προσφέρουν «ήσυχες» λύσεις γ",
+      "· gct | Team Greece Brings Greek Spirit to Sydney Harbour for United Cup",
+      "· naftemporiki | ΗΠΑ: Power bank πήρε φωτιά σε αεροσκάφος της United Airlines – Ένας επιβάτης με εγκαύματα",
+      "· ingr | Γερμανία: Στους επτά οι νεκροί από την κατάρρευση πολυκατοικίας στο Λεβερκούζεν – Ένοικος ",
+      "· ingr | Ισραήλ: Είπε στον Τραμπ ότι η Κούβα είχε προμηθευτεί ιρανικά drones",
+      "· naftemporiki | Γερμανία: Στους επτά οι νεκροί από την κατάρρευση πολυκατοικίας στο Λεβερκούζεν – Ύποπτος ",
+      "· gct | 15 Arrested in Raid on Alleged Illegal Gambling Venue",
+      "· gct | Greek Government Cabinet Meets to Set 2027 Priorities",
+      "· gct | Greece Issues 10 Tips to Protect Citizens from Online Scams",
+      "· naftemporiki | Χρηματιστήριο: Κινήσεις ωραιοποίησης σε περιβάλλον αβεβαιότητας",
+      "· gct | Olympiacos Aims to End Year With EuroLeague Victory",
+      "· ingr | Τζορτζ Κλούνεϊ: Ανοίγει ιταλικό εστιατόριο στη νότια Γαλλία",
+      "· ingr | Τσίπρας: Μητέρα των μαχών η ακρίβεια – Οι 5 δεσμεύσεις της ΕΛΑΣ και η μάχη με τα καρτέλ",
+      "· gn-iefimerida | Reuters: Το Ισραήλ είχε προειδοποιήσει τον Τραμπ για πιθανή παράδοση ιρανικών drones στην ",
+      "· gtp | Greece’s New Tourism Observatories to Help Destinations Manage Tourism Growth"
     ]
   },
   "evergreenDone": [
