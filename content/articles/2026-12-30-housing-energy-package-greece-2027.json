@@ -55,7 +55,9 @@
     "sourceHash": "397d40d5fae1",
     "model": "gemini-2.5-flash",
     "checkedAt": "2026-12-30T02:40:21.117Z",
-    "official": false
+    "official": false,
+    "photoTried": true,
+    "photoDedup": true
   },
   "enrichedAt": "2026-12-30T03:31:23.218Z"
 }

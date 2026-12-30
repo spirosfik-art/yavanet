@@ -1649,7 +1649,35 @@
     "2f524c512eeb": 1798586884200,
     "bac4fd50ebe3": 1798586884200,
     "dbe274d0ba05": 1798586884200,
-    "cd9d09ed3e41": 1798586884200
+    "cd9d09ed3e41": 1798586884200,
+    "0e3dfd3a7d0a": 1798610540811,
+    "9c46fb06d11a": 1798610540811,
+    "e14815651e4b": 1798610540811,
+    "ef659cbdc9ae": 1798610540811,
+    "980f21864b49": 1798610540811,
+    "e5979585629e": 1798610540811,
+    "4a8bd023308c": 1798610540811,
+    "790c7f756f79": 1798610540811,
+    "d177ccf916e3": 1798610540811,
+    "953abddefc17": 1798610540811,
+    "48a6cc23f9cf": 1798610540811,
+    "14f85580647a": 1798610540811,
+    "25c2fc052b48": 1798610540811,
+    "460ae68d542c": 1798610540811,
+    "b2be1404238c": 1798610540811,
+    "9b3537b1b48c": 1798610540811,
+    "95ca14169f08": 1798610540811,
+    "c8c7f32e3b4d": 1798610540811,
+    "bae7b2f8173f": 1798610540811,
+    "79cd16c47c48": 1798610540811,
+    "31689a786fe3": 1798610540811,
+    "ade26bde6cd5": 1798610540811,
+    "c908522eb045": 1798610540811,
+    "efb39f011a25": 1798610540811,
+    "55960a3152a7": 1798610540811,
+    "0f2bfa8897db": 1798610540811,
+    "850c08daf03a": 1798610540811,
+    "ff9a6ac5c369": 1798610540811
   },
   "pending": {},
   "sourceStatus": {
@@ -1661,12 +1689,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2026-12-30T02:40:28.798Z",
-      "items": 0
+      "at": "2026-12-30T06:02:01.486Z",
+      "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2026-12-30T02:40:29.510Z",
+      "at": "2026-12-30T06:02:02.018Z",
       "items": 3
     },
     "civilprotection": {
@@ -1677,27 +1705,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2026-12-30T02:40:30.596Z",
+      "at": "2026-12-30T06:02:05.378Z",
       "items": 0
     },
     "usgs": {
       "ok": true,
-      "at": "2026-12-30T02:40:30.683Z",
+      "at": "2026-12-30T06:02:05.795Z",
       "items": 9
     },
     "il-embassy": {
       "ok": true,
-      "at": "2026-12-30T02:40:32.301Z",
+      "at": "2026-12-30T06:02:06.965Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2026-12-30T02:40:33.176Z",
-      "items": 4
+      "at": "2026-12-30T06:02:07.662Z",
+      "items": 5
     },
     "gtp": {
       "ok": true,
-      "at": "2026-12-30T02:40:33.719Z",
+      "at": "2026-12-30T06:02:08.469Z",
       "items": 10
     },
     "toi-greece": {
@@ -1708,24 +1736,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2026-12-30T02:40:34.509Z",
-      "items": 0
+      "at": "2026-12-30T06:02:08.987Z",
+      "items": 5
     },
     "gct": {
-      "ok": false,
-      "at": "2026-12-30T02:40:34.567Z",
-      "error": "HTTP 403",
-      "fails": 1
+      "ok": true,
+      "at": "2026-12-30T06:02:09.287Z",
+      "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2026-12-30T02:40:34.616Z",
-      "items": 5
+      "at": "2026-12-30T06:02:09.497Z",
+      "items": 4
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2026-12-30T02:40:34.836Z",
-      "items": 4
+      "at": "2026-12-30T06:02:09.965Z",
+      "items": 5
     },
     "ynet-greece": {
       "ok": true,
@@ -1734,12 +1761,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2026-12-30T02:40:29.746Z",
+      "at": "2026-12-30T06:02:04.710Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2026-12-30T02:40:35.558Z",
+      "at": "2026-12-30T06:02:10.725Z",
       "items": 0
     },
     "hcg": {
@@ -1750,33 +1777,33 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2026-12-30T02:40:36.531Z",
+      "at": "2026-12-30T06:02:12.139Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2026-12-30T02:40:36.684Z",
+      "at": "2026-12-30T06:02:12.306Z",
       "items": 0
     },
     "gn-pm": {
       "ok": true,
-      "at": "2026-12-30T02:40:36.830Z",
+      "at": "2026-12-30T06:02:12.446Z",
       "items": 5
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2026-12-30T02:40:37.056Z",
-      "items": 10
+      "at": "2026-12-30T06:02:12.619Z",
+      "items": 8
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2026-12-30T02:40:37.358Z",
+      "at": "2026-12-30T06:02:12.928Z",
       "items": 5
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2026-12-30T02:40:37.713Z",
-      "items": 16
+      "at": "2026-12-30T06:02:13.300Z",
+      "items": 17
     }
   },
   "tgOffset": 829774786,
@@ -2139,31 +2166,38 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2026-12-29T23:28:04.200Z",
-    "considered": 21,
-    "picked": 4,
+    "at": "2026-12-30T06:02:20.811Z",
+    "considered": 28,
+    "picked": 0,
     "items": [
-      "· gct | Chris Pappas Appointment Raises Hopes for Greece and Cyprus",
-      "· gn-iefimerida | EuroLeague: Εμφατικό πέρασμα της Ντουμπάι από τη Μαδρίτη -Η Χάποελ πήρε το ντέρμπι του Ισρ",
-      "· gn-iefimerida | Axios: Συνάντηση Βανς με τον Ισραηλινό σύμβουλο ασφαλείας με φόντο το Ιράν -Νέα πλήγματα ε",
-      "· gn-iefimerida | Υπό έλεγχο η φωτιά σε στέγη πολυκατοικίας με φωτοβολταϊκά στο Άργος Ορεστικό - iefimerida.",
-      "· gn-iefimerida | Το υπουργείο Τουρισμού απαντά στις επικρίσεις Κατρίνη για τη χρηματοδότηση του Χιονοδρομικ",
-      "· gn-kathimerini | Πυρκαγιά σε μονοκατοικία στο Μαρκόπουλο Αττικής - kathimerini",
-      "· minfin | Ανακατανομή πιστώσεων του Κρατικού Προϋπολογισμού",
-      "· gtp | Anilio Park Metsovo Upgrade Boosts Greece’s Year-Round Mountain Tourism",
-      "· gtp | Cuba Airspace Restrictions Disrupt Flights Across the Caribbean",
-      "✓ gn-iefimerida | Λαμία: Η γονική παροχή μητέρας σε κόρη για αγορά αυτοκινήτου έφερε φόρο σχεδόν 3.500€ -Η α",
-      "· minfin | Ανακοίνωση περί ανάρτησης στοιχείων επανακαθορισμού οριογραμμών αιγιαλού και δημιουργία πα",
-      "· gn-iefimerida | Φωτιά σε υπόγειο εγκαταλελειμμένου κτιρίου στη Νέα Ιωνία, μεγάλη κινητοποίηση της Πυροσβεσ",
-      "· minfin | Διακήρυξη Μειοδοτικής Δημοπρασίας Μίσθωσης Ακινήτου κατάλληλου για τη στέγαση των Γενικών ",
-      "· gtp | Edelweiss Launches New Zurich–Karpathos Route for Summer 2027",
-      "✓ gct | Greece Clears €500 Million Tourist Resort at Triopetra in Crete",
-      "· gn-iefimerida | Λέκκας για τον σεισμό στην Κάσο: Δεν υπάρχει λόγος ανησυχίας -Τι είπε για την ενεργοποίηση",
-      "· gtp | Greece Tops Austrian Holiday Preferences as 2027 Bookings Gain Momentum",
-      "✓ gn-iefimerida | Κάσος: Συνεχίζεται ο χορός των Ρίχτερ με 108 σεισμούς σε 48 ώρες - 5,2 R η ισχυρότερη δόνη",
-      "· gn-hcg | Αφίξεις & Αναχωρήσεις Πλοίων - ΛΣ-ΕΛΑΚΤ",
-      "· gn-iefimerida | Αεροδρόμιο «Ελ. Βενιζέλος»: Κατασχέθηκαν 60 κιλά κοκαΐνης -Ήταν κρυμμένα σε φορτίο με αντα",
-      "✓ gn-iefimerida | Στεγαστικό και ενεργειακό πακέτο 5 δισ. ευρώ για τα νοικοκυριά -Όλα τα προγράμματα του 202"
+      "· naftemporiki | Φορολογικός «μαραθώνιος» πριν την Πρωτοχρονιά – Ποιες πληρωμές λήγουν αύριο",
+      "· naftemporiki | Τα πρωτοσέλιδα των εφημερίδων σήμερα, Τετάρτη 30 Δεκεμβρίου 2026",
+      "· naftemporiki | Οι ισραηλινές πληροφορίες που «δείχνουν» το Ιράν για τα «ισχυρά» όπλα της Κούβας – Ρούμπιο",
+      "· gct | Ministry Defends €10 Million Investment in Ski Resort",
+      "· gct | Cardiologist Investigated Over Alleged Fake Medical Referrals",
+      "· ert | Reuters: Το Ισραήλ είχε προειδοποιήσει τον Τραμπ για την παράδοση ιρανικών drones στην Κού",
+      "· gct | Greece Beats Algeria 34-33 in Handball Friendly",
+      "· gct | Most Swedes End Up Sticking to Their New Year Resolutions",
+      "· gct | Trump Administration Denies Plans to Take Control of Cuba",
+      "· gct | Greece Introduces Broad Tax Cuts and Financial Relief Measures",
+      "· ingr | Οι Πρωτοχρονιές του κόσμου: Τα διαφορετικά ημερολόγια πίσω από την αλλαγή του χρόνου",
+      "· ingr | ΦΠΑ και φόρος εισοδήματος γεμίζουν τα κρατικά ταμεία",
+      "· gct | Greece Leads Europe for People Leaving Its Big Cities",
+      "· gct | Greek IVF Treatment Delivers 6,500 Births as Families Pay Thousands",
+      "· ert | Ξαναρχίζουν οι αεροπορικές συνδέσεις Παναμά – Κούβας",
+      "· gct | Operators Raise Greek Motorway Tolls, Sparing Cars on One Crossing",
+      "· gct | Senator-elect Chris Pappas Gains Foreign Policy Seat Under Coons",
+      "· gct | ERGANI Wage Checks Alert Greek Workers to Missing Pay",
+      "· gct | Archaeologists Find Homeric Verse on Greco-Roman Tombstone in Turkey",
+      "· gct | Greek Airport Passenger Traffic Rises as Heraklion Beats 2025 Total",
+      "· gct | Seismologists Record More Than 100 Earthquakes Between Crete and Kasos",
+      "· gct | Archaeologists Uncover Greek-Era Tombs in Alexandria’s Ancient Necropolis",
+      "· ert | Οι ΗΠΑ αίρουν την απαγόρευση πτήσεων στον εναέριο χώρο της Κούβας",
+      "· ingr | Δυτική Οχθη: Παλαιστίνιος έφηβος δολοφονείται από πυρά του κατοχικού ισραηλινού στρατού",
+      "· ert | Δυτική Όχθη: Νεκρός 16χρονος Παλαιστίνιος από πυρά Ισραηλινών στρατιωτών",
+      "· ingr | Κούβα: Οι ΗΠΑ αίρουν την απαγόρευση πτήσεων στον εναέριο χώρο της",
+      "· ert | Συνάντηση του Ισραηλινού συμβούλου εθνικής ασφαλείας Αλόν με τον Αμερικανό αντιπρόεδρο Βαν",
+      "· gn-iefimerida | Το Ισραήλ περνά στην εποχή του πολέμου των ρομπότ -Στρατός από ένα εκατομμύριο drones έως "
     ]
   },
   "evergreenDone": [
