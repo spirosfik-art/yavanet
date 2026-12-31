@@ -9,8 +9,13 @@
   "breaking": false,
   "geo": null,
   "image": {
-    "type": "art",
-    "key": "people"
+    "type": "photo",
+    "url": "https://images.pexels.com/photos/5193526/pexels-photo-5193526.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "alt": "A large outdoor concert audience enjoying a live music event with vibrant lights at night.",
+    "credit": "Photo: Maor Attias / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/people-watching-live-concert-5193526/",
+    "license": "Pexels License",
+    "fallbackKey": "people"
   },
   "sources": [
     {
@@ -63,6 +68,7 @@
     "itemId": "weekend-2027-01-01",
     "auto": "weekend",
     "imageQuery": "Athens evening concert crowd",
-    "checkedAt": "2026-12-31T17:03:09+02:00"
+    "checkedAt": "2026-12-31T17:03:09+02:00",
+    "photoTried": true
   }
 }
