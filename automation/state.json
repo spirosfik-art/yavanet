@@ -1650,7 +1650,18 @@
     "22745b1ad34d": 1798775685178,
     "3c888cce21af": 1798775685178,
     "a5ef6b7df1b9": 1798775685178,
-    "ccb9a1740b30": 1798775685178
+    "ccb9a1740b30": 1798775685178,
+    "9a64f7e15567": 1798785434189,
+    "1c79b29d55c9": 1798785434189,
+    "d49750bf9c9f": 1798785434189,
+    "35876a4f1646": 1798785434189,
+    "8a58978ca443": 1798785434189,
+    "b4db156c1b71": 1798785434189,
+    "be4899a13ee0": 1798785434189,
+    "300289eaa529": 1798785434189,
+    "508a32cfe27a": 1798785434189,
+    "53f89ed3ea2c": 1798785434189,
+    "22a8fca2cee0": 1798785434189
   },
   "pending": {},
   "sourceStatus": {
@@ -1662,12 +1673,12 @@
     },
     "minfin": {
       "ok": true,
-      "at": "2027-01-01T03:54:33.956Z",
+      "at": "2027-01-01T06:37:02.425Z",
       "items": 10
     },
     "migration": {
       "ok": true,
-      "at": "2027-01-01T03:54:34.784Z",
+      "at": "2027-01-01T06:37:03.036Z",
       "items": 4
     },
     "civilprotection": {
@@ -1678,27 +1689,27 @@
     },
     "meteoalarm": {
       "ok": true,
-      "at": "2027-01-01T03:54:36.166Z",
+      "at": "2027-01-01T06:37:04.784Z",
       "items": 0
     },
     "usgs": {
       "ok": true,
-      "at": "2027-01-01T03:54:36.513Z",
+      "at": "2027-01-01T06:37:04.990Z",
       "items": 10
     },
     "il-embassy": {
       "ok": true,
-      "at": "2027-01-01T03:54:37.597Z",
+      "at": "2027-01-01T06:37:05.931Z",
       "items": 4
     },
     "ert": {
       "ok": true,
-      "at": "2027-01-01T03:54:38.379Z",
-      "items": 5
+      "at": "2027-01-01T06:37:06.740Z",
+      "items": 4
     },
     "gtp": {
       "ok": true,
-      "at": "2027-01-01T03:54:38.855Z",
+      "at": "2027-01-01T06:37:07.309Z",
       "items": 10
     },
     "toi-greece": {
@@ -1709,23 +1720,23 @@
     },
     "ktg": {
       "ok": true,
-      "at": "2027-01-01T03:54:39.447Z",
+      "at": "2027-01-01T06:37:07.798Z",
       "items": 5
     },
     "gct": {
       "ok": true,
-      "at": "2027-01-01T03:54:39.549Z",
+      "at": "2027-01-01T06:37:07.896Z",
       "items": 15
     },
     "ingr": {
       "ok": true,
-      "at": "2027-01-01T03:54:40.259Z",
-      "items": 1
+      "at": "2027-01-01T06:37:08.504Z",
+      "items": 2
     },
     "naftemporiki": {
       "ok": true,
-      "at": "2027-01-01T03:54:40.458Z",
-      "items": 6
+      "at": "2027-01-01T06:37:08.707Z",
+      "items": 5
     },
     "ynet-greece": {
       "ok": true,
@@ -1734,12 +1745,12 @@
     },
     "strikes-naftemporiki": {
       "ok": true,
-      "at": "2027-01-01T03:54:35.169Z",
+      "at": "2027-01-01T06:37:04.007Z",
       "items": 30
     },
     "hcaa": {
       "ok": true,
-      "at": "2027-01-01T03:54:41.109Z",
+      "at": "2027-01-01T06:37:09.259Z",
       "items": 0
     },
     "hcg": {
@@ -1750,33 +1761,33 @@
     },
     "oasa": {
       "ok": true,
-      "at": "2027-01-01T03:54:42.524Z",
+      "at": "2027-01-01T06:37:10.628Z",
       "items": 0
     },
     "gn-civilprotection": {
       "ok": true,
-      "at": "2027-01-01T03:54:42.688Z",
+      "at": "2027-01-01T06:37:10.908Z",
       "items": 1
     },
     "gn-pm": {
       "ok": true,
-      "at": "2027-01-01T03:54:42.846Z",
+      "at": "2027-01-01T06:37:11.066Z",
       "items": 8
     },
     "gn-hcg": {
       "ok": true,
-      "at": "2027-01-01T03:54:43.048Z",
-      "items": 6
+      "at": "2027-01-01T06:37:11.311Z",
+      "items": 7
     },
     "gn-kathimerini": {
       "ok": true,
-      "at": "2027-01-01T03:54:43.406Z",
-      "items": 4
+      "at": "2027-01-01T06:37:11.596Z",
+      "items": 2
     },
     "gn-iefimerida": {
       "ok": true,
-      "at": "2027-01-01T03:54:43.767Z",
-      "items": 11
+      "at": "2027-01-01T06:37:11.919Z",
+      "items": 7
     }
   },
   "tgOffset": 829774786,
@@ -2099,17 +2110,21 @@
   ],
   "tgWelcomed": true,
   "lastSelection": {
-    "at": "2027-01-01T03:54:45.178Z",
-    "considered": 7,
+    "at": "2027-01-01T06:37:14.189Z",
+    "considered": 11,
     "picked": 0,
     "items": [
-      "· ert | Πειραιάς: Διακοπή κυκλοφορίας στην Καλλίπολη λόγω πυρκαγιάς σε κτίριο",
-      "· ert | Ηράκλειο: Φωτιά σε κατοικία λίγο πριν την αλλαγή του χρόνου – Απομακρύνθηκαν οι ένοικοι",
-      "· gct | Athens Revives 1936 Traffic Police Barrel Tradition",
-      "· gct | Turkish Man Arrested in Thessaloniki Over Digital Fraud",
-      "· gct | The Threats Facing Greece and the World in 2027",
-      "· ingr | Αναφορές για εκρήξεις στο νότιο Ιράν – Διαψεύδουν οι ΗΠΑ – Έκρηξη σε τάνκερ στα ανοιχτά το",
-      "· ert | Το ΕΡΤnews σάς εύχεται Καλή Χρονιά με υγεία, αγάπη και ευημερία"
+      "· gct | Prime Minister Welcomes 2027 with Confidence in Greece",
+      "· gct | 12 New Year’s Cocktails from Around the World",
+      "· ingr | Airbnb: Δεύτερη σε όλο τον κόσμο η Ελλάδα – Ένα «ρεκόρ» που εξηγεί γιατί δεν υπάρχει σπίτι",
+      "· gct | World Rings in 2027 with Spectacular Fireworks and Celebrations",
+      "· gct | Suppliers Signal Greek Supermarket Price Rises on 4,000 Products",
+      "· gct | Athens Stock Exchange Gains 18.9% in 2026 as Greek Banks Rally",
+      "· gct | Greek Architects Warn Home Renovation Programme Could Drive Rents Higher",
+      "· gct | Greece Passes 1 GW in Battery Storage, Targeting 7 GW by 2030",
+      "· gct | EU Air Passenger Rules Will Change for Travellers to Greece in 2027",
+      "· gn-iefimerida | Υπουργός Άμυνας Ισραήλ: Θα περιμένουμε ως 15 Απριλίου το Συμβούλιο Ειρήνης να αφοπλίσει τη",
+      "· gn-kathimerini | Σεισμός 4,8 Ρίχτερ στο Ιόνιο - kathimerini"
     ]
   },
   "evergreenDone": [
