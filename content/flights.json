@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:50:40+02:00",
+  "updated": "2027-01-02T13:31:22+02:00",
   "source": {
     "name": "Aviasales",
     "url": "https://www.aviasales.com"
@@ -14,7 +14,7 @@
       "ret": "2027-02-23",
       "airline": "Israir",
       "transfers": 0,
-      "link": "https://www.aviasales.com/search/TLV1502ATH23021?t=6H18027060001802714100000135TLVATH18033888001803396000000120ATHTLV_cb4c3510091acf52878f9c913a0f35ab_8606&search_date=01012027&expected_price_uuid=01a2d142-1ef0-8040-2281-2fe22bad1c6c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=plh7f8VJaw3Jo774NRgyxA&expected_price_source=share&expected_price_currency=eur&expected_price=97&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV1502ATH23021?t=6H18027060001802714100000135TLVATH18033888001803396000000120ATHTLV_cb4c3510091acf52878f9c913a0f35ab_8558&search_date=01012027&expected_price_uuid=01a2d288-6ee3-8040-6434-707e6ea2ba54&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=plh7f8VJaw3Jo774NRgyxA&expected_price_source=share&expected_price_currency=eur&expected_price=97&marker=782936"
     },
     {
       "dest": "SKG",
@@ -53,12 +53,12 @@
       "dest": "RHO",
       "he": "רודוס",
       "en": "Rhodes",
-      "price": 232,
+      "price": 220,
       "depart": "2027-02-26",
       "ret": "2027-03-01",
       "airline": "Sky Express",
       "transfers": 2,
-      "link": "https://www.aviasales.com/search/TLV2602RHO01031?t=GQ18036234001803675600000870TLVATHRHO18039372001803965400000470RHOATHTLV_42803b5416c31fea67b10b0de0aa6ddd_20242&search_date=29122026&expected_price_uuid=01a2c358-f46d-8031-2d45-27900b395a12&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OwngNsHc-Cn3SiygfHRHmA&expected_price_source=share&expected_price_currency=eur&expected_price=232&marker=782936"
+      "link": "https://www.aviasales.com/search/TLV2602RHO01031?t=GQ18036234001803654300000515TLVATHRHO18039372001803965400000470RHOATHTLV_aa172fd6ea83b8a1611cc3ea68c07417_19427&search_date=01012027&expected_price_uuid=01a2d2a6-f4da-8030-6785-c4f4c17fd2d1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fg39_hgtLKaOgs5v1Ra4tw&expected_price_source=share&expected_price_currency=eur&expected_price=220&marker=782936"
     },
     {
       "dest": "CFU",
